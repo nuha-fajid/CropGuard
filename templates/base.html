@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="{{ lang }}" class="notranslate">
+<head>
+    <meta name="google" content="notranslate">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CropGuard AI</title>
+    <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --green: #3ddc84;
+            --green-dim: rgba(61, 220, 132, 0.15);
+            /* Glassmorphism - slightly more "leaf" toned */
+            --card: rgba(24, 36, 28, 0.8); 
+            --border: rgba(255, 255, 255, 0.1);
+            --bg: #0f1d14; /* Deep Moss Base */
+            --text: #ffffff;
+            --muted: #b0c0b8; /* Slightly green-tinted muted text */
+            --container-padding: 20px;
+        }
+
+        body {
+            font-family: 'DM Sans', sans-serif;
+            /* New Gradient: Deep Forest to Dark Botanical Green */
+            background: linear-gradient(145deg, #132a1c 0%, #0a110d 100%) fixed;
+            color: var(--text);
+            margin: 0;
+            min-height: 100vh;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 var(--container-padding);
+            box-sizing: border-box;
+        }
+
+        .navbar {
+            width: 100%;
+            border-bottom: 1px solid rgba(255,255,255,0.08);
+            backdrop-filter: blur(15px);
+            -webkit-backdrop-filter: blur(15px);
+            background: rgba(15, 29, 20, 0.5); /* Matches the new theme */
+            z-index: 1000;
+        }
+
+        .nav-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 24px;
+        }
+
+        .lang-switcher {
+            display: flex;
+            background: rgba(255,255,255,0.08);
+            padding: 4px;
+            border-radius: 12px;
+            border: 1px solid rgba(255,255,255,0.1);
+        }
+
+        .lang-switcher a {
+            padding: 6px 16px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-size: 0.75rem;
+            font-weight: 700;
+            transition: 0.3s;
+        }
+
+        /* NUCLEAR KILL SWITCH - REMAINING UNTOUCHED */
+        a[href*="set_language"]:not(.lang-switcher a),
+        div:has(> a[href*="set_language"]):not(.lang-switcher) {
+            display: none !important;
+            visibility: hidden !important;
+            opacity: 0 !important;
+            height: 0 !important;
+            pointer-events: none !important;
+        }
+
+        @media (max-width: 768px) {
+            html { font-size: 14px; }
+            .nav-content { padding: 12px 16px; }
+        }
+
+        .footer {
+            text-align: center;
+            padding: 40px 20px;
+            font-size: 0.75rem;
+            color: var(--muted);
+            opacity: 0.6;
+        }
+    </style>
+</head>
+<body id="app-body">
+    <nav class="navbar">
+        <div class="nav-content">
+            <div class="nav-brand">
+                {% if request.path != "/" %}
+                <a href="/" style="display: flex; align-items: center; gap: 12px; text-decoration: none;">
+                    <div style="width: 36px; height: 36px; background: var(--green); border-radius: 10px; display: flex; align-items: center; justify-content: center; box-shadow: 0 4px 12px rgba(61, 220, 132, 0.2);">
+                        <svg viewBox="0 0 24 24" style="width: 20px; fill: #0d1a10;"><path d="M17 8C8 10 5.9 16.17 3.82 21.34L5.71 22l1-2.3A4.49 4.49 0 008 20C19 20 22 3 22 3c-1 2-8 5-8 5 0-2 2-4 2-4-6.41.65-9 6.97-9 10.17A4 4 0 005.83 18 13.34 13.34 0 018 11c4-5 9-3 9-3z"/></svg>
+                    </div>
+                    <span style="font-family: 'Syne', sans-serif; font-weight: 800; color: #fff; font-size: 1.15rem; letter-spacing: -0.5px;">CropGuard</span>
+                </a>
+                {% else %}
+                    <div style="width: 1px;"></div>
+                {% endif %}
+            </div>
+
+            <div class="lang-switcher notranslate">
+                <a href="{{ url_for('set_language', lang='en') }}" 
+                   style="{% if lang == 'en' %} background: var(--green); color: #0d1a10; {% else %} color: rgba(255,255,255,0.6); {% endif %}">
+                    EN
+                </a>
+                <a href="{{ url_for('set_language', lang='ml') }}" 
+                   style="{% if lang == 'ml' %} background: var(--green); color: #0d1a10; {% else %} color: rgba(255,255,255,0.6); {% endif %}">
+                    ML
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container">
+        {% block content %}{% endblock %}
+    </div>
+
+   <div class="footer" style="padding: 40px 24px; border-top: 1px solid rgba(255,255,255,0.03); margin-top: 40px; text-align: center;">
+    
+    <p style="margin: 0 auto 12px; max-width: 800px; font-size: 0.72rem; line-height: 1.6; color: var(--muted); letter-spacing: 0.01em;">
+        AI-powered analysis may contain errors.<br>
+        Always cross-check symptoms and consult a professional for critical plant health decisions.
+    </p>
+    
+    <p style="margin: 0 auto 20px; max-width: 800px; font-size: 0.72rem; line-height: 1.6; color: var(--muted); letter-spacing: 0.01em;">
+        AI അടിസ്ഥാനമാക്കിയുള്ള വിശകലനത്തിൽ തെറ്റുകൾ ഉണ്ടായേക്കാം.<br>
+        രോഗലക്ഷണങ്ങൾ എല്ലായ്പ്പോഴും ഒത്തുനോക്കുക, പ്രധാനപ്പെട്ട തീരുമാനങ്ങൾക്കായി ഒരു വിദഗ്ദ്ധനെ സമീപിക്കുക.
+    </p>
+    
+    <div style="font-size: 0.75rem; opacity: 0.5; border-top: 1px solid rgba(255,255,255,0.05); display: inline-block; padding-top: 10px;">
+        Powered by <b>AI</b> • CropGuard Disease Detection
+    </div>
+</div>
+    <script>
+        if ('serviceWorker' in navigator) {
+            navigator.serviceWorker.register('/sw.js')
+            .then(() => console.log("CropGuard Offline Mode Ready"))
+            .catch((err) => console.log("Service Worker Failed", err));
+        }
+    </script>
+</body>
+</html>

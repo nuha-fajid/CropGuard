@@ -1,0 +1,80 @@
+{
+  "general": [
+    {
+      "en": "How much sunlight does the plant receive?",
+      "ml": "ചെടിക്ക് എത്ര സൂര്യപ്രകാശം ലഭിക്കുന്നു?",
+      "options_en": [
+        "Full sun (6-8+ hours)",
+        "Partial shade (3-6 hours)",
+        "Heavy shade (<3 hours)"
+      ],
+      "options_ml": [
+        "പൂർണ്ണ സൂര്യപ്രകാശം (6-8+ മണിക്കൂർ)",
+        "ഭാഗിക തണൽ (3-6 മണിക്കൂർ)",
+        "കൂടുതൽ തണൽ (<3 മണിക്കൂർ)"
+      ]
+    },
+    {
+      "en": "How often do you water the plant?",
+      "ml": "നിങ്ങൾ എത്ര തവണ ചെടിക്ക് വെള്ളം നൽകുന്നു?",
+      "options_en": [
+        "Daily",
+        "Every 2-3 days",
+        "Weekly",
+        "Rarely / Irregular"
+      ],
+      "options_ml": [
+        "ദിവസേന",
+        "2-3 ദിവസത്തിലൊരിക്കൽ",
+        "ആഴ്ചയിൽ ഒരിക്കൽ",
+        "അപൂർവ്വമായി / ക്രമരഹിതമായി"
+      ]
+    },
+    {
+      "en": "What is the soil condition around the plant?",
+      "ml": "ചെടിയുടെ ചുറ്റുമുള്ള മണ്ണിന്റെ അവസ്ഥ എന്താണ്?",
+      "options_en": [
+        "Dry / Cracked",
+        "Moist / Normal",
+        "Wet / Waterlogged"
+      ],
+      "options_ml": [
+        "ഉണങ്ങിയ / പൊട്ടിയ മണ്ണ്",
+        "ഈർപ്പമുള്ള / സാധാരണ മണ്ണ്",
+        "നനഞ്ഞ / വെള്ളം കെട്ടിയ മണ്ണ്"
+      ]
+    },
+    {
+      "en": "Are there any visible insects on the plant?",
+      "ml": "ചെടിയിൽ കാണാവുന്ന കീടങ്ങൾ ഉണ്ടോ?",
+      "options_en": [
+        "No insects visible",
+        "Small bugs / Aphids",
+        "Caterpillars / Worms",
+        "White flies / Beetles / Mites"
+      ],
+      "options_ml": [
+        "കീടങ്ങൾ കാണുന്നില്ല",
+        "ചെറിയ കീടങ്ങൾ / ആഫിഡ്സ്",
+        "പുഴു / പാറ്റ",
+        "വെള്ള ഈച്ച / വണ്ടുകൾ / മൈറ്റ്സ്"
+      ]
+    },
+    {
+      "en": "Which part of the plant is most affected?",
+      "ml": "ചെടിയുടെ ഏത് ഭാഗമാണ് കൂടുതൽ ബാധിക്കപ്പെട്ടിരിക്കുന്നത്?",
+      "options_en": [
+        "Old / Bottom leaves",
+        "New / Top leaves",
+        "All leaves",
+        "Stem / Fruit / Branch"
+      ],
+      "options_ml": [
+        "പഴയ / താഴത്തെ ഇലകൾ",
+        "പുതിയ / മുകളിലെ ഇലകൾ",
+        "എല്ലാ ഇലകളും",
+        "തണ്ട് / പഴം / കൊമ്പ്"
+      ]
+    }
+  ]
+}

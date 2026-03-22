@@ -1,0 +1,608 @@
+{
+  "Tomato": {
+    "display_name_en": "Tomato",
+    "display_name_ml": "തക്കാളി",
+    "ideal_conditions": {
+      "sunlight": "Full sun (6-8 hours/day)",
+      "watering": "Every 2-3 days, consistent moisture",
+      "soil": "Well-drained, moist loamy soil",
+      "temperature": "20-27°C"
+    },
+    "questions": [
+      {
+        "id": "sunlight",
+        "question_en": "How much sunlight does the plant receive?",
+        "question_ml": "ചെടിക്ക് എത്ര സൂര്യപ്രകാശം ലഭിക്കുന്നു?",
+        "options_en": ["Full sun (6+ hours)", "Partial shade (3-6 hours)", "Heavy shade (<3 hours)"],
+        "options_ml": ["പൂർണ്ണ സൂര്യൻ (6+ മണിക്കൂർ)", "ഭാഗിക തണൽ (3-6 മണിക്കൂർ)", "കൂടുതൽ തണൽ (<3 മണിക്കൂർ)"]
+      },
+      {
+        "id": "watering",
+        "question_en": "How often do you water the plant?",
+        "question_ml": "നിങ്ങൾ എത്ര തവണ ചെടിക്ക് വെള്ളം നൽകുന്നു?",
+        "options_en": ["Daily", "Every 2-3 days", "Weekly", "Rarely/Irregular"],
+        "options_ml": ["ദൈനംദിനം", "2-3 ദിവസത്തിലൊരിക്കൽ", "ആഴ്ചയിലൊരിക്കൽ", "അപൂർവ്വം/ക്രമമില്ലാതെ"]
+      },
+      {
+        "id": "soil",
+        "question_en": "What is the soil condition around the plant?",
+        "question_ml": "ചെടിയുടെ ചുറ്റുമുള്ള മണ്ണിന്റെ അവസ്ഥ?",
+        "options_en": ["Dry/Cracked", "Moist/Normal", "Wet/Waterlogged"],
+        "options_ml": ["വരണ്ടത്/വിണ്ടത്", "ഈർപ്പം/സാധാരണ", "നനഞ്ഞത്/വെള്ളക്കെട്ട്"]
+      },
+      {
+        "id": "insects",
+        "question_en": "Are there any visible insects on the plant?",
+        "question_ml": "ചെടിയിൽ കാണാവുന്ന കീടങ്ങൾ ഉണ്ടോ?",
+        "options_en": ["No insects visible", "Small bugs/aphids", "Caterpillars/worms", "White flies"],
+        "options_ml": ["കീടങ്ങൾ കാണുന്നില്ല", "ചെറിയ പ്രാണികൾ/മുഞ്ഞകൾ", "കൂഴാമ്പുള്ളി/വിരകൾ", "വെള്ള ഈച്ചകൾ"]
+      },
+      {
+        "id": "affected_part",
+        "question_en": "Which part of the plant is most affected?",
+        "question_ml": "ചെടിയുടെ ഏത് ഭാഗത്തിനാണ് കൂടുതൽ ബാധ?",
+        "options_en": ["Old/Bottom leaves", "New/Top leaves", "All leaves", "Stem/Fruit"],
+        "options_ml": ["പഴയ/താഴത്തെ ഇലകൾ", "പുതിയ/മുകളിലെ ഇലകൾ", "എല്ലാ ഇലകളും", "തണ്ട്/കായ്"]
+      }
+    ],
+    "diagnostic_rules": [
+      {
+        "condition": {"watering": "Daily", "soil": "Wet/Waterlogged"},
+        "alternative_cause_en": "Overwatering detected — root rot or fungal disease likely. Reduce watering immediately.",
+        "alternative_cause_ml": "അമിത നനയ്ക്കൽ — വേര് ചീയൽ അല്ലെങ്കിൽ കുമിൾ രോഗം സാധ്യത. നനയ്ക്കൽ കുറയ്ക്കുക."
+      },
+      {
+        "condition": {"sunlight": "Heavy shade (<3 hours)"},
+        "alternative_cause_en": "Insufficient sunlight — yellowing and weak growth may not be a disease. Improve sun exposure.",
+        "alternative_cause_ml": "അപര്യാപ്തമായ സൂര്യൻ — മഞ്ഞ നിറം ഒരു രോഗമാകണമെന്നില്ല."
+      },
+      {
+        "condition": {"watering": "Rarely/Irregular", "soil": "Dry/Cracked"},
+        "alternative_cause_en": "Underwatering stress — wilting and browning could be water deficiency, not a disease.",
+        "alternative_cause_ml": "വെള്ളക്കുറവ് — വാടൽ ഒരു രോഗം ആകണമെന്നില്ല, വെള്ളം കൂട്ടുക."
+      },
+      {
+        "condition": {"insects": "Small bugs/aphids"},
+        "alternative_cause_en": "Aphid infestation — yellowing and leaf curl may be pest damage, not fungal disease.",
+        "alternative_cause_ml": "മുഞ്ഞ ബാധ — ഇല ചുരുളൽ കുമിൾ ആകണമെന്നില്ല."
+      },
+      {
+        "condition": {"insects": "White flies"},
+        "alternative_cause_en": "Whitefly infestation — likely cause of yellowing and leaf curl virus. Treat with neem oil.",
+        "alternative_cause_ml": "വെള്ള ഈച്ച ബാധ — ഇല ചുരുളൽ വൈറസ് കാരണം. വേപ്പെണ്ണ ഉപയോഗിക്കുക."
+      }
+    ]
+  },
+  "Potato": {
+    "display_name_en": "Potato",
+    "display_name_ml": "ഉരുളക്കിഴങ്ങ്",
+    "ideal_conditions": {
+      "sunlight": "Full sun (6-8 hours/day)",
+      "watering": "Every 3-4 days, avoid waterlogging",
+      "soil": "Well-drained, loose sandy loam",
+      "temperature": "15-20°C"
+    },
+    "questions": [
+      {
+        "id": "sunlight",
+        "question_en": "How much sunlight does the plant receive?",
+        "question_ml": "ചെടിക്ക് എത്ര സൂര്യപ്രകാശം ലഭിക്കുന്നു?",
+        "options_en": ["Full sun (6+ hours)", "Partial shade (3-6 hours)", "Heavy shade (<3 hours)"],
+        "options_ml": ["പൂർണ്ണ സൂര്യൻ (6+ മണിക്കൂർ)", "ഭാഗിക തണൽ (3-6 മണിക്കൂർ)", "കൂടുതൽ തണൽ (<3 മണിക്കൂർ)"]
+      },
+      {
+        "id": "watering",
+        "question_en": "How often do you water?",
+        "question_ml": "നിങ്ങൾ എത്ര തവണ നനയ്ക്കുന്നു?",
+        "options_en": ["Daily", "Every 2-3 days", "Weekly", "Rarely/Irregular"],
+        "options_ml": ["ദൈനംദിനം", "2-3 ദിവസത്തിലൊരിക്കൽ", "ആഴ്ചയിലൊരിക്കൽ", "അപൂർവ്വം/ക്രമമില്ലാതെ"]
+      },
+      {
+        "id": "soil",
+        "question_en": "What is the soil condition?",
+        "question_ml": "മണ്ണിന്റെ അവസ്ഥ?",
+        "options_en": ["Dry/Cracked", "Moist/Normal", "Wet/Waterlogged"],
+        "options_ml": ["വരണ്ടത്/വിണ്ടത്", "ഈർപ്പം/സാധാരണ", "നനഞ്ഞത്/വെള്ളക്കെട്ട്"]
+      },
+      {
+        "id": "insects",
+        "question_en": "Any visible insects?",
+        "question_ml": "കാണാവുന്ന കീടങ്ങൾ ഉണ്ടോ?",
+        "options_en": ["No insects visible", "Small bugs/aphids", "Beetles", "Caterpillars/worms"],
+        "options_ml": ["കീടങ്ങൾ ഇല്ല", "ചെറിയ ബഗ്/മുഞ്ഞ", "വണ്ടുകൾ", "കൂഴാമ്പുള്ളി/വിരകൾ"]
+      },
+      {
+        "id": "affected_part",
+        "question_en": "Which part is most affected?",
+        "question_ml": "ഏത് ഭാഗം കൂടുതൽ ബാധിച്ചു?",
+        "options_en": ["Old/Bottom leaves", "New/Top leaves", "All leaves", "Stem/Tuber"],
+        "options_ml": ["പഴയ/താഴത്തെ ഇലകൾ", "പുതിയ/മുകളിലെ ഇലകൾ", "എല്ലാ ഇലകളും", "തണ്ട്/കിഴങ്ങ്"]
+      }
+    ],
+    "diagnostic_rules": [
+      {
+        "condition": {"watering": "Daily", "soil": "Wet/Waterlogged"},
+        "alternative_cause_en": "Overwatering — tubers may be rotting. Reduce watering and improve drainage immediately.",
+        "alternative_cause_ml": "അമിത നനയ്ക്കൽ — ഉരുളക്കിഴങ്ങ് ചീയുന്നുണ്ടാകാം. നനയ്ക്കൽ കുറയ്ക്കുക."
+      },
+      {
+        "condition": {"soil": "Wet/Waterlogged"},
+        "alternative_cause_en": "Waterlogged soil greatly increases Late Blight and Early Blight risk.",
+        "alternative_cause_ml": "വെള്ളക്കെട്ട് ലേറ്റ് ബ്ലൈറ്റ് സാധ്യത വർദ്ധിപ്പിക്കുന്നു."
+      },
+      {
+        "condition": {"sunlight": "Heavy shade (<3 hours)"},
+        "alternative_cause_en": "Too little sunlight — poor growth and weak stems may not be disease-related.",
+        "alternative_cause_ml": "സൂര്യൻ കുറവ് — ദുർബലമായ വളർച്ച രോഗം ആകണമെന്നില്ല."
+      },
+      {
+        "condition": {"insects": "Beetles"},
+        "alternative_cause_en": "Colorado Potato Beetle suspected — leaf damage may be from feeding, not disease.",
+        "alternative_cause_ml": "ഉരുളക്കിഴങ്ങ് വണ്ട് ബാധ — ഇല നാശം കീടം മൂലമാകാം."
+      }
+    ]
+  },
+  "Mango": {
+    "display_name_en": "Mango",
+    "display_name_ml": "മാങ്ങ",
+    "ideal_conditions": {
+      "sunlight": "Full sun (8+ hours/day)",
+      "watering": "Weekly (established trees), drought-tolerant",
+      "soil": "Well-drained, deep loamy soil",
+      "temperature": "24-30°C"
+    },
+    "questions": [
+      {
+        "id": "sunlight",
+        "question_en": "How much sunlight does the tree receive?",
+        "question_ml": "മരത്തിന് എത്ര സൂര്യപ്രകാശം ലഭിക്കുന്നു?",
+        "options_en": ["Full sun (8+ hours)", "Partial shade (4-8 hours)", "Heavy shade (<4 hours)"],
+        "options_ml": ["പൂർണ്ണ സൂര്യൻ (8+ മണിക്കൂർ)", "ഭാഗിക തണൽ (4-8 മണിക്കൂർ)", "കൂടുതൽ തണൽ (<4 മണിക്കൂർ)"]
+      },
+      {
+        "id": "watering",
+        "question_en": "How often is the tree watered?",
+        "question_ml": "മരത്തിന് എത്ര തവണ വെള്ളം നൽകുന്നു?",
+        "options_en": ["Daily", "Every 2-3 days", "Weekly", "Rarely (rain-fed)"],
+        "options_ml": ["ദൈനംദിനം", "2-3 ദിവസത്തിലൊരിക്കൽ", "ആഴ്ചയിലൊരിക്കൽ", "അപൂർവ്വം (മഴ ആശ്രിതം)"]
+      },
+      {
+        "id": "soil",
+        "question_en": "What is the soil condition?",
+        "question_ml": "മണ്ണിന്റെ അവസ്ഥ?",
+        "options_en": ["Dry/Cracked", "Moist/Normal", "Wet/Waterlogged"],
+        "options_ml": ["വരണ്ടത്/വിണ്ടത്", "ഈർപ്പം/സാധാരണ", "നനഞ്ഞത്/വെള്ളക്കെട്ട്"]
+      },
+      {
+        "id": "insects",
+        "question_en": "Any visible insects or pests?",
+        "question_ml": "കാണാവുന്ന കീടങ്ങൾ ഉണ്ടോ?",
+        "options_en": ["No insects visible", "Aphids/Mealybugs", "Fruit flies", "Weevils/Beetles"],
+        "options_ml": ["കീടങ്ങൾ ഇല്ല", "മുഞ്ഞ/മെഴ്സ്ലി ബഗ്", "പഴ ഈച്ചകൾ", "വണ്ടുകൾ"]
+      },
+      {
+        "id": "affected_part",
+        "question_en": "Which part is most affected?",
+        "question_ml": "ഏത് ഭാഗം കൂടുതൽ ബാധിച്ചിരിക്കുന്നു?",
+        "options_en": ["Old/Bottom leaves", "New/Top leaves", "Fruits", "Branches/Bark"],
+        "options_ml": ["പഴയ/താഴത്തെ ഇലകൾ", "പുതിയ/മുകളിലെ ഇലകൾ", "കായ്കൾ", "ചില്ലകൾ/പുറന്തൊലി"]
+      }
+    ],
+    "diagnostic_rules": [
+      {
+        "condition": {"watering": "Daily", "soil": "Wet/Waterlogged"},
+        "alternative_cause_en": "Mango trees are drought-tolerant — overwatering causes root rot and yellowing. Reduce immediately.",
+        "alternative_cause_ml": "മാവ് വരൾച്ചയെ സഹിക്കുന്നു — അമിത നനയ്ക്കൽ വേര് ചീയൽ ഉണ്ടാക്കും."
+      },
+      {
+        "condition": {"insects": "Aphids/Mealybugs"},
+        "alternative_cause_en": "Sooty mould is likely caused by aphid/mealybug honeydew — treat insects first, then fungicide.",
+        "alternative_cause_ml": "സൂട്ടി മോൾഡ് മുഞ്ഞ/മെഴ്സ്ലി ബഗ് മൂലമാകാം — ആദ്യം കീടത്തെ ചികിത്സിക്കുക."
+      },
+      {
+        "condition": {"insects": "Fruit flies"},
+        "alternative_cause_en": "Fruit fly damage — fruit rot may be from entry wounds, not a primary disease.",
+        "alternative_cause_ml": "പഴ ഈച്ച ബാധ — കായ് ചീയൽ ദ്വാരം വഴിയാകാം."
+      },
+      {
+        "condition": {"affected_part": "Branches/Bark"},
+        "alternative_cause_en": "Dieback or Gummosis suspected — prune affected branches 15-20cm below the infection.",
+        "alternative_cause_ml": "ഡൈ ബാക്ക് അല്ലെങ്കിൽ ഗമ്മോസിസ് — 15-20 സെ.മി. മുറിക്കുക."
+      }
+    ]
+  },
+  "Rice": {
+    "display_name_en": "Rice",
+    "display_name_ml": "നെല്ല്",
+    "ideal_conditions": {
+      "sunlight": "Full sun (8+ hours/day)",
+      "watering": "Flooded/standing water (paddy) or moist soil (upland)",
+      "soil": "Heavy clay, water-retentive",
+      "temperature": "25-35°C"
+    },
+    "questions": [
+      {
+        "id": "sunlight",
+        "question_en": "How much sunlight does the crop receive?",
+        "question_ml": "വിളക്ക് എത്ര സൂര്യപ്രകാശം ലഭിക്കുന്നു?",
+        "options_en": ["Full sun (8+ hours)", "Partial shade (4-8 hours)", "Heavy shade (<4 hours)"],
+        "options_ml": ["പൂർണ്ണ സൂര്യൻ (8+ മണിക്കൂർ)", "ഭാഗിക തണൽ (4-8 മണിക്കൂർ)", "കൂടുതൽ തണൽ (<4 മണിക്കൂർ)"]
+      },
+      {
+        "id": "watering",
+        "question_en": "What is the water/irrigation situation?",
+        "question_ml": "ജലസേചന സ്ഥിതി?",
+        "options_en": ["Flooded field (normal paddy)", "Moist but not flooded", "Dry/Insufficient water", "Recent heavy rainfall"],
+        "options_ml": ["വെള്ളക്കെട്ടുള്ള (സാധാരണ)", "ഈർപ്പം, വെള്ളക്കെട്ടില്ല", "വരണ്ടത്/വെള്ളക്കുറവ്", "അടുത്തിടെ കനത്ത മഴ"]
+      },
+      {
+        "id": "soil",
+        "question_en": "What is the field condition?",
+        "question_ml": "വയലിന്റെ അവസ്ഥ?",
+        "options_en": ["Dry/Cracked", "Moist/Normal", "Flooded/Waterlogged"],
+        "options_ml": ["വരണ്ടത്/വിണ്ടത്", "ഈർപ്പം/സാധാരണ", "വെള്ളക്കെട്ട്"]
+      },
+      {
+        "id": "insects",
+        "question_en": "Any visible insects or pests?",
+        "question_ml": "കാണാവുന്ന കീടങ്ങൾ ഉണ്ടോ?",
+        "options_en": ["No insects visible", "Small brown bugs", "Leaf-mining insects (Hispa)", "Hoppers/Stem borers"],
+        "options_ml": ["കീടങ്ങൾ ഇല്ല", "ചെറിയ തവിട്ട് ബഗ്", "ഇല ഖനനം (ഹിസ്പ)", "ഹോപ്പർ/തണ്ട് തുരപ്പൻ"]
+      },
+      {
+        "id": "affected_part",
+        "question_en": "Which part is most affected?",
+        "question_ml": "ഏത് ഭാഗം കൂടുതൽ ബാധിച്ചിരിക്കുന്നു?",
+        "options_en": ["Lower leaves", "Upper leaves/Flag leaf", "All leaves", "Stem/Panicle"],
+        "options_ml": ["താഴത്തെ ഇലകൾ", "മുകളിലെ ഇലകൾ/ഫ്ലാഗ് ഇല", "എല്ലാ ഇലകളും", "തണ്ട്/കതിർ"]
+      }
+    ],
+    "diagnostic_rules": [
+      {
+        "condition": {"insects": "Leaf-mining insects (Hispa)"},
+        "alternative_cause_en": "Rice Hispa beetle — white streaks on leaves are feeding damage, not blast disease.",
+        "alternative_cause_ml": "ഹിസ്പ വണ്ട് ബാധ — ഇലയിലെ വരകൾ ബ്ലാസ്റ്റ് ആകണമെന്നില്ല."
+      },
+      {
+        "condition": {"watering": "Recent heavy rainfall"},
+        "alternative_cause_en": "Heavy rain increases Leaf Blast and Brown Spot risk. Check for gray-centered lesions.",
+        "alternative_cause_ml": "കനത്ത മഴ ലീഫ് ബ്ലാസ്റ്റ് സാധ്യത കൂട്ടുന്നു."
+      },
+      {
+        "condition": {"sunlight": "Heavy shade (<4 hours)"},
+        "alternative_cause_en": "Insufficient sunlight weakens plants and increases disease susceptibility. Improve spacing.",
+        "alternative_cause_ml": "സൂര്യൻ കുറവ് ചെടികളെ ദുർബലമാക്കുന്നു."
+      },
+      {
+        "condition": {"insects": "Hoppers/Stem borers"},
+        "alternative_cause_en": "Stem borer damage — deadheart/whitehead symptoms are pest damage, not fungal disease.",
+        "alternative_cause_ml": "തണ്ട് തുരപ്പൻ ബാധ — ഡെഡ്ഹാർട്ട് കുമിൾ ആകണമെന്നില്ല."
+      }
+    ]
+  },
+  "Wheat": {
+    "display_name_en": "Wheat",
+    "display_name_ml": "ഗോതമ്പ്",
+    "ideal_conditions": {
+      "sunlight": "Full sun (6-8 hours/day)",
+      "watering": "Every 7-10 days, low water needs",
+      "soil": "Well-drained loamy soil, slightly alkaline",
+      "temperature": "15-25°C"
+    },
+    "questions": [
+      {
+        "id": "sunlight",
+        "question_en": "How much sunlight does the crop receive?",
+        "question_ml": "വിളക്ക് എത്ര സൂര്യപ്രകാശം ലഭിക്കുന്നു?",
+        "options_en": ["Full sun (6+ hours)", "Partial shade (3-6 hours)", "Heavy shade (<3 hours)"],
+        "options_ml": ["പൂർണ്ണ സൂര്യൻ (6+ മണിക്കൂർ)", "ഭാഗിക തണൽ (3-6 മണിക്കൂർ)", "കൂടുതൽ തണൽ (<3 മണിക്കൂർ)"]
+      },
+      {
+        "id": "watering",
+        "question_en": "How often is the crop irrigated?",
+        "question_ml": "വിള എത്ര തവണ നനയ്ക്കുന്നു?",
+        "options_en": ["Daily", "Every 2-3 days", "Weekly", "Rarely/Rain-fed"],
+        "options_ml": ["ദൈനംദിനം", "2-3 ദിവസത്തിലൊരിക്കൽ", "ആഴ്ചയിലൊരിക്കൽ", "അപൂർവ്വം/മഴ ആശ്രിതം"]
+      },
+      {
+        "id": "soil",
+        "question_en": "What is the field/soil condition?",
+        "question_ml": "വയൽ/മണ്ണിന്റെ അവസ്ഥ?",
+        "options_en": ["Dry/Cracked", "Moist/Normal", "Wet/Waterlogged"],
+        "options_ml": ["വരണ്ടത്/വിണ്ടത്", "ഈർപ്പം/സാധാരണ", "നനഞ്ഞത്/വെള്ളക്കെട്ട്"]
+      },
+      {
+        "id": "insects",
+        "question_en": "Any visible insects?",
+        "question_ml": "കാണാവുന്ന കീടങ്ങൾ ഉണ്ടോ?",
+        "options_en": ["No insects visible", "Aphids (small green/black bugs)", "Mites (tiny red/orange)", "Stem flies"],
+        "options_ml": ["കീടങ്ങൾ ഇല്ല", "മുഞ്ഞകൾ (ചെറിയ പച്ച/കറുത്ത)", "മൈറ്റ്സ് (ചുവപ്പ്/ഓറഞ്ച്)", "തണ്ട് ഈച്ചകൾ"]
+      },
+      {
+        "id": "affected_part",
+        "question_en": "Which part is most affected?",
+        "question_ml": "ഏത് ഭാഗം കൂടുതൽ ബാധിച്ചിരിക്കുന്നു?",
+        "options_en": ["Lower leaves", "Upper leaves", "All leaves", "Stem/Head (grain)"],
+        "options_ml": ["താഴത്തെ ഇലകൾ", "മുകളിലെ ഇലകൾ", "എല്ലാ ഇലകളും", "തണ്ട്/കതിർ (ധാന്യം)"]
+      }
+    ],
+    "diagnostic_rules": [
+      {
+        "condition": {"insects": "Aphids (small green/black bugs)"},
+        "alternative_cause_en": "Wheat aphid infestation — yellowing and stunting may be aphid damage, not rust or blight.",
+        "alternative_cause_ml": "ഗോതമ്പ് മുഞ്ഞ ബാധ — മഞ്ഞ നിറം റസ്റ്റ് ആകണമെന്നില്ല."
+      },
+      {
+        "condition": {"insects": "Mites (tiny red/orange)"},
+        "alternative_cause_en": "Wheat mite infestation — silvery streaks are mite feeding symptoms, not a disease.",
+        "alternative_cause_ml": "ഗോതമ്പ് മൈറ്റ് ബാധ — വെള്ളി വരകൾ കീടം മൂലമാകാം."
+      },
+      {
+        "condition": {"watering": "Daily", "soil": "Wet/Waterlogged"},
+        "alternative_cause_en": "Waterlogging causes Fusarium Root Rot. Improve field drainage urgently.",
+        "alternative_cause_ml": "വെള്ളക്കെട്ട് ഫ്യൂസേറിയം വേര് ചീയൽ ഉണ്ടാക്കുന്നു."
+      },
+      {
+        "condition": {"affected_part": "Stem/Head (grain)"},
+        "alternative_cause_en": "Fusarium Head Blight or Smut likely if grain is affected. Check for pink mold on grain.",
+        "alternative_cause_ml": "ഗ്രെയിൻ ബാധിക്കപ്പെട്ടാൽ ഫ്യൂസേറിയം ഹെഡ് ബ്ലൈറ്റ് സാധ്യത."
+      }
+    ]
+  },
+  "Apple": {
+    "display_name_en": "Apple",
+    "display_name_ml": "ആപ്പിൾ",
+    "ideal_conditions": {
+      "sunlight": "Full sun (6-8 hours/day)",
+      "watering": "Weekly deep watering",
+      "soil": "Well-drained, slightly acidic loam",
+      "temperature": "18-24°C"
+    },
+    "questions": [
+      {
+        "id": "sunlight",
+        "question_en": "How much sunlight does the tree receive?",
+        "question_ml": "മരത്തിന് എത്ര സൂര്യപ്രകാശം ലഭിക്കുന്നു?",
+        "options_en": ["Full sun (6+ hours)", "Partial shade (3-6 hours)", "Heavy shade (<3 hours)"],
+        "options_ml": ["പൂർണ്ണ സൂര്യൻ (6+ മണിക്കൂർ)", "ഭാഗിക തണൽ (3-6 മണിക്കൂർ)", "കൂടുതൽ തണൽ (<3 മണിക്കൂർ)"]
+      },
+      {
+        "id": "watering",
+        "question_en": "How often is the tree watered?",
+        "question_ml": "മരത്തിന് എത്ര തവണ വെള്ളം നൽകുന്നു?",
+        "options_en": ["Daily", "Every 2-3 days", "Weekly", "Rarely/Rain-fed"],
+        "options_ml": ["ദൈനംദിനം", "2-3 ദിവസത്തിലൊരിക്കൽ", "ആഴ്ചയിലൊരിക്കൽ", "അപൂർവ്വം/മഴ ആശ്രിതം"]
+      },
+      {
+        "id": "soil",
+        "question_en": "What is the soil condition?",
+        "question_ml": "മണ്ണിന്റെ അവസ്ഥ?",
+        "options_en": ["Dry/Cracked", "Moist/Normal", "Wet/Waterlogged"],
+        "options_ml": ["വരണ്ടത്/വിണ്ടത്", "ഈർപ്പം/സാധാരണ", "നനഞ്ഞത്/വെള്ളക്കെട്ട്"]
+      },
+      {
+        "id": "insects",
+        "question_en": "Any visible insects or pests?",
+        "question_ml": "കാണാവുന്ന കീടങ്ങൾ ഉണ്ടോ?",
+        "options_en": ["No insects visible", "Aphids/Mites", "Codling moth signs", "Scale insects"],
+        "options_ml": ["കീടങ്ങൾ ഇല്ല", "മുഞ്ഞ/മൈറ്റ്സ്", "കോഡ്ലിംഗ് മോത്ത്", "സ്കെയിൽ കീടങ്ങൾ"]
+      },
+      {
+        "id": "affected_part",
+        "question_en": "Which part is most affected?",
+        "question_ml": "ഏത് ഭാഗം കൂടുതൽ ബാധിച്ചിരിക്കുന്നു?",
+        "options_en": ["Old/Bottom leaves", "New/Top leaves", "Fruits", "Branches"],
+        "options_ml": ["പഴയ/താഴത്തെ ഇലകൾ", "പുതിയ/മുകളിലെ ഇലകൾ", "കായ്കൾ", "ചില്ലകൾ"]
+      }
+    ],
+    "diagnostic_rules": [
+      {
+        "condition": {"insects": "Aphids/Mites"},
+        "alternative_cause_en": "Apple aphid or mite infestation — leaf curl may be pest damage, not scab or rust.",
+        "alternative_cause_ml": "ആപ്പിൾ മുഞ്ഞ/മൈറ്റ് ബാധ — ഇല ചുരുളൽ കീടം മൂലമാകാം."
+      },
+      {
+        "condition": {"soil": "Wet/Waterlogged"},
+        "alternative_cause_en": "Waterlogged soil promotes Crown Rot and Collar Rot. Improve drainage immediately.",
+        "alternative_cause_ml": "വെള്ളക്കെട്ട് ക്രൗൺ റോട്ട് ഉണ്ടാക്കും."
+      },
+      {
+        "condition": {"affected_part": "Fruits"},
+        "alternative_cause_en": "Black rot or scab on fruit — look for dark sunken lesions or olive-green spots.",
+        "alternative_cause_ml": "കായ്കളിൽ ബ്ലാക്ക് റോട്ട് — ഇരുണ്ട പൊള്ളകൾ പരിശോധിക്കുക."
+      }
+    ]
+  },
+  "Grape": {
+    "display_name_en": "Grape",
+    "display_name_ml": "മുന്തിരി",
+    "ideal_conditions": {
+      "sunlight": "Full sun (7-8 hours/day)",
+      "watering": "Weekly deep watering, drought-tolerant once established",
+      "soil": "Well-drained, sandy loam or gravelly",
+      "temperature": "15-30°C"
+    },
+    "questions": [
+      {
+        "id": "sunlight",
+        "question_en": "How much sunlight does the vine receive?",
+        "question_ml": "വള്ളിക്ക് എത്ര സൂര്യപ്രകാശം ലഭിക്കുന്നു?",
+        "options_en": ["Full sun (7+ hours)", "Partial shade (3-7 hours)", "Heavy shade (<3 hours)"],
+        "options_ml": ["പൂർണ്ണ സൂര്യൻ (7+ മണിക്കൂർ)", "ഭാഗിക തണൽ (3-7 മണിക്കൂർ)", "കൂടുതൽ തണൽ (<3 മണിക്കൂർ)"]
+      },
+      {
+        "id": "watering",
+        "question_en": "How often is the vine watered?",
+        "question_ml": "വള്ളിക്ക് എത്ര തവണ വെള്ളം നൽകുന്നു?",
+        "options_en": ["Daily", "Every 2-3 days", "Weekly", "Rarely/Rain-fed"],
+        "options_ml": ["ദൈനംദിനം", "2-3 ദിവസത്തിലൊരിക്കൽ", "ആഴ്ചയിലൊരിക്കൽ", "അപൂർവ്വം/മഴ ആശ്രിതം"]
+      },
+      {
+        "id": "soil",
+        "question_en": "What is the soil condition?",
+        "question_ml": "മണ്ണിന്റെ അവസ്ഥ?",
+        "options_en": ["Dry/Cracked", "Moist/Normal", "Wet/Waterlogged"],
+        "options_ml": ["വരണ്ടത്/വിണ്ടത്", "ഈർപ്പം/സാധാരണ", "നനഞ്ഞത്/വെള്ളക്കെട്ട്"]
+      },
+      {
+        "id": "insects",
+        "question_en": "Any visible insects or pests?",
+        "question_ml": "കാണാവുന്ന കീടങ്ങൾ ഉണ്ടോ?",
+        "options_en": ["No insects visible", "Aphids/Mealybugs", "Leafhoppers", "Beetles"],
+        "options_ml": ["കീടങ്ങൾ ഇല്ല", "മുഞ്ഞ/മെഴ്സ്ലി ബഗ്", "ലീഫ്ഹോപ്പർ", "വണ്ടുകൾ"]
+      },
+      {
+        "id": "affected_part",
+        "question_en": "Which part is most affected?",
+        "question_ml": "ഏത് ഭാഗം കൂടുതൽ ബാധിച്ചിരിക്കുന്നു?",
+        "options_en": ["Old/Bottom leaves", "New/Top leaves", "Fruits/Bunches", "Stems/Canes"],
+        "options_ml": ["പഴയ/താഴത്തെ ഇലകൾ", "പുതിയ/മുകളിലെ ഇലകൾ", "കായ്കൾ/ക്ലസ്റ്റർ", "തണ്ട്/ചില്ലകൾ"]
+      }
+    ],
+    "diagnostic_rules": [
+      {
+        "condition": {"soil": "Wet/Waterlogged"},
+        "alternative_cause_en": "Grapes are sensitive to waterlogging — root rot and Esca disease risk is high. Improve drainage.",
+        "alternative_cause_ml": "മുന്തിരി വെള്ളക്കെട്ടിനോട് സെൻസിറ്റീവ് — ഡ്രെയിനേജ് മെച്ചപ്പെടുത്തുക."
+      },
+      {
+        "condition": {"sunlight": "Heavy shade (<3 hours)"},
+        "alternative_cause_en": "Insufficient sunlight causes powdery mildew and poor fruit development. Prune for better light.",
+        "alternative_cause_ml": "സൂര്യൻ കുറവ് പൗഡറി മിൽഡ്യൂ ഉണ്ടാക്കുന്നു."
+      },
+      {
+        "condition": {"insects": "Leafhoppers"},
+        "alternative_cause_en": "Leafhopper feeding causes white stippling — not a fungal disease.",
+        "alternative_cause_ml": "ലീഫ്ഹോപ്പർ ബാധ — ഇലയിലെ വെള്ള കുത്തുകൾ കീടം മൂലം."
+      }
+    ]
+  },
+  "Corn": {
+    "display_name_en": "Corn (Maize)",
+    "display_name_ml": "ചോളം",
+    "ideal_conditions": {
+      "sunlight": "Full sun (8+ hours/day)",
+      "watering": "Every 3-4 days, consistent moisture",
+      "soil": "Well-drained, fertile loam",
+      "temperature": "18-32°C"
+    },
+    "questions": [
+      {
+        "id": "sunlight",
+        "question_en": "How much sunlight does the crop receive?",
+        "question_ml": "വിളക്ക് എത്ര സൂര്യപ്രകാശം ലഭിക്കുന്നു?",
+        "options_en": ["Full sun (8+ hours)", "Partial shade (4-8 hours)", "Heavy shade (<4 hours)"],
+        "options_ml": ["പൂർണ്ണ സൂര്യൻ (8+ മണിക്കൂർ)", "ഭാഗിക തണൽ (4-8 മണിക്കൂർ)", "കൂടുതൽ തണൽ (<4 മണിക്കൂർ)"]
+      },
+      {
+        "id": "watering",
+        "question_en": "How often is the crop irrigated?",
+        "question_ml": "വിള എത്ര തവണ നനയ്ക്കുന്നു?",
+        "options_en": ["Daily", "Every 2-3 days", "Weekly", "Rarely/Rain-fed"],
+        "options_ml": ["ദൈനംദിനം", "2-3 ദിവസത്തിലൊരിക്കൽ", "ആഴ്ചയിലൊരിക്കൽ", "അപൂർവ്വം/മഴ ആശ്രിതം"]
+      },
+      {
+        "id": "soil",
+        "question_en": "What is the soil/field condition?",
+        "question_ml": "മണ്ണ്/വയലിന്റെ അവസ്ഥ?",
+        "options_en": ["Dry/Cracked", "Moist/Normal", "Wet/Waterlogged"],
+        "options_ml": ["വരണ്ടത്/വിണ്ടത്", "ഈർപ്പം/സാധാരണ", "നനഞ്ഞത്/വെള്ളക്കെട്ട്"]
+      },
+      {
+        "id": "insects",
+        "question_en": "Any visible insects?",
+        "question_ml": "കാണാവുന്ന കീടങ്ങൾ ഉണ്ടോ?",
+        "options_en": ["No insects visible", "Aphids", "Corn borers/Caterpillars", "Armyworms"],
+        "options_ml": ["കീടങ്ങൾ ഇല്ല", "മുഞ്ഞകൾ", "ചോള ബോറർ/കൂഴാമ്പുള്ളി", "ആർമിവേം"]
+      },
+      {
+        "id": "affected_part",
+        "question_en": "Which part is most affected?",
+        "question_ml": "ഏത് ഭാഗം കൂടുതൽ ബാധിച്ചിരിക്കുന്നു?",
+        "options_en": ["Lower leaves", "Upper leaves", "All leaves", "Cob/Tassels"],
+        "options_ml": ["താഴത്തെ ഇലകൾ", "മുകളിലെ ഇലകൾ", "എല്ലാ ഇലകളും", "കോബ്/ടാസൽ"]
+      }
+    ],
+    "diagnostic_rules": [
+      {
+        "condition": {"insects": "Corn borers/Caterpillars"},
+        "alternative_cause_en": "Corn borer infestation — holes in leaves and stems are feeding damage, not Northern Leaf Blight.",
+        "alternative_cause_ml": "ചോള ബോറർ ബാധ — ദ്വാരങ്ങൾ കീടം മൂലം."
+      },
+      {
+        "condition": {"sunlight": "Heavy shade (<4 hours)"},
+        "alternative_cause_en": "Insufficient sunlight causes Gray Leaf Spot-like symptoms. Ensure proper crop spacing.",
+        "alternative_cause_ml": "സൂര്യൻ കുറവ് ഗ്രേ ലീഫ് സ്പോട്ട് പോലുള്ള ലക്ഷണങ്ങൾ ഉണ്ടാക്കുന്നു."
+      },
+      {
+        "condition": {"watering": "Daily", "soil": "Wet/Waterlogged"},
+        "alternative_cause_en": "Waterlogging causes root rot — yellowing may not be rust disease.",
+        "alternative_cause_ml": "വെള്ളക്കെട്ട് മഞ്ഞ നിറം ഉണ്ടാക്കും, റസ്റ്റ് ആകണമെന്നില്ല."
+      }
+    ]
+  },
+  "Pepper": {
+    "display_name_en": "Pepper (Bell/Chilli)",
+    "display_name_ml": "കുരുമുളക്/മുളക്",
+    "ideal_conditions": {
+      "sunlight": "Full sun (6-8 hours/day)",
+      "watering": "Every 2-3 days, avoid waterlogging",
+      "soil": "Well-drained, rich sandy loam",
+      "temperature": "18-30°C"
+    },
+    "questions": [
+      {
+        "id": "sunlight",
+        "question_en": "How much sunlight does the plant receive?",
+        "question_ml": "ചെടിക്ക് എത്ര സൂര്യപ്രകാശം ലഭിക്കുന്നു?",
+        "options_en": ["Full sun (6+ hours)", "Partial shade (3-6 hours)", "Heavy shade (<3 hours)"],
+        "options_ml": ["പൂർണ്ണ സൂര്യൻ (6+ മണിക്കൂർ)", "ഭാഗിക തണൽ (3-6 മണിക്കൂർ)", "കൂടുതൽ തണൽ (<3 മണിക്കൂർ)"]
+      },
+      {
+        "id": "watering",
+        "question_en": "How often do you water?",
+        "question_ml": "നിങ്ങൾ എത്ര തവണ നനയ്ക്കുന്നു?",
+        "options_en": ["Daily", "Every 2-3 days", "Weekly", "Rarely/Irregular"],
+        "options_ml": ["ദൈനംദിനം", "2-3 ദിവസത്തിലൊരിക്കൽ", "ആഴ്ചയിലൊരിക്കൽ", "അപൂർവ്വം/ക്രമമില്ലാതെ"]
+      },
+      {
+        "id": "soil",
+        "question_en": "What is the soil condition?",
+        "question_ml": "മണ്ണിന്റെ അവസ്ഥ?",
+        "options_en": ["Dry/Cracked", "Moist/Normal", "Wet/Waterlogged"],
+        "options_ml": ["വരണ്ടത്/വിണ്ടത്", "ഈർപ്പം/സാധാരണ", "നനഞ്ഞത്/വെള്ളക്കെട്ട്"]
+      },
+      {
+        "id": "insects",
+        "question_en": "Any visible insects?",
+        "question_ml": "കാണാവുന്ന കീടങ്ങൾ ഉണ്ടോ?",
+        "options_en": ["No insects visible", "Aphids/Thrips", "Mites", "Whiteflies"],
+        "options_ml": ["കീടങ്ങൾ ഇല്ല", "മുഞ്ഞ/ത്രിപ്സ്", "മൈറ്റ്സ്", "വെള്ള ഈച്ചകൾ"]
+      },
+      {
+        "id": "affected_part",
+        "question_en": "Which part is most affected?",
+        "question_ml": "ഏത് ഭാഗം കൂടുതൽ ബാധിച്ചിരിക്കുന്നു?",
+        "options_en": ["Old/Bottom leaves", "New/Top leaves", "Fruits", "All leaves"],
+        "options_ml": ["പഴയ/താഴത്തെ ഇലകൾ", "പുതിയ/മുകളിലെ ഇലകൾ", "കായ്കൾ", "എല്ലാ ഇലകളും"]
+      }
+    ],
+    "diagnostic_rules": [
+      {
+        "condition": {"insects": "Aphids/Thrips"},
+        "alternative_cause_en": "Thrips or aphid damage — leaf distortion and silvery patches are pest symptoms, not bacterial spot.",
+        "alternative_cause_ml": "ത്രിപ്സ്/മുഞ്ഞ ബാധ — ഇല വളച്ചൊടിക്കൽ കീടം മൂലം."
+      },
+      {
+        "condition": {"insects": "Whiteflies"},
+        "alternative_cause_en": "Whitefly-transmitted virus suspected — yellowing and mosaic may be viral, not bacterial.",
+        "alternative_cause_ml": "വൈറ്റ്ഫ്ലൈ വൈറസ് — മഞ്ഞ പൊട്ടു ബാക്ടീരിയൽ ആകണമെന്നില്ല."
+      },
+      {
+        "condition": {"watering": "Daily", "soil": "Wet/Waterlogged"},
+        "alternative_cause_en": "Overwatering causes Phytophthora root rot — wilting despite wet soil is a key symptom.",
+        "alternative_cause_ml": "അമിത നനയ്ക്കൽ ഫൈറ്റോഫ്ത്തോറ വേര് ചീയൽ ഉണ്ടാക്കുന്നു."
+      }
+    ]
+  }
+}

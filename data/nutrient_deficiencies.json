@@ -1,0 +1,67 @@
+{
+  "nitrogen": {
+    "name_en": "Nitrogen Deficiency",
+    "name_ml": "നൈട്രജൻ കുറവ്",
+    "symptom_clue_en": "Older leaves turn yellow. Plant growth slows.",
+    "symptom_clue_ml": "പഴയ ഇലകൾ പതുക്കെ മഞ്ഞയായി മാറുന്നു. ചെടിയുടെ വളർച്ച മന്ദഗതിയാകും.",
+    "quick_fix_en": "Apply Urea @ 10g per plant and water properly.",
+    "quick_fix_ml": "ഓരോ ചെടിക്കും ഏകദേശം 10 ഗ്രാം യൂറിയ നൽകി നന്നായി നനയ്ക്കുക.",
+    "organic_en": "Use cow dung manure or vermicompost.",
+    "organic_ml": "പശുവളം അല്ലെങ്കിൽ വേം കമ്പോസ്റ്റ് ചേർക്കുക."
+  },
+
+  "phosphorus": {
+    "name_en": "Phosphorus Deficiency",
+    "name_ml": "ഫോസ്ഫറസ് കുറവ്",
+    "symptom_clue_en": "Leaves become dark green or purplish. Poor root growth.",
+    "symptom_clue_ml": "ഇലകൾ ഇരുണ്ട പച്ചയോ ധൂമ്രനിറമോ ആകുന്നു. വേരുകളുടെ വളർച്ച കുറയുന്നു.",
+    "quick_fix_en": "Apply DAP fertilizer near the roots.",
+    "quick_fix_ml": "DAP വളം വേരിനടുത്ത് മണ്ണിൽ ചേർക്കുക.",
+    "organic_en": "Use bone meal.",
+    "organic_ml": "എല്ലുപൊടി ഉപയോഗിക്കാം."
+  },
+
+  "potassium": {
+    "name_en": "Potassium Deficiency",
+    "name_ml": "പൊട്ടാസ്യം കുറവ്",
+    "symptom_clue_en": "Leaf edges turn brown or burnt.",
+    "symptom_clue_ml": "ഇലയുടെ അറ്റങ്ങൾ തവിട്ടുനിറമായി കരിഞ്ഞതുപോലെ കാണപ്പെടുന്നു.",
+    "quick_fix_en": "Apply Potash fertilizer in small quantity.",
+    "quick_fix_ml": "പൊട്ടാഷ് വളം ചെറിയ അളവിൽ നൽകുക.",
+    "organic_en": "Use wood ash in small quantity.",
+    "organic_ml": "വിറകുചാരം ചെറിയ അളവിൽ ചേർക്കാം."
+  },
+
+  "calcium": {
+    "name_en": "Calcium Deficiency",
+    "name_ml": "കാൽസ്യം കുറവ്",
+    "symptom_clue_en": "Black spots at fruit bottom (blossom end rot).",
+    "symptom_clue_ml": "കായിന്റെ അടിഭാഗത്ത് കറുത്ത പാട് കാണപ്പെടുന്നു (പൂമ്പൊട്ട് അറ്റം ചീയൽ).",
+    "quick_fix_en": "Spray Calcium Nitrate solution on leaves.",
+    "quick_fix_ml": "കാൽസ്യം നൈട്രേറ്റ് ദ്രാവകം ഇലയിൽ സ്പ്രേ ചെയ്യുക.",
+    "organic_en": "Use crushed eggshells.",
+    "organic_ml": "തകർത്ത മുട്ടത്തോടുകൾ മണ്ണിൽ ചേർക്കുക."
+  },
+
+  "magnesium": {
+    "name_en": "Magnesium Deficiency",
+    "name_ml": "മഗ്നീഷ്യം കുറവ്",
+    "symptom_clue_en": "Yellowing between leaf veins (veins remain green).",
+    "symptom_clue_ml": "ഇലയുടെ ഞരമ്പുകൾ പച്ചയായി നിൽക്കുമ്പോൾ ഇടയ്ക്ക് മഞ്ഞ നിറം കാണപ്പെടുന്നു.",
+    "quick_fix_en": "Spray Epsom salt solution.",
+    "quick_fix_ml": "എപ്സം ഉപ്പ് ദ്രാവകം ഇലയിൽ സ്പ്രേ ചെയ്യുക.",
+    "organic_en": "Use dolomite lime.",
+    "organic_ml": "ഡോളമൈറ്റ് ചുണ്ണാമ്പ് ഉപയോഗിക്കാം."
+  },
+
+  "iron": {
+    "name_en": "Iron Deficiency",
+    "name_ml": "ഐറൺ കുറവ്",
+    "symptom_clue_en": "New leaves turn yellow but veins stay green.",
+    "symptom_clue_ml": "പുതിയ ഇലകൾ മഞ്ഞയാകുന്നു, പക്ഷേ ഞരമ്പുകൾ പച്ചയായി തുടരുന്നു.",
+    "quick_fix_en": "Spray Ferrous Sulfate solution.",
+    "quick_fix_ml": "ഫെറസ് സൾഫേറ്റ് ദ്രാവകം ഇലയിൽ സ്പ്രേ ചെയ്യുക.",
+    "organic_en": "Add compost to improve soil quality.",
+    "organic_ml": "മണ്ണിന്റെ ഗുണനിലവാരം മെച്ചപ്പെടുത്താൻ കമ്പോസ്റ്റ് ചേർക്കുക."
+  }
+}

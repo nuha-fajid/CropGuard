@@ -1,0 +1,161 @@
+{% extends "base.html" %}
+{% block content %}
+<style>
+    .home-wrapper {
+        min-height: 82vh;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        padding: 20px;
+        position: relative;
+        z-index: 1;
+    }
+
+    /* Compact Logo */
+    .hero-logo {
+        width: 54px;
+        height: 54px;
+        background: linear-gradient(135deg, var(--green), #1a5c35);
+        border-radius: 15px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-bottom: 18px;
+        box-shadow: 0 8px 16px rgba(0,0,0,0.12);
+    }
+    .hero-logo svg { width: 26px; fill: #0d1a10; }
+
+    /* Balanced Typography */
+    .hero-title {
+        font-family: 'Syne', sans-serif;
+        font-size: 2.8rem; /* Scaled down for a classier look */
+        font-weight: 800;
+        line-height: 1.1;
+        letter-spacing: -1.2px;
+        margin-bottom: 8px;
+    }
+    .hero-title span { color: var(--green); }
+
+    .hero-subtitle {
+        font-size: 0.95rem; /* Formal & clear */
+        color: var(--muted);
+        max-width: 440px;
+        line-height: 1.6;
+        margin-bottom: 32px;
+        font-weight: 400;
+        opacity: 0.9;
+    }
+
+    /* Actions */
+    .cta-group {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 16px;
+    }
+
+    .btn-start {
+        background: var(--green);
+        color: #0d1a10;
+        padding: 14px 36px;
+        border-radius: 10px; /* Modern soft-square */
+        text-decoration: none;
+        font-family: 'Syne', sans-serif;
+        font-weight: 700;
+        font-size: 0.95rem;
+        transition: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        box-shadow: 0 4px 12px rgba(61, 220, 132, 0.15);
+    }
+    .btn-start:hover { 
+        transform: translateY(-2px); 
+        box-shadow: 0 6px 18px rgba(61, 220, 132, 0.25);
+        filter: brightness(1.05);
+    }
+
+    .btn-tips-link {
+        color: var(--muted);
+        text-decoration: none;
+        font-weight: 500;
+        font-size: 0.85rem;
+        transition: 0.3s;
+        border-bottom: 1px solid transparent;
+    }
+    .btn-tips-link:hover { 
+        color: var(--green); 
+        border-bottom-color: var(--green);
+    }
+
+    /* Minimalist Technical Stats */
+    .home-stats {
+        margin-top: 45px;
+        display: flex;
+        gap: 30px;
+        padding-top: 20px;
+        border-top: 1px solid rgba(255,255,255,0.05);
+    }
+    .stat-box { text-align: center; }
+    .stat-val { display: block; font-weight: 700; font-size: 0.9rem; color: #fff; }
+    .stat-lab { 
+        font-size: 0.6rem; 
+        color: var(--muted); 
+        text-transform: uppercase; 
+        letter-spacing: 1px; 
+    }
+
+    @media (max-width: 480px) {
+        .hero-title { font-size: 2.2rem; }
+        .hero-subtitle { font-size: 0.85rem; }
+    }
+</style>
+
+<div class="home-wrapper">
+    <div class="hero-logo">
+        <svg viewBox="0 0 24 24"><path d="M17 8C8 10 5.9 16.17 3.82 21.34L5.71 22l1-2.3A4.49 4.49 0 008 20C19 20 22 3 22 3c-1 2-8 5-8 5 0-2 2-4 2-4-6.41.65-9 6.97-9 10.17A4 4 0 005.83 18 13.34 13.34 0 018 11c4-5 9-3 9-3z"/></svg>
+    </div>
+
+    <h1 class="hero-title">Crop<span>Guard</span></h1>
+    
+    <p class="hero-subtitle">
+        {% if lang == 'en' %}
+        Your digital expert for plant health and organic solutions.
+        {% else %}
+        സസ്യരോഗങ്ങൾക്കും പരിഹാരങ്ങൾക്കുമായി ഒരു ഡിജിറ്റൽ വിദഗ്ദ്ധൻ.
+        {% endif %}
+    </p>
+
+    <div class="cta-group">
+        <a href="/select_plant" class="btn-start">
+            {% if lang == 'en' %}START ANALYSIS{% else %}പരിശോധന ആരംഭിക്കുക{% endif %}
+        </a>
+
+        <a href="/tips" class="btn-tips-link">
+            {% if lang == 'en' %}New to planting?{% else %}കൃഷിയിൽ പുതിയതാണോ?{% endif %}
+        </a>
+    </div>
+
+    <div class="home-stats">
+        <div class="stat-box">
+            <span class="stat-val">98%</span>
+            <span class="stat-lab">
+                {% if lang == 'en' %}ACCURACY{% else %}കൃത്യത{% endif %}
+            </span>
+        </div>
+        <div class="stat-box">
+            <span class="stat-val">CNN</span>
+            <span class="stat-lab">
+                {% if lang == 'en' %}POWERED{% else %}അധിഷ്ഠിതം{% endif %}
+            </span>
+        </div>
+        <div class="stat-box">
+            <span class="stat-val">
+                {% if lang == 'en' %}ORGANIC{% else %}ജൈവ{% endif %}
+            </span>
+            <span class="stat-lab">
+                {% if lang == 'en' %}REMEDIES{% else %}പരിഹാരങ്ങൾ{% endif %}
+            </span>
+        </div>
+    </div>
+</div>
+{% endblock %}

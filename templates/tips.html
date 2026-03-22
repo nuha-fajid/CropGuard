@@ -1,0 +1,190 @@
+{% extends "base.html" %}
+{% block content %}
+<style>
+    .tips-container {
+        max-width: 1000px;
+        margin: 0 auto;
+        padding: 40px 20px 100px;
+        position: relative;
+        z-index: 1;
+    }
+
+    .tips-header { text-align: center; margin-bottom: 50px; }
+    .tips-title { font-family: 'Syne', sans-serif; font-size: clamp(2rem, 8vw, 3rem); font-weight: 800; color: #fff; }
+    .tips-title span { color: var(--green); }
+    
+    /* The 6+6 Grid Layout */
+    .tips-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+        gap: 24px;
+    }
+
+    .tip-card {
+        background: var(--card);
+        border: 1px solid var(--border);
+        border-radius: 20px;
+        padding: 24px;
+        display: flex;
+        gap: 20px;
+        transition: all 0.3s ease;
+    }
+    .tip-card:hover { 
+        transform: translateY(-5px); 
+        border-color: var(--green);
+        box-shadow: 0 10px 30px rgba(61, 220, 132, 0.05);
+    }
+
+    .tip-icon {
+        font-size: 2rem;
+        flex-shrink: 0;
+        background: rgba(61, 220, 132, 0.1);
+        width: 60px;
+        height: 60px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: 15px;
+    }
+
+    .tip-content h3 {
+        font-family: 'Syne', sans-serif;
+        font-weight: 700;
+        font-size: 1.1rem;
+        color: var(--green);
+        margin-bottom: 8px;
+    }
+
+    .tip-content p {
+        font-size: 0.9rem;
+        line-height: 1.6;
+        color: var(--text);
+        opacity: 0.8;
+    }
+
+    .back-btn {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        color: var(--muted);
+        text-decoration: none;
+        margin-bottom: 30px;
+        font-weight: 600;
+    }
+    .back-btn:hover { color: var(--green); }
+</style>
+
+<div class="tips-container">
+    <a href="/" class="back-btn">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+        {% if lang == 'en' %}Back to Home{% else %}തിരികെ പോകുക{% endif %}
+    </a>
+
+    <header class="tips-header">
+    <h1 class="tips-title">
+        {% if lang == 'en' %}Pro<span>Tips</span>{% else %}കൃഷി<span>പാഠങ്ങൾ</span>{% endif %}
+    </h1>
+    <p class="tips-subtitle">
+        {% if lang == 'en' %}Sustainable gardening practices.{% else %}മികച്ച കൃഷിരീതികൾ.{% endif %}
+    </p>
+</header>
+
+    <div class="tips-grid">
+        <div class="tip-card">
+            <div class="tip-icon">💧</div>
+            <div class="tip-content">
+                <h3>{% if lang == 'en' %}Finger Test{% else %}നനയ്ക്കേണ്ട രീതി{% endif %}</h3>
+                <p>{% if lang == 'en' %}Always check soil moisture with your finger before watering. Overwatering kills more plants than underwatering.{% else %}നനയ്ക്കുന്നതിന് മുമ്പ് വിരൽ ഉപയോഗിച്ച് മണ്ണിന്റെ ഈർപ്പം പരിശോധിക്കുക. അമിതമായി നനയ്ക്കുന്നത് ചെടി നശിക്കാൻ കാരണമാകും.{% endif %}</p>
+            </div>
+        </div>
+
+        <div class="tip-card">
+            <div class="tip-icon">☀️</div>
+            <div class="tip-content">
+                <h3>{% if lang == 'en' %}Morning Sun{% else %}സൂര്യപ്രകാശം{% endif %}</h3>
+                <p>{% if lang == 'en' %}Morning sunlight is best. If your balcony gets harsh afternoon sun, use a green net to protect delicate leaves.{% else %}രാവിലെയുള്ള വെയിലാണ് ചെടികൾക്ക് നല്ലത്. ഉച്ചയ്ക്കത്തെ കഠിനമായ വെയിലിൽ നിന്ന് ചെടികളെ സംരക്ഷിക്കാൻ നെറ്റുകൾ ഉപയോഗിക്കാം.{% endif %}</p>
+            </div>
+        </div>
+
+        <div class="tip-card">
+            <div class="tip-icon">🪴</div>
+            <div class="tip-content">
+                <h3>{% if lang == 'en' %}Drainage Holes{% else %}വെള്ളം വാർന്നുപോകാൻ{% endif %}</h3>
+                <p>{% if lang == 'en' %}Ensure pots have holes. Place a few small stones at the bottom to prevent soil from blocking the water flow.{% else %}ചട്ടികൾക്ക് താഴെ സുഷിരങ്ങൾ ഉണ്ടെന്ന് ഉറപ്പാക്കുക. വെള്ളം തടസ്സമില്ലാതെ പോകാൻ ചട്ടിക്ക് താഴെ ചെറിയ കല്ലുകൾ ഇടുക.{% endif %}</p>
+            </div>
+        </div>
+
+        <div class="tip-card">
+            <div class="tip-icon">🌿</div>
+            <div class="tip-content">
+                <h3>{% if lang == 'en' %}Neem Oil Spray{% else %}വേപ്പെണ്ണ മിശ്രിതം{% endif %}</h3>
+                <p>{% if lang == 'en' %}Spray diluted neem oil once a month. It acts as a natural shield against most pests in Kerala's climate.{% else %}മാസത്തിലൊരിക്കൽ വേപ്പെണ്ണ മിശ്രിതം തളിക്കുക. ഇത് ചെടികൾക്ക് ഒരു ജൈവ സുരക്ഷാ കവചമായി പ്രവർത്തിക്കും.{% endif %}</p>
+            </div>
+        </div>
+
+        <div class="tip-card">
+            <div class="tip-icon">🍌</div>
+            <div class="tip-content">
+                <h3>{% if lang == 'en' %}Kitchen Waste{% else %}അടുക്കള മാലിന്യം{% endif %}</h3>
+                <p>{% if lang == 'en' %}Banana peels are rich in Potassium. Dry them and grind them into the soil for bigger, healthier flowers.{% else %}പഴത്തൊലി പൊടിച്ചു മണ്ണിൽ ചേർക്കുന്നത് ചെടികൾക്ക് പൊട്ടാസ്യം ലഭിക്കാനും നന്നായി പൂക്കാനും സഹായിക്കും.{% endif %}</p>
+            </div>
+        </div>
+
+        <div class="tip-card">
+            <div class="tip-icon">🌬️</div>
+            <div class="tip-content">
+                <h3>{% if lang == 'en' %}Space Them Out{% else %}വായുസഞ്ചാരം{% endif %}</h3>
+                <p>{% if lang == 'en' %}Don't crowd your pots. Good airflow between plants prevents fungal diseases from spreading.{% else %}ചട്ടികൾ തമ്മിൽ കൃത്യമായ അകലം പാലിക്കുക. വായുസഞ്ചാരം നന്നായി നടന്നാൽ കുമിൾ രോഗങ്ങൾ കുറയും.{% endif %}</p>
+            </div>
+        </div>
+
+        <div class="tip-card">
+            <div class="tip-icon">🧹</div>
+            <div class="tip-content">
+                <h3>{% if lang == 'en' %}Dust the Leaves{% else %}ഇലകൾ വൃത്തിയാക്കാം{% endif %}</h3>
+                <p>{% if lang == 'en' %}Wipe large leaves with a damp cloth. Dust blocks sunlight and prevents the plant from breathing.{% else %}വലിയ ഇലകളിലെ പൊടി നനഞ്ഞ തുണി ഉപയോഗിച്ച് തുടയ്ക്കുക. പൊടി പടരുന്നത് ചെടിയുടെ വളർച്ചയെ ബാധിക്കും.{% endif %}</p>
+            </div>
+        </div>
+
+        <div class="tip-card">
+            <div class="tip-icon">🏜️</div>
+            <div class="tip-content">
+                <h3>{% if lang == 'en' %}Soil Quality{% else %}മണ്ണിന്റെ ഗുണനിലവാരം{% endif %}</h3>
+                <p>{% if lang == 'en' %}Avoid heavy clay. Use a mix of coco-peat, compost, and red soil to keep the roots light and airy.{% else %}കളിമണ്ണ് ഒഴിവാക്കി ചകിരിച്ചോറും കമ്പോസ്റ്റും ചേർത്ത മിശ്രിതം ഉപയോഗിക്കുന്നത് വേരുകൾക്ക് വളരാൻ നല്ലതാണ്.{% endif %}</p>
+            </div>
+        </div>
+
+        <div class="tip-card">
+            <div class="tip-icon">✂️</div>
+            <div class="tip-content">
+                <h3>{% if lang == 'en' %}Deadheading{% else %}കൊമ്പുകോതൽ{% endif %}</h3>
+                <p>{% if lang == 'en' %}Remove dead flowers and yellow leaves immediately so the plant focuses energy on new growth.{% else %}വാടിയ പൂക്കളും മഞ്ഞച്ച ഇലകളും ഉടൻ നീക്കം ചെയ്യുക. ഇത് പുതിയ ശാഖകൾ വളരാൻ സഹായിക്കും.{% endif %}</p>
+            </div>
+        </div>
+
+        <div class="tip-card">
+            <div class="tip-icon">🧂</div>
+            <div class="tip-content">
+                <h3>{% if lang == 'en' %}Epsom Salt{% else %}എപ്സം സാൾട്ട്{% endif %}</h3>
+                <p>{% if lang == 'en' %}A pinch of Epsom salt in a liter of water makes leaves greener and prevents curling.{% else %}ഒരു ലിറ്റർ വെള്ളത്തിൽ അല്പം എപ്സം സാൾട്ട് ചേർത്ത് തളിക്കുന്നത് ഇലകൾക്ക് കൂടുതൽ പച്ചപ്പ് നൽകും.{% endif %}</p>
+            </div>
+        </div>
+
+        <div class="tip-card">
+            <div class="tip-icon">🥢</div>
+            <div class="tip-content">
+                <h3>{% if lang == 'en' %}Stake Your Plants{% else %}താങ്ങു നൽകുക{% endif %}</h3>
+                <p>{% if lang == 'en' %}Give vertical support to tall plants like Tomatoes or Chillies to prevent the stem from breaking.{% else %}തക്കാളി, മുളക് തുടങ്ങിയ ചെടികൾക്ക് കാറ്റിൽ ഒടിഞ്ഞു പോകാതിരിക്കാൻ ചെറിയ കമ്പുകൾ ഉപയോഗിച്ച് താങ്ങു നൽകുക.{% endif %}</p>
+            </div>
+        </div>
+
+        <div class="tip-card">
+            <div class="tip-icon">👁️</div>
+            <div class="tip-content">
+                <h3>{% if lang == 'en' %}Daily Check{% else %}ദിവസവും ശ്രദ്ധിക്കുക{% endif %}</h3>
+                <p>{% if lang == 'en' %}The best fertilizer is the gardener's shadow. Look at your plants every day to catch issues early.{% else %}ദിവസവും ചെടികളെ നിരീക്ഷിക്കുക. രോഗങ്ങൾ തുടക്കത്തിലേ കണ്ടെത്താൻ ഇത് സഹായിക്കും.{% endif %}</p>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

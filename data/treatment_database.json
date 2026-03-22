@@ -1,0 +1,2866 @@
+{
+  "plant_Tomato___Late_blight": {
+    "common_name_en": "Tomato Late Blight",
+    "common_name_ml": "തക്കാളി ലേറ്റ് ബ്ലൈറ്റ്",
+    "severity": "High",
+    "type": "Fungal",
+    "symptoms_en": [
+      "Dark brown spots on leaves with white fuzzy growth",
+      "Water-soaked lesions on stems",
+      "Rapid spread in cool, wet conditions",
+      "Fruit develops brown rot"
+    ],
+    "symptoms_ml": [
+      "ഇലകളിൽ ഇരുണ്ട തവിട്ട് പാടുകൾ, വെളുത്ത പൂപ്പൽ",
+      "തണ്ടിൽ വെള്ളം കയറിയ പോലുള്ള മുറിവുകൾ",
+      "തണുത്തതും നനഞ്ഞതുമായ അവസ്ഥയിൽ വേഗത്തിൽ പടരുന്നു",
+      "പഴങ്ങൾ തവിട്ടുനിറത്തിൽ ചീയുന്നു"
+    ],
+    "treatment_en": [
+      "Remove and destroy all infected leaves immediately",
+      "Apply copper-based fungicide (Bordeaux mixture: 1% solution)",
+      "Spray Mancozeb 75% WP @ 2.5g per liter of water",
+      "Repeat application every 7-10 days",
+      "Improve air circulation by pruning",
+      "Avoid overhead watering - water at soil level"
+    ],
+    "treatment_ml": [
+      "ബാധിച്ച ഇലകൾ ഉടൻ നീക്കം ചെയ്ത് നശിപ്പിക്കുക",
+      "ചെമ്പ് അടിസ്ഥാനമാക്കിയ കുമിൾനാശിനി പ്രയോഗിക്കുക (ബോർഡോ മിശ്രിതം: 1% ലായനി)",
+      "മാൻകോസെബ് 75% WP @ 2.5 ഗ്രാം ഒരു ലിറ്റർ വെള്ളത്തിൽ സ്പ്രേ ചെയ്യുക",
+      "7-10 ദിവസം കൂടുമ്പോൾ ആവർത്തിക്കുക",
+      "വള്ളിമുറിച്ച് വായുസഞ്ചാരം മെച്ചപ്പെടുത്തുക",
+      "മുകളിൽ നിന്ന് വെള്ളം ഒഴിക്കരുത് - മണ്ണിന്റെ തലത്തിൽ നനയ്ക്കുക"
+    ],
+    "prevention_en": [
+      "Plant resistant varieties",
+      "Maintain proper plant spacing (60-90 cm)",
+      "Remove plant debris after harvest",
+      "Avoid working with wet plants",
+      "Rotate crops every 3 years"
+    ],
+    "prevention_ml": [
+      "രോഗപ്രതിരോധ ഇനങ്ങൾ നടുക",
+      "ശരിയായ ചെടി അകലം പാലിക്കുക (60-90 സെ.മി.)",
+      "വിളവെടുപ്പിന് ശേഷം ചെടി അവശിഷ്ടങ്ങൾ നീക്കം ചെയ്യുക",
+      "നനഞ്ഞ ചെടികളുമായി പ്രവർത്തിക്കരുത്",
+      "3 വർഷത്തിലൊരിക്കൽ വിള മാറ്റുക"
+    ]
+  },
+
+  "plant_Tomato___healthy": {
+    "common_name_en": "Healthy Tomato Plant",
+    "common_name_ml": "ആരോഗ്യമുള്ള തക്കാളി ചെടി",
+    "severity": "None",
+    "type": "Healthy",
+    "symptoms_en": ["No disease detected", "Plant appears healthy"],
+    "symptoms_ml": ["രോഗമൊന്നും കണ്ടെത്തിയില്ല", "ചെടി ആരോഗ്യത്തോടെയാണ്"],
+    "treatment_en": [
+      "Continue regular care and monitoring",
+      "Maintain proper watering schedule",
+      "Apply balanced fertilizer as needed",
+      "Monitor for any changes in plant health"
+    ],
+    "treatment_ml": [
+      "പതിവ് പരിചരണവും നിരീക്ഷണവും തുടരുക",
+      "ശരിയായ നനയ്ക്കൽ ഷെഡ്യൂൾ പാലിക്കുക",
+      "ആവശ്യമുള്ളപ്പോൾ സമതുലിതമായ വളം പ്രയോഗിക്കുക",
+      "ചെടിയുടെ ആരോഗ്യത്തിൽ എന്തെങ്കിലും മാറ്റങ്ങൾക്കായി നിരീക്ഷിക്കുക"
+    ],
+    "prevention_en": [
+      "Maintain plant health through proper care",
+      "Regular inspection for early problem detection",
+      "Proper spacing for air circulation",
+      "Use disease-free seeds"
+    ],
+    "prevention_ml": [
+      "ശരിയായ പരിചരണത്തിലൂടെ ചെടിയുടെ ആരോഗ്യം നിലനിർത്തുക",
+      "നേരത്തെ പ്രശ്നം കണ്ടെത്താൻ പതിവ് പരിശോധന",
+      "വായുസഞ്ചാരത്തിനായി ശരിയായ അകലം",
+      "രോഗമില്ലാത്ത വിത്തുകൾ ഉപയോഗിക്കുക"
+    ]
+  },
+
+  "plant_Grape___healthy": {
+    "common_name_en": "Healthy Grape Plant",
+    "common_name_ml": "ആരോഗ്യമുള്ള മുന്തിരി ചെടി",
+    "severity": "None",
+    "type": "Healthy",
+    "symptoms_en": ["No disease detected", "Plant appears healthy"],
+    "symptoms_ml": ["രോഗമൊന്നും കണ്ടെത്തിയില്ല", "ചെടി ആരോഗ്യത്തോടെയാണ്"],
+    "treatment_en": [
+      "Continue regular care",
+      "Prune properly for air circulation",
+      "Monitor for pests and diseases",
+      "Apply nutrients as per soil test"
+    ],
+    "treatment_ml": [
+      "പതിവ് പരിചരണം തുടരുക",
+      "വായുസഞ്ചാരത്തിനായി ശരിയായി വള്ളിമുറിക്കുക",
+      "കീടങ്ങൾക്കും രോഗങ്ങൾക്കുമായി നിരീക്ഷിക്കുക",
+      "മണ്ണ് പരിശോധന അനുസരിച്ച് പോഷകങ്ങൾ പ്രയോഗിക്കുക"
+    ],
+    "prevention_en": [
+      "Annual pruning for sunlight penetration",
+      "Remove fallen leaves and debris",
+      "Proper trellis management",
+      "Balanced nutrition"
+    ],
+    "prevention_ml": [
+      "സൂര്യപ്രകാശം കടന്നുവരാൻ വാർഷിക വള്ളിമുറിക്കൽ",
+      "വീണ ഇലകളും അവശിഷ്ടങ്ങളും നീക്കം ചെയ്യുക",
+      "ശരിയായ കമ്പി കയറ്റൽ മാനേജ്മെന്റ്",
+      "സമതുലിത പോഷണം"
+    ]
+  },
+
+  "plant_Orange___Haunglongbing_(Citrus_greening)": {
+    "common_name_en": "Citrus Greening Disease",
+    "common_name_ml": "നാരങ്ങ ഗ്രീനിംഗ് രോഗം",
+    "severity": "Very High",
+    "type": "Bacterial",
+    "symptoms_en": [
+      "Yellowing of leaves in blotchy patterns",
+      "Lopsided, bitter fruits",
+      "Premature fruit drop",
+      "Tree decline and death"
+    ],
+    "symptoms_ml": [
+      "പാടകളുള്ള മാതിരിയിൽ ഇലകൾ മഞ്ഞ വരൽ",
+      "വളഞ്ഞതും കയ്പുള്ളതുമായ പഴങ്ങൾ",
+      "സമയത്തിന് മുമ്പ് പഴം കൊഴിയൽ",
+      "മരം ക്ഷയിച്ച് മരിക്കൽ"
+    ],
+    "treatment_en": [
+      "Remove and destroy infected trees immediately",
+      "Control psyllid vectors with insecticides",
+      "Apply Imidacloprid @ 0.5ml per liter for psyllid control",
+      "Plant only certified disease-free nursery stock",
+      "No cure available - focus on prevention"
+    ],
+    "treatment_ml": [
+      "രോഗബാധിതമായ മരങ്ങൾ ഉടൻ നീക്കം ചെയ്ത് നശിപ്പിക്കുക",
+      "കീടനാശിനികൾ ഉപയോഗിച്ച് സൈലിഡ് വാഹകരെ നിയന്ത്രിക്കുക",
+      "സൈലിഡ് നിയന്ത്രണത്തിനായി ഇമിഡാക്ലോപ്രിഡ് @ 0.5 മി.ലി. ഒരു ലിറ്ററിൽ പ്രയോഗിക്കുക",
+      "സർട്ടിഫൈഡ് രോഗമില്ലാത്ത തൈകൾ മാത്രം നടുക",
+      "ചികിത്സ ലഭ്യമല്ല - പ്രതിരോധത്തിൽ ശ്രദ്ധിക്കുക"
+    ],
+    "prevention_en": [
+      "Use certified disease-free planting material",
+      "Control Asian citrus psyllid populations",
+      "Quarantine new plants before planting",
+      "Regular monitoring and early detection"
+    ],
+    "prevention_ml": [
+      "സർട്ടിഫൈഡ് രോഗമില്ലാത്ത നടീൽ സാമഗ്രികൾ ഉപയോഗിക്കുക",
+      "ഏഷ്യൻ സിട്രസ് സൈലിഡ് ജനസംഖ്യ നിയന്ത്രിക്കുക",
+      "നടുന്നതിന് മുമ്പ് പുതിയ ചെടികൾ ക്വാറന്റൈൻ ചെയ്യുക",
+      "പതിവ് നിരീക്ഷണവും നേരത്തെ കണ്ടെത്തലും"
+    ]
+  },
+
+  "plant_Soybean___healthy": {
+    "common_name_en": "Healthy Soybean Plant",
+    "common_name_ml": "ആരോഗ്യമുള്ള സോയാബീൻ ചെടി",
+    "severity": "None",
+    "type": "Healthy",
+    "symptoms_en": ["No disease detected", "Plant appears healthy"],
+    "symptoms_ml": ["രോഗമൊന്നും കണ്ടെത്തിയില്ല", "ചെടി ആരോഗ്യത്തോടെയാണ്"],
+    "treatment_en": [
+      "Continue regular monitoring",
+      "Maintain proper field drainage",
+      "Follow recommended fertilizer schedule",
+      "Scout for pests regularly"
+    ],
+    "treatment_ml": [
+      "പതിവ് നിരീക്ഷണം തുടരുക",
+      "ശരിയായ വയൽ നീർവാർച്ച നിലനിർത്തുക",
+      "ശുപാർശ ചെയ്ത വള ഷെഡ്യൂൾ പിന്തുടരുക",
+      "കീടങ്ങൾക്കായി പതിവായി പരിശോധിക്കുക"
+    ],
+    "prevention_en": [
+      "Use disease-resistant varieties",
+      "Practice crop rotation with non-legumes",
+      "Maintain proper row spacing",
+      "Avoid overhead irrigation"
+    ],
+    "prevention_ml": [
+      "രോഗപ്രതിരോധ ഇനങ്ങൾ ഉപയോഗിക്കുക",
+      "പയർവർഗ്ഗമല്ലാത്തവയുമായി വിള മാറ്റം അനുസരിക്കുക",
+      "ശരിയായ നിര അകലം പാലിക്കുക",
+      "മുകളിൽ നിന്ന് നനയ്ക്കുന്നത് ഒഴിവാക്കുക"
+    ]
+  },
+
+  "plant_Squash___Powdery_mildew": {
+    "common_name_en": "Squash Powdery Mildew",
+    "common_name_ml": "സ്ക്വാഷ് പൗഡറി മിൽഡ്യൂ",
+    "severity": "Medium",
+    "type": "Fungal",
+    "symptoms_en": [
+      "White powdery spots on leaves and stems",
+      "Spots enlarge and merge",
+      "Leaves turn yellow and die",
+      "Reduced fruit quality"
+    ],
+    "symptoms_ml": [
+      "ഇലകളിലും തണ്ടുകളിലും വെളുത്ത പൊടി പോലുള്ള പാടുകൾ",
+      "പാടുകൾ വലുതാകുകയും ചേരുകയും ചെയ്യുന്നു",
+      "ഇലകൾ മഞ്ഞയായി മരിക്കുന്നു",
+      "പഴത്തിന്റെ ഗുണനിലവാരം കുറയുന്നു"
+    ],
+    "treatment_en": [
+      "Apply Sulfur 80% WP @ 2g per liter",
+      "Spray Carbendazim 50% WP @ 1g per liter",
+      "Use neem oil @ 5ml per liter as organic option",
+      "Repeat spray every 10 days",
+      "Remove and destroy heavily infected leaves"
+    ],
+    "treatment_ml": [
+      "സൾഫർ 80% WP @ 2 ഗ്രാം ഒരു ലിറ്ററിൽ പ്രയോഗിക്കുക",
+      "കാർബൻഡാസിം 50% WP @ 1 ഗ്രാം ഒരു ലിറ്ററിൽ സ്പ്രേ ചെയ്യുക",
+      "ജൈവ ഓപ്ഷനായി വേപ്പെണ്ണ @ 5 മി.ലി. ഒരു ലിറ്ററിൽ ഉപയോഗിക്കുക",
+      "10 ദിവസം കൂടുമ്പോൾ സ്പ്രേ ആവർത്തിക്കുക",
+      "കഠിനമായി രോഗം ബാധിച്ച ഇലകൾ നീക്കം ചെയ്ത് നശിപ്പിക്കുക"
+    ],
+    "prevention_en": [
+      "Plant resistant varieties",
+      "Provide adequate spacing for air flow",
+      "Avoid wetting foliage when watering",
+      "Remove old plant debris"
+    ],
+    "prevention_ml": [
+      "പ്രതിരോധ ഇനങ്ങൾ നടുക",
+      "വായുസഞ്ചാരത്തിനായി മതിയായ അകലം നൽകുക",
+      "നനയ്ക്കുമ്പോൾ ഇലകൾ നനയുന്നത് ഒഴിവാക്കുക",
+      "പഴയ ചെടി അവശിഷ്ടങ്ങൾ നീക്കം ചെയ്യുക"
+    ]
+  },
+
+  "plant_Potato___healthy": {
+    "common_name_en": "Healthy Potato Plant",
+    "common_name_ml": "ആരോഗ്യമുള്ള ഉരുളക്കിഴങ്ങ് ചെടി",
+    "severity": "None",
+    "type": "Healthy",
+    "symptoms_en": ["No disease detected", "Plant appears healthy"],
+    "symptoms_ml": ["രോഗമൊന്നും കണ്ടെത്തിയില്ല", "ചെടി ആരോഗ്യത്തോടെയാണ്"],
+    "treatment_en": [
+      "Continue regular care",
+      "Hill up soil around plants",
+      "Monitor for late blight in humid weather",
+      "Harvest at proper maturity"
+    ],
+    "treatment_ml": [
+      "പതിവ് പരിചരണം തുടരുക",
+      "ചെടികൾക്ക് ചുറ്റും മണ്ണ് കൂട്ടുക",
+      "ഈർപ്പമുള്ള കാലാവസ്ഥയിൽ ലേറ്റ് ബ്ലൈറ്റിനായി നിരീക്ഷിക്കുക",
+      "ശരിയായ പാകതയിൽ വിളവെടുക്കുക"
+    ],
+    "prevention_en": [
+      "Use certified seed potatoes",
+      "Rotate crops (avoid planting after tomatoes)",
+      "Ensure good drainage",
+      "Hill soil to protect developing tubers"
+    ],
+    "prevention_ml": [
+      "സർട്ടിഫൈഡ് വിത്ത് കിഴങ്ങുകൾ ഉപയോഗിക്കുക",
+      "വിള മാറ്റുക (തക്കാളിക്ക് ശേഷം നടുന്നത് ഒഴിവാക്കുക)",
+      "നല്ല നീർവാർച്ച ഉറപ്പാക്കുക",
+      "വളരുന്ന കിഴങ്ങുകളെ സംരക്ഷിക്കാൻ മണ്ണ് കൂട്ടുക"
+    ]
+  },
+
+  "plant_Corn_(maize)___Northern_Leaf_Blight": {
+    "common_name_en": "Corn Northern Leaf Blight",
+    "common_name_ml": "ചോളം നോർത്തേൺ ലീഫ് ബ്ലൈറ്റ്",
+    "severity": "Medium-High",
+    "type": "Fungal",
+    "symptoms_en": [
+      "Long, elliptical gray-green lesions on leaves",
+      "Lesions turn tan with darker borders",
+      "Can cause significant yield loss",
+      "Severe in humid conditions"
+    ],
+    "symptoms_ml": [
+      "ഇലകളിൽ നീണ്ട, ദീർഘവൃത്താകൃതിയിലുള്ള ചാര-പച്ച മുറിവുകൾ",
+      "മുറിവുകൾ ഇരുണ്ട അരികുകളോടെ തവിട്ടായി മാറുന്നു",
+      "ഗണ്യമായ വിളനഷ്ടം ഉണ്ടാക്കാം",
+      "ഈർപ്പമുള്ള അവസ്ഥയിൽ ഗുരുതരം"
+    ],
+    "treatment_en": [
+      "Apply Mancozeb 75% WP @ 2.5g per liter",
+      "Use Propiconazole 25% EC @ 1ml per liter",
+      "Spray at tasseling stage",
+      "Repeat after 15 days if needed",
+      "Remove crop residue after harvest"
+    ],
+    "treatment_ml": [
+      "മാൻകോസെബ് 75% WP @ 2.5 ഗ്രാം ഒരു ലിറ്ററിൽ പ്രയോഗിക്കുക",
+      "പ്രോപിക്കോണസോൾ 25% EC @ 1 മി.ലി. ഒരു ലിറ്ററിൽ ഉപയോഗിക്കുക",
+      "തൂവെയ്ക്കുന്ന ഘട്ടത്തിൽ സ്പ്രേ ചെയ്യുക",
+      "ആവശ്യമെങ്കിൽ 15 ദിവസത്തിന് ശേഷം ആവർത്തിക്കുക",
+      "വിളവെടുപ്പിന് ശേഷം വിള അവശിഷ്ടം നീക്കം ചെയ്യുക"
+    ],
+    "prevention_en": [
+      "Plant resistant hybrids",
+      "Rotate with non-host crops",
+      "Plow under crop residue",
+      "Avoid excessive nitrogen"
+    ],
+    "prevention_ml": [
+      "പ്രതിരോധ സങ്കരയിനങ്ങൾ നടുക",
+      "ആതിഥേയമല്ലാത്ത വിളകളുമായി മാറ്റുക",
+      "വിള അവശിഷ്ടം ഉഴുതുമറിക്കുക",
+      "അധിക നൈട്രജൻ ഒഴിവാക്കുക"
+    ]
+  },
+
+  "plant_Tomato___Early_blight": {
+    "common_name_en": "Tomato Early Blight",
+    "common_name_ml": "തക്കാളി എർലി ബ്ലൈറ്റ്",
+    "severity": "Medium",
+    "type": "Fungal",
+    "symptoms_en": [
+      "Brown spots with concentric rings (target pattern)",
+      "Starts on lower, older leaves first",
+      "Yellow halo around spots",
+      "Leaves eventually turn yellow and drop"
+    ],
+    "symptoms_ml": [
+      "വൃത്താകൃതിയിലുള്ള വളയങ്ങളോടുകൂടിയ തവിട്ട് പാടുകൾ",
+      "താഴെയുള്ള പഴയ ഇലകളിൽ ആദ്യം തുടങ്ങുന്നു",
+      "പാടുകൾക്ക് ചുറ്റും മഞ്ഞ വളയം",
+      "ഒടുവിൽ ഇലകൾ മഞ്ഞയായി കൊഴിയുന്നു"
+    ],
+    "treatment_en": [
+      "Remove affected lower leaves",
+      "Apply Chlorothalonil 75% WP @ 2g per liter",
+      "Use Mancozeb or Copper oxychloride",
+      "Spray every 10-14 days",
+      "Mulch around plants to prevent soil splash"
+    ],
+    "treatment_ml": [
+      "ബാധിച്ച താഴത്തെ ഇലകൾ നീക്കം ചെയ്യുക",
+      "ക്ലോറോതലോനിൽ 75% WP @ 2 ഗ്രാം ഒരു ലിറ്ററിൽ പ്രയോഗിക്കുക",
+      "മാൻകോസെബ് അല്ലെങ്കിൽ കോപ്പർ ഓക്സിക്ലോറൈഡ് ഉപയോഗിക്കുക",
+      "10-14 ദിവസം കൂടുമ്പോൾ സ്പ്രേ ചെയ്യുക",
+      "മണ്ണ് തെറിക്കുന്നത് തടയാൻ ചെടികൾക്ക് ചുറ്റും ചവറിടുക"
+    ],
+    "prevention_en": [
+      "Rotate crops with non-solanaceous plants",
+      "Space plants properly for air flow",
+      "Water at base of plants, not leaves",
+      "Remove weeds regularly"
+    ],
+    "prevention_ml": [
+      "തക്കാളി കുടുംബത്തിലല്ലാത്ത ചെടികളുമായി വിള മാറ്റുക",
+      "വായുസഞ്ചാരത്തിനായി ചെടികൾക്ക് അകലം നൽകുക",
+      "ഇലകളിലല്ല, ചെടിയുടെ അടിയിൽ വെള്ളം നൽകുക",
+      "പതിവായി കളകൾ നീക്കം ചെയ്യുക"
+    ]
+  },
+
+  "plant_Tomato___Septoria_leaf_spot": {
+    "common_name_en": "Tomato Septoria Leaf Spot",
+    "common_name_ml": "തക്കാളി സെപ്റ്റോറിയ ഇല പുള്ളി",
+    "severity": "Medium",
+    "type": "Fungal",
+    "symptoms_en": [
+      "Small circular spots with gray centers",
+      "Dark borders around spots",
+      "Starts on lower leaves",
+      "Severe defoliation in wet weather"
+    ],
+    "symptoms_ml": [
+      "ചാരനിറത്തിലുള്ള കേന്ദ്രങ്ങളോടുകൂടിയ ചെറിയ വൃത്താകൃതിയിലുള്ള പാടുകൾ",
+      "പാടുകൾക്ക് ചുറ്റും ഇരുണ്ട അരികുകൾ",
+      "താഴത്തെ ഇലകളിൽ തുടങ്ങുന്നു",
+      "നനഞ്ഞ കാലാവസ്ഥയിൽ ഗുരുതരമായ ഇലകൊഴിയൽ"
+    ],
+    "treatment_en": [
+      "Remove infected lower leaves",
+      "Apply Chlorothalonil @ 2g per liter",
+      "Use Copper fungicide as alternative",
+      "Avoid overhead watering",
+      "Mulch to prevent soil splash",
+      "Spray every 7-10 days"
+    ],
+    "treatment_ml": [
+      "രോഗബാധിതമായ താഴത്തെ ഇലകൾ നീക്കം ചെയ്യുക",
+      "ക്ലോറോതലോനിൽ @ 2 ഗ്രാം ഒരു ലിറ്ററിൽ പ്രയോഗിക്കുക",
+      "ബദലായി കോപ്പർ കുമിൾനാശിനി ഉപയോഗിക്കുക",
+      "മുകളിൽ നിന്ന് നനയ്ക്കുന്നത് ഒഴിവാക്കുക",
+      "മണ്ണ് തെറിക്കാതിരിക്കാൻ ചവറിടുക",
+      "7-10 ദിവസം കൂടുമ്പോൾ സ്പ്രേ ചെയ്യുക"
+    ],
+    "prevention_en": [
+      "Use disease-free transplants",
+      "Rotate crops annually",
+      "Remove volunteer tomato plants",
+      "Stake plants for air circulation"
+    ],
+    "prevention_ml": [
+      "രോഗമില്ലാത്ത തൈകൾ ഉപയോഗിക്കുക",
+      "വർഷം തോറും വിള മാറ്റുക",
+      "സ്വയം വളരുന്ന തക്കാളി ചെടികൾ നീക്കം ചെയ്യുക",
+      "വായുസഞ്ചാരത്തിനായി ചെടികൾ താങ്ങിടുക"
+    ]
+  },
+
+  "plant_Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot": {
+    "common_name_en": "Corn Gray Leaf Spot",
+    "common_name_ml": "ചോളം ചാര ഇല പുള്ളി",
+    "severity": "Medium",
+    "type": "Fungal",
+    "symptoms_en": [
+      "Rectangular gray-brown lesions",
+      "Lesions between leaf veins",
+      "Can reduce yield significantly",
+      "Worse in warm, humid weather"
+    ],
+    "symptoms_ml": [
+      "ചതുരാകൃതിയിലുള്ള ചാര-തവിട്ട് മുറിവുകൾ",
+      "ഇലഞെല്ലുകൾക്കിടയിൽ മുറിവുകൾ",
+      "വിളവ് ഗണ്യമായി കുറയ്ക്കാം",
+      "ചൂടുള്ളതും ഈർപ്പമുള്ളതുമായ കാലാവസ്ഥയിൽ കൂടുതൽ മോശം"
+    ],
+    "treatment_en": [
+      "Apply Mancozeb 75% WP @ 2.5g per liter",
+      "Use Azoxystrobin @ 1ml per liter",
+      "Spray at first sign of disease",
+      "Repeat every 14 days",
+      "Plant resistant hybrids"
+    ],
+    "treatment_ml": [
+      "മാൻകോസെബ് 75% WP @ 2.5 ഗ്രാം ഒരു ലിറ്ററിൽ പ്രയോഗിക്കുക",
+      "അസോക്സിസ്ട്രോബിൻ @ 1 മി.ലി. ഒരു ലിറ്ററിൽ ഉപയോഗിക്കുക",
+      "രോഗത്തിന്റെ ആദ്യ ലക്ഷണത്തിൽ സ്പ്രേ ചെയ്യുക",
+      "14 ദിവസം കൂടുമ്പോൾ ആവർത്തിക്കുക",
+      "പ്രതിരോധ സങ്കരയിനങ്ങൾ നടുക"
+    ],
+    "prevention_en": [
+      "Use resistant corn hybrids",
+      "Rotate with non-host crops",
+      "Bury crop residue by tilling",
+      "Avoid continuous corn planting"
+    ],
+    "prevention_ml": [
+      "പ്രതിരോധ ചോള സങ്കരയിനങ്ങൾ ഉപയോഗിക്കുക",
+      "ആതിഥേയമല്ലാത്ത വിളകളുമായി മാറ്റുക",
+      "ഉഴുതുകൊണ്ട് വിള അവശിഷ്ടം കുഴിച്ചിടുക",
+      "തുടർച്ചയായ ചോള നടീൽ ഒഴിവാക്കുക"
+    ]
+  },
+
+  "plant_Strawberry___Leaf_scorch": {
+    "common_name_en": "Strawberry Leaf Scorch",
+    "common_name_ml": "സ്ട്രോബെറി ഇല പൊള്ളൽ",
+    "severity": "Medium",
+    "type": "Fungal",
+    "symptoms_en": [
+      "Purple to brown spots on leaves",
+      "Spots coalesce causing leaf death",
+      "Reduced fruit production",
+      "Plants appear scorched"
+    ],
+    "symptoms_ml": [
+      "ഇലകളിൽ പർപ്പിൾ മുതൽ തവിട്ട് വരെയുള്ള പാടുകൾ",
+      "പാടുകൾ ചേർന്ന് ഇല മരണം സംഭവിക്കുന്നു",
+      "പഴ ഉത്പാദനം കുറയുന്നു",
+      "ചെടികൾ പൊള്ളിച്ച പോലെ കാണപ്പെടുന്നു"
+    ],
+    "treatment_en": [
+      "Remove and destroy infected leaves",
+      "Apply Copper fungicide @ 3g per liter",
+      "Use Captan 50% WP @ 2g per liter",
+      "Improve air circulation",
+      "Avoid overhead irrigation",
+      "Mulch to reduce splash"
+    ],
+    "treatment_ml": [
+      "രോഗബാധിതമായ ഇലകൾ നീക്കം ചെയ്ത് നശിപ്പിക്കുക",
+      "കോപ്പർ കുമിൾനാശിനി @ 3 ഗ്രാം ഒരു ലിറ്ററിൽ പ്രയോഗിക്കുക",
+      "കാപ്ടാൻ 50% WP @ 2 ഗ്രാം ഒരു ലിറ്ററിൽ ഉപയോഗിക്കുക",
+      "വായുസഞ്ചാരം മെച്ചപ്പെടുത്തുക",
+      "മുകളിൽ നിന്ന് നനയ്ക്കുന്നത് ഒഴിവാക്കുക",
+      "തെറിക്കൽ കുറയ്ക്കാൻ ചവറിടുക"
+    ],
+    "prevention_en": [
+      "Use disease-free planting stock",
+      "Space plants adequately",
+      "Renovate beds after harvest",
+      "Remove old leaves regularly"
+    ],
+    "prevention_ml": [
+      "രോഗമില്ലാത്ത നടീൽ സാമഗ്രികൾ ഉപയോഗിക്കുക",
+      "ചെടികൾക്ക് മതിയായ അകലം നൽകുക",
+      "വിളവെടുപ്പിന് ശേഷം തടങ്ങൾ നവീകരിക്കുക",
+      "പഴയ ഇലകൾ പതിവായി നീക്കം ചെയ്യുക"
+    ]
+  },
+
+  "plant_Peach___healthy": {
+    "common_name_en": "Healthy Peach Plant",
+    "common_name_ml": "ആരോഗ്യമുള്ള പീച്ച് ചെടി",
+    "severity": "None",
+    "type": "Healthy",
+    "symptoms_en": ["No disease detected", "Plant appears healthy"],
+    "symptoms_ml": ["രോഗമൊന്നും കണ്ടെത്തിയില്ല", "ചെടി ആരോഗ്യത്തോടെയാണ്"],
+    "treatment_en": [
+      "Continue regular pruning",
+      "Monitor for diseases",
+      "Apply dormant oil spray in winter",
+      "Maintain tree vigor"
+    ],
+    "treatment_ml": [
+      "പതിവ് വള്ളിമുറിക്കൽ തുടരുക",
+      "രോഗങ്ങൾക്കായി നിരീക്ഷിക്കുക",
+      "ശൈത്യകാലത്ത് ഡോർമന്റ് ഓയിൽ സ്പ്രേ പ്രയോഗിക്കുക",
+      "മരത്തിന്റെ ഊർജ്ജം നിലനിർത്തുക"
+    ],
+    "prevention_en": [
+      "Prune for air circulation",
+      "Remove mummified fruits",
+      "Balanced fertilization",
+      "Avoid tree stress"
+    ],
+    "prevention_ml": [
+      "വായുസഞ്ചാരത്തിനായി വള്ളിമുറിക്കുക",
+      "ഉണങ്ങിയ പഴങ്ങൾ നീക്കം ചെയ്യുക",
+      "സമതുലിത വളപ്രയോഗം",
+      "മര സമ്മർദ്ദം ഒഴിവാക്കുക"
+    ]
+  },
+
+  "plant_Apple___Apple_scab": {
+    "common_name_en": "Apple Scab",
+    "common_name_ml": "ആപ്പിൾ സ്കാബ്",
+    "severity": "High",
+    "type": "Fungal",
+    "symptoms_en": [
+      "Dark olive-green spots on leaves",
+      "Velvety appearance on lesions",
+      "Fruit develops scabby lesions",
+      "Premature leaf drop"
+    ],
+    "symptoms_ml": [
+      "ഇലകളിൽ ഇരുണ്ട ഒലിവ്-പച്ച പാടുകൾ",
+      "മുറിവുകളിൽ വെൽവെറ്റി രൂപം",
+      "പഴത്തിൽ പുറ്റുകൾ പോലുള്ള മുറിവുകൾ വികസിക്കുന്നു",
+      "സമയത്തിന് മുമ്പ് ഇലകൊഴിയൽ"
+    ],
+    "treatment_en": [
+      "Apply Mancozeb 75% WP @ 2.5g per liter",
+      "Use Captan 50% WP @ 2g per liter",
+      "Spray at bud break and repeat every 10-14 days",
+      "Remove and destroy fallen leaves",
+      "Prune for air circulation"
+    ],
+    "treatment_ml": [
+      "മാൻകോസെബ് 75% WP @ 2.5 ഗ്രാം ഒരു ലിറ്ററിൽ പ്രയോഗിക്കുക",
+      "കാപ്ടാൻ 50% WP @ 2 ഗ്രാം ഒരു ലിറ്ററിൽ ഉപയോഗിക്കുക",
+      "മുകുളം പൊട്ടുമ്പോൾ സ്പ്രേ ചെയ്ത് 10-14 ദിവസം കൂടുമ്പോൾ ആവർത്തിക്കുക",
+      "വീണ ഇലകൾ നീക്കം ചെയ്ത് നശിപ്പിക്കുക",
+      "വായുസഞ്ചാരത്തിനായി വള്ളിമുറിക്കുക"
+    ],
+    "prevention_en": [
+      "Plant resistant varieties",
+      "Rake and destroy fallen leaves",
+      "Apply dormant spray in spring",
+      "Proper spacing between trees"
+    ],
+    "prevention_ml": [
+      "പ്രതിരോധ ഇനങ്ങൾ നടുക",
+      "വീണ ഇലകൾ ചൂലിട്ടുവാരി നശിപ്പിക്കുക",
+      "വസന്തകാലത്ത് ഡോർമന്റ് സ്പ്രേ പ്രയോഗിക്കുക",
+      "മരങ്ങൾക്കിടയിൽ ശരിയായ അകലം"
+    ]
+  },
+
+  "plant_Tomato___Tomato_Yellow_Leaf_Curl_Virus": {
+    "common_name_en": "Tomato Yellow Leaf Curl Virus",
+    "common_name_ml": "തക്കാളി മഞ്ഞ ഇല ചുരുൾ വൈറസ്",
+    "severity": "Very High",
+    "type": "Viral",
+    "symptoms_en": [
+      "Upward curling of leaves",
+      "Yellow leaf margins",
+      "Stunted growth",
+      "Reduced fruit set"
+    ],
+    "symptoms_ml": [
+      "ഇലകൾ മുകളിലേക്ക് ചുരുളുന്നു",
+      "ഇലയുടെ അരികുകൾ മഞ്ഞ",
+      "വളർച്ച മുരടിപ്പ്",
+      "പഴം പിടിക്കൽ കുറയുന്നു"
+    ],
+    "treatment_en": [
+      "Control whitefly vectors with insecticides",
+      "Apply Imidacloprid @ 0.5ml per liter",
+      "Use yellow sticky traps",
+      "Remove and destroy infected plants",
+      "Plant resistant varieties",
+      "No direct cure for virus"
+    ],
+    "treatment_ml": [
+      "കീടനാശിനികൾ ഉപയോഗിച്ച് വെള്ളീച്ച വാഹകരെ നിയന്ത്രിക്കുക",
+      "ഇമിഡാക്ലോപ്രിഡ് @ 0.5 മി.ലി. ഒരു ലിറ്ററിൽ പ്രയോഗിക്കുക",
+      "മഞ്ഞ സ്റ്റിക്കി ട്രാപ്പുകൾ ഉപയോഗിക്കുക",
+      "രോഗബാധിതമായ ചെടികൾ നീക്കം ചെയ്ത് നശിപ്പിക്കുക",
+      "പ്രതിരോധ ഇനങ്ങൾ നടുക",
+      "വൈറസിന് നേരിട്ടുള്ള ചികിത്സയില്ല"
+    ],
+    "prevention_en": [
+      "Use virus-resistant varieties",
+      "Install insect-proof nets",
+      "Remove weeds that harbor whiteflies",
+      "Avoid planting near infected crops"
+    ],
+    "prevention_ml": [
+      "വൈറസ് പ്രതിരോധ ഇനങ്ങൾ ഉപയോഗിക്കുക",
+      "കീട-പ്രൂഫ് വലകൾ സ്ഥാപിക്കുക",
+      "വെള്ളീച്ചകൾ താമസിക്കുന്ന കളകൾ നീക്കം ചെയ്യുക",
+      "രോഗബാധിതമായ വിളകൾക്ക് സമീപം നടുന്നത് ഒഴിവാക്കുക"
+    ]
+  },
+
+  "plant_Tomato___Bacterial_spot": {
+    "common_name_en": "Tomato Bacterial Spot",
+    "common_name_ml": "തക്കാളി ബാക്ടീരിയൽ സ്പോട്ട്",
+    "severity": "Medium-High",
+    "type": "Bacterial",
+    "symptoms_en": [
+      "Small dark brown spots with yellow halos",
+      "Spots on leaves, stems, and fruits",
+      "Leaves may curl and drop",
+      "Fruit develops raised spots"
+    ],
+    "symptoms_ml": [
+      "മഞ്ഞ വളയമുള്ള ചെറിയ ഇരുണ്ട തവിട്ട് പാടുകൾ",
+      "ഇലകൾ, തണ്ടുകൾ, പഴങ്ങളിൽ പാടുകൾ",
+      "ഇലകൾ വളഞ്ഞ് കൊഴിയാം",
+      "പഴത്തിൽ ഉയർന്ന പാടുകൾ വികസിക്കുന്നു"
+    ],
+    "treatment_en": [
+      "Remove infected plant parts",
+      "Apply copper-based bactericide",
+      "Spray Streptocycline @ 1g per 10 liters",
+      "Avoid overhead irrigation",
+      "Disinfect tools after use",
+      "Do not work with wet plants"
+    ],
+    "treatment_ml": [
+      "രോഗബാധിതമായ ചെടി ഭാഗങ്ങൾ നീക്കം ചെയ്യുക",
+      "ചെമ്പ് അടിസ്ഥാനമാക്കിയ ബാക്ടീരിയനാശിനി പ്രയോഗിക്കുക",
+      "സ്ട്രെപ്റ്റോസൈക്ലിൻ @ 1 ഗ്രാം 10 ലിറ്റർ വെള്ളത്തിൽ സ്പ്രേ ചെയ്യുക",
+      "മുകളിൽ നിന്ന് നനയ്ക്കുന്നത് ഒഴിവാക്കുക",
+      "ഉപയോഗത്തിന് ശേഷം ഉപകരണങ്ങൾ അണുവിമുക്തമാക്കുക",
+      "നനഞ്ഞ ചെടികളുമായി പ്രവർത്തിക്കരുത്"
+    ],
+    "prevention_en": [
+      "Use disease-free seeds and transplants",
+      "Practice crop rotation",
+      "Avoid splashing water on foliage",
+      "Maintain plant spacing"
+    ],
+    "prevention_ml": [
+      "രോഗമില്ലാത്ത വിത്തുകളും തൈകളും ഉപയോഗിക്കുക",
+      "വിള മാറ്റം അനുസരിക്കുക",
+      "ഇലകളിൽ വെള്ളം തെറിക്കുന്നത് ഒഴിവാക്കുക",
+      "ചെടി അകലം പാലിക്കുക"
+    ]
+  },
+
+  "plant_Apple___Black_rot": {
+    "common_name_en": "Apple Black Rot",
+    "common_name_ml": "ആപ്പിൾ ബ്ലാക്ക് റോട്ട്",
+    "severity": "High",
+    "type": "Fungal",
+    "symptoms_en": [
+      "Purple or red spots on leaves",
+      "Frogeye leaf spot pattern",
+      "Fruit rot with concentric rings",
+      "Cankers on branches"
+    ],
+    "symptoms_ml": [
+      "ഇലകളിൽ പർപ്പിൾ അല്ലെങ്കിൽ ചുവപ്പ് പാടുകൾ",
+      "തവള കണ്ണ് ഇല പുള്ളി പാറ്റേൺ",
+      "വൃത്താകൃതിയിലുള്ള വളയങ്ങളോടുകൂടിയ പഴം ചീയൽ",
+      "ശാഖകളിൽ കാൻകറുകൾ"
+    ],
+    "treatment_en": [
+      "Prune out infected branches",
+      "Apply Captan 50% WP @ 2g per liter",
+      "Use Thiophanate methyl @ 1g per liter",
+      "Remove mummified fruits",
+      "Spray during bloom and fruit development"
+    ],
+    "treatment_ml": [
+      "രോഗബാധിതമായ ശാഖകൾ മുറിച്ചുമാറ്റുക",
+      "കാപ്ടാൻ 50% WP @ 2 ഗ്രാം ഒരു ലിറ്ററിൽ പ്രയോഗിക്കുക",
+      "തയോഫനേറ്റ് മെഥൈൽ @ 1 ഗ്രാം ഒരു ലിറ്ററിൽ ഉപയോഗിക്കുക",
+      "ഉണങ്ങിയ പഴങ്ങൾ നീക്കം ചെയ്യുക",
+      "പൂവിടുന്ന സമയത്തും പഴം വളരുമ്പോഴും സ്പ്രേ ചെയ്യുക"
+    ],
+    "prevention_en": [
+      "Remove dead wood and cankers",
+      "Avoid wounding trees",
+      "Maintain tree vigor",
+      "Prune for good air circulation"
+    ],
+    "prevention_ml": [
+      "ചത്ത മരവും കാൻകറുകളും നീക്കം ചെയ്യുക",
+      "മരങ്ങൾക്ക് മുറിവുണ്ടാക്കുന്നത് ഒഴിവാക്കുക",
+      "മര ഊർജ്ജം നിലനിർത്തുക",
+      "നല്ല വായുസഞ്ചാരത്തിനായി വള്ളിമുറിക്കുക"
+    ]
+  },
+
+  "plant_Blueberry___healthy": {
+    "common_name_en": "Healthy Blueberry Plant",
+    "common_name_ml": "ആരോഗ്യമുള്ള ബ്ലൂബെറി ചെടി",
+    "severity": "None",
+    "type": "Healthy",
+    "symptoms_en": ["No disease detected", "Plant appears healthy"],
+    "symptoms_ml": ["രോഗമൊന്നും കണ്ടെത്തിയില്ല", "ചെടി ആരോഗ്യത്തോടെയാണ്"],
+    "treatment_en": [
+      "Continue regular care",
+      "Maintain acidic soil pH (4.5-5.5)",
+      "Prune annually for air flow",
+      "Monitor for pests"
+    ],
+    "treatment_ml": [
+      "പതിവ് പരിചരണം തുടരുക",
+      "അസിഡിക് മണ്ണ് pH (4.5-5.5) നിലനിർത്തുക",
+      "വായുസഞ്ചാരത്തിനായി വർഷം തോറും വള്ളിമുറിക്കുക",
+      "കീടങ്ങൾക്കായി നിരീക്ഷിക്കുക"
+    ],
+    "prevention_en": [
+      "Use appropriate acidifying fertilizers",
+      "Mulch with pine needles or sawdust",
+      "Ensure adequate drainage",
+      "Prune dead wood regularly"
+    ],
+    "prevention_ml": [
+      "ഉചിതമായ അസിഡിഫൈയിംഗ് വളങ്ങൾ ഉപയോഗിക്കുക",
+      "പൈൻ സൂചികൾ അല്ലെങ്കിൽ മാത്രക കൊണ്ട് ചവറിടുക",
+      "മതിയായ നീർവാർച്ച ഉറപ്പാക്കുക",
+      "ചത്ത മരം പതിവായി വള്ളിമുറിക്കുക"
+    ]
+  },
+
+  "plant_Cherry_(including_sour)___Powdery_mildew": {
+    "common_name_en": "Cherry Powdery Mildew",
+    "common_name_ml": "ചെറി പൗഡറി മിൽഡ്യൂ",
+    "severity": "Medium",
+    "type": "Fungal",
+    "symptoms_en": [
+      "White powdery growth on leaves",
+      "Leaf distortion and curling",
+      "Reduced fruit quality",
+      "Premature leaf drop"
+    ],
+    "symptoms_ml": [
+      "ഇലകളിൽ വെളുത്ത പൊടി പോലുള്ള വളർച്ച",
+      "ഇല വികലവും ചുരുങ്ങലും",
+      "പഴത്തിന്റെ ഗുണനിലവാരം കുറയുന്നു",
+      "സമയത്തിന് മുമ്പ് ഇലകൊഴിയൽ"
+    ],
+    "treatment_en": [
+      "Apply Sulfur 80% WP @ 2g per liter",
+      "Use Myclobutanil @ 1ml per liter",
+      "Spray at first sign of disease",
+      "Prune for air circulation",
+      "Remove infected leaves"
+    ],
+    "treatment_ml": [
+      "സൾഫർ 80% WP @ 2 ഗ്രാം ഒരു ലിറ്ററിൽ പ്രയോഗിക്കുക",
+      "മൈക്ലോബ്യൂട്ടനിൽ @ 1 മി.ലി. ഒരു ലിറ്ററിൽ ഉപയോഗിക്കുക",
+      "രോഗത്തിന്റെ ആദ്യ ലക്ഷണത്തിൽ സ്പ്രേ ചെയ്യുക",
+      "വായുസഞ്ചാരത്തിനായി വള്ളിമുറിക്കുക",
+      "രോഗബാധിതമായ ഇലകൾ നീക്കം ചെയ്യുക"
+    ],
+    "prevention_en": [
+      "Plant resistant varieties",
+      "Prune trees to improve air flow",
+      "Avoid excessive nitrogen",
+      "Clean up fallen leaves"
+    ],
+    "prevention_ml": [
+      "പ്രതിരോധ ഇനങ്ങൾ നടുക",
+      "വായുസഞ്ചാരം മെച്ചപ്പെടുത്താൻ മരങ്ങൾ വള്ളിമുറിക്കുക",
+      "അധിക നൈട്രജൻ ഒഴിവാക്കുക",
+      "വീണ ഇലകൾ വൃത്തിയാക്കുക"
+    ]
+  },
+
+  "plant_Peach___Bacterial_spot": {
+    "common_name_en": "Peach Bacterial Spot",
+    "common_name_ml": "പീച്ച് ബാക്ടീരിയൽ സ്പോട്ട്",
+    "severity": "Medium-High",
+    "type": "Bacterial",
+    "symptoms_en": [
+      "Dark angular spots on leaves",
+      "Leaf holes where spots fall out",
+      "Fruit lesions with dark centers",
+      "Twig cankers"
+    ],
+    "symptoms_ml": [
+      "ഇലകളിൽ ഇരുണ്ട കോണീയ പാടുകൾ",
+      "പാടുകൾ കൊഴിഞ്ഞ് ഇലയിൽ ദ്വാരങ്ങൾ",
+      "ഇരുണ്ട കേന്ദ്രങ്ങളോടുകൂടിയ പഴ മുറിവുകൾ",
+      "ചില്ലകളിൽ കാൻകറുകൾ"
+    ],
+    "treatment_en": [
+      "Apply copper-based sprays during dormancy",
+      "Use Streptomycin @ 200ppm",
+      "Prune out infected branches",
+      "Avoid overhead irrigation",
+      "Plant resistant varieties"
+    ],
+    "treatment_ml": [
+      "നിഷ്ക്രിയത്വ സമയത്ത് ചെമ്പ് അടിസ്ഥാനമാക്കിയ സ്പ്രേകൾ പ്രയോഗിക്കുക",
+      "സ്ട്രെപ്റ്റോമൈസിൻ @ 200ppm ഉപയോഗിക്കുക",
+      "രോഗബാധിതമായ ശാഖകൾ മുറിച്ചുമാറ്റുക",
+      "മുകളിൽ നിന്ന് നനയ്ക്കുന്നത് ഒഴിവാക്കുക",
+      "പ്രതിരോധ ഇനങ്ങൾ നടുക"
+    ],
+    "prevention_en": [
+      "Use disease-free nursery stock",
+      "Avoid tree injury",
+      "Remove diseased wood",
+      "Copper spray in fall"
+    ],
+    "prevention_ml": [
+      "രോഗമില്ലാത്ത നഴ്സറി സ്റ്റോക്ക് ഉപയോഗിക്കുക",
+      "മര പരിക്ക് ഒഴിവാക്കുക",
+      "രോഗബാധിതമായ മരം നീക്കം ചെയ്യുക",
+      "ശരത്കാലത്ത് കോപ്പർ സ്പ്രേ"
+    ]
+  },
+
+  "plant_Apple___Cedar_apple_rust": {
+    "common_name_en": "Cedar Apple Rust",
+    "common_name_ml": "സീഡർ ആപ്പിൾ റസ്റ്റ്",
+    "severity": "Medium",
+    "type": "Fungal",
+    "symptoms_en": [
+      "Yellow-orange spots on leaves",
+      "Tube-like projections on leaf underside",
+      "Premature leaf drop",
+      "Fruit may have lesions"
+    ],
+    "symptoms_ml": [
+      "ഇലകളിൽ മഞ്ഞ-ഓറഞ്ച് പാടുകൾ",
+      "ഇലയുടെ അടിവശം കുഴൽ പോലുള്ള പ്രൊജക്ഷനുകൾ",
+      "സമയത്തിന് മുമ്പ് ഇലകൊഴിയൽ",
+      "പഴത്തിൽ മുറിവുകൾ ഉണ്ടാകാം"
+    ],
+    "treatment_en": [
+      "Apply Myclobutanil @ 1ml per liter",
+      "Spray at pink bud stage",
+      "Repeat every 7-10 days",
+      "Remove nearby juniper plants (alternate host)",
+      "Use resistant apple varieties"
+    ],
+    "treatment_ml": [
+      "മൈക്ലോബ്യൂട്ടനിൽ @ 1 മി.ലി. ഒരു ലിറ്ററിൽ പ്രയോഗിക്കുക",
+      "പിങ്ക് ബഡ് ഘട്ടത്തിൽ സ്പ്രേ ചെയ്യുക",
+      "7-10 ദിവസം കൂടുമ്പോൾ ആവർത്തിക്കുക",
+      "സമീപത്തെ ജുനിപ്പർ ചെടികൾ നീക്കം ചെയ്യുക (ഇതര ആതിഥേയൻ)",
+      "പ്രതിരോധ ആപ്പിൾ ഇനങ്ങൾ ഉപയോഗിക്കുക"
+    ],
+    "prevention_en": [
+      "Plant rust-resistant apple varieties",
+      "Remove juniper within 2 miles if possible",
+      "Apply fungicides preventively",
+      "Rake and destroy fallen leaves"
+    ],
+    "prevention_ml": [
+      "റസ്റ്റ്-പ്രതിരോധ ആപ്പിൾ ഇനങ്ങൾ നടുക",
+      "സാധ്യമെങ്കിൽ 2 മൈൽ ചുറ്റളവിൽ ജുനിപ്പർ നീക്കം ചെയ്യുക",
+      "കുമിൾനാശിനികൾ പ്രതിരോധാത്മകമായി പ്രയോഗിക്കുക",
+      "വീണ ഇലകൾ ചൂലിട്ടുവാരി നശിപ്പിക്കുക"
+    ]
+  },
+
+  "plant_Tomato___Target_Spot": {
+    "common_name_en": "Tomato Target Spot",
+    "common_name_ml": "തക്കാളി ടാർഗെറ്റ് സ്പോട്ട്",
+    "severity": "Medium",
+    "type": "Fungal",
+    "symptoms_en": [
+      "Brown spots with concentric rings",
+      "Starts on older leaves",
+      "Can affect stems and fruits",
+      "Severe defoliation possible"
+    ],
+    "symptoms_ml": [
+      "വൃത്താകൃതിയിലുള്ള വളയങ്ങളോടുകൂടിയ തവിട്ട് പാടുകൾ",
+      "പഴയ ഇലകളിൽ തുടങ്ങുന്നു",
+      "തണ്ടുകളെയും പഴങ്ങളെയും ബാധിക്കാം",
+      "ഗുരുതരമായ ഇലകൊഴിയൽ സാധ്യമാണ്"
+    ],
+    "treatment_en": [
+      "Apply Chlorothalonil @ 2g per liter",
+      "Use Mancozeb 75% WP @ 2.5g per liter",
+      "Spray every 7-10 days",
+      "Remove infected plant debris",
+      "Improve air circulation"
+    ],
+    "treatment_ml": [
+      "ക്ലോറോതലോനിൽ @ 2 ഗ്രാം ഒരു ലിറ്ററിൽ പ്രയോഗിക്കുക",
+      "മാൻകോസെബ് 75% WP @ 2.5 ഗ്രാം ഒരു ലിറ്ററിൽ ഉപയോഗിക്കുക",
+      "7-10 ദിവസം കൂടുമ്പോൾ സ്പ്രേ ചെയ്യുക",
+      "രോഗബാധിതമായ ചെടി അവശിഷ്ടങ്ങൾ നീക്കം ചെയ്യുക",
+      "വായുസഞ്ചാരം മെച്ചപ്പെടുത്തുക"
+    ],
+    "prevention_en": [
+      "Rotate crops",
+      "Space plants properly",
+      "Mulch to reduce soil splash",
+      "Remove weeds"
+    ],
+    "prevention_ml": [
+      "വിള മാറ്റുക",
+      "ചെടികൾക്ക് ശരിയായി അകലം നൽകുക",
+      "മണ്ണ് തെറിക്കൽ കുറയ്ക്കാൻ ചവറിടുക",
+      "കളകൾ നീക്കം ചെയ്യുക"
+    ]
+  },
+
+  "plant_Pepper,_bell___healthy": {
+    "common_name_en": "Healthy Bell Pepper Plant",
+    "common_name_ml": "ആരോഗ്യമുള്ള ബെൽ പെപ്പർ ചെടി",
+    "severity": "None",
+    "type": "Healthy",
+    "symptoms_en": ["No disease detected", "Plant appears healthy"],
+    "symptoms_ml": ["രോഗമൊന്നും കണ്ടെത്തിയില്ല", "ചെടി ആരോഗ്യത്തോടെയാണ്"],
+    "treatment_en": [
+      "Continue regular care",
+      "Monitor for pests and diseases",
+      "Maintain consistent watering",
+      "Apply balanced fertilizer"
+    ],
+    "treatment_ml": [
+      "പതിവ് പരിചരണം തുടരുക",
+      "കീടങ്ങൾക്കും രോഗങ്ങൾക്കുമായി നിരീക്ഷിക്കുക",
+      "സ്ഥിരമായ നനയ്ക്കൽ പാലിക്കുക",
+      "സമതുലിതമായ വളം പ്രയോഗിക്കുക"
+    ],
+    "prevention_en": [
+      "Crop rotation",
+      "Proper spacing",
+      "Avoid water stress",
+      "Remove plant debris"
+    ],
+    "prevention_ml": [
+      "വിള മാറ്റം",
+      "ശരിയായ അകലം",
+      "ജല സമ്മർദ്ദം ഒഴിവാക്കുക",
+      "ചെടി അവശിഷ്ടങ്ങൾ നീക്കം ചെയ്യുക"
+    ]
+  },
+
+  "plant_Grape___Leaf_blight_(Isariopsis_Leaf_Spot)": {
+    "common_name_en": "Grape Leaf Blight",
+    "common_name_ml": "മുന്തിരി ഇല ബ്ലൈറ്റ്",
+    "severity": "Medium",
+    "type": "Fungal",
+    "symptoms_en": [
+      "Brown angular spots on leaves",
+      "Spots enlarge and coalesce",
+      "Premature defoliation",
+      "Reduced photosynthesis"
+    ],
+    "symptoms_ml": [
+      "ഇലകളിൽ തവിട്ട് കോണീയ പാടുകൾ",
+      "പാടുകൾ വലുതാകുകയും ചേരുകയും ചെയ്യുന്നു",
+      "സമയത്തിന് മുമ്പ് ഇലകൊഴിയൽ",
+      "പ്രകാശസംശ്ലേഷണം കുറയുന്നു"
+    ],
+    "treatment_en": [
+      "Apply Mancozeb 75% WP @ 2.5g per liter",
+      "Use Copper oxychloride @ 3g per liter",
+      "Spray at 10-day intervals",
+      "Prune for better air circulation",
+      "Remove infected leaves"
+    ],
+    "treatment_ml": [
+      "മാൻകോസെബ് 75% WP @ 2.5 ഗ്രാം ഒരു ലിറ്ററിൽ പ്രയോഗിക്കുക",
+      "കോപ്പർ ഓക്സിക്ലോറൈഡ് @ 3 ഗ്രാം ഒരു ലിറ്ററിൽ ഉപയോഗിക്കുക",
+      "10 ദിവസത്തെ ഇടവേളകളിൽ സ്പ്രേ ചെയ്യുക",
+      "മെച്ചപ്പെട്ട വായുസഞ്ചാരത്തിനായി വള്ളിമുറിക്കുക",
+      "രോഗബാധിതമായ ഇലകൾ നീക്കം ചെയ്യുക"
+    ],
+    "prevention_en": [
+      "Prune for air circulation",
+      "Remove fallen leaves",
+      "Avoid overhead watering",
+      "Plant resistant varieties"
+    ],
+    "prevention_ml": [
+      "വായുസഞ്ചാരത്തിനായി വള്ളിമുറിക്കുക",
+      "വീണ ഇലകൾ നീക്കം ചെയ്യുക",
+      "മുകളിൽ നിന്ന് നനയ്ക്കുന്നത് ഒഴിവാക്കുക",
+      "പ്രതിരോധ ഇനങ്ങൾ നടുക"
+    ]
+  },
+
+  "plant_Potato___Late_blight": {
+    "common_name_en": "Potato Late Blight",
+    "common_name_ml": "ഉരുളക്കിഴങ്ങ് ലേറ്റ് ബ്ലൈറ്റ്",
+    "severity": "High",
+    "type": "Fungal",
+    "symptoms_en": [
+      "Water-soaked spots on leaves",
+      "White fungal growth on leaf undersides",
+      "Brown lesions on stems",
+      "Tuber rot with brown discoloration"
+    ],
+    "symptoms_ml": [
+      "ഇലകളിൽ വെള്ളം കയറിയ പാടുകൾ",
+      "ഇലയുടെ അടിവശത്ത് വെള്ള ഫംഗസ് വളർച്ച",
+      "തണ്ടുകളിൽ തവിട്ട് മുറിവുകൾ",
+      "തവിട്ട് നിറവ്യത്യാസത്തോടെ കിഴങ്ങ് ചീയൽ"
+    ],
+    "treatment_en": [
+      "Apply Mancozeb 75% WP @ 2.5g per liter",
+      "Use Metalaxyl + Mancozeb @ 2g per liter",
+      "Spray Copper oxychloride @ 3g per liter",
+      "Apply fungicides every 7-10 days",
+      "Remove and destroy infected plants"
+    ],
+    "treatment_ml": [
+      "മാൻകോസെബ് 75% WP @ 2.5 ഗ്രാം ഒരു ലിറ്ററിൽ പ്രയോഗിക്കുക",
+      "മെറ്റലാക്സിൽ + മാൻകോസെബ് @ 2 ഗ്രാം ഒരു ലിറ്ററിൽ ഉപയോഗിക്കുക",
+      "കോപ്പർ ഓക്സിക്ലോറൈഡ് @ 3 ഗ്രാം ഒരു ലിറ്ററിൽ സ്പ്രേ ചെയ്യുക",
+      "7-10 ദിവസം കൂടുമ്പോൾ കുമിൾനാശിനി പ്രയോഗിക്കുക",
+      "രോഗബാധിത ചെടികൾ നീക്കം ചെയ്ത് നശിപ്പിക്കുക"
+    ],
+    "prevention_en": [
+      "Plant disease-free certified seeds",
+      "Ensure proper drainage",
+      "Avoid overhead irrigation",
+      "Practice crop rotation",
+      "Hill up plants to protect tubers"
+    ],
+    "prevention_ml": [
+      "രോഗമില്ലാത്ത സാക്ഷ്യപ്പെടുത്തിയ വിത്തുകൾ നടുക",
+      "ശരിയായ നീർവാർച്ച ഉറപ്പാക്കുക",
+      "മുകളിൽ നിന്ന് നനയ്ക്കുന്നത് ഒഴിവാക്കുക",
+      "വിള മാറ്റിക്കൃഷി ചെയ്യുക",
+      "കിഴങ്ങുകൾ സംരക്ഷിക്കാൻ മണ്ണ് കൂട്ടുക"
+    ]
+  },
+  "plant_Tomato___Tomato_mosaic_virus": {
+    "common_name_en": "Tomato Mosaic Virus",
+    "common_name_ml": "തക്കാളി മൊസൈക് വൈറസ്",
+    "severity": "High",
+    "type": "Viral",
+    "symptoms_en": [
+      "Mottled light and dark green on leaves",
+      "Stunted plant growth",
+      "Distorted leaves and fruits",
+      "Reduced fruit yield and quality"
+    ],
+    "symptoms_ml": [
+      "ഇലകളിൽ ഇളം പച്ചയും കടും പച്ചയും കലർന്ന പാടുകൾ",
+      "ചെടിയുടെ വളർച്ച മുരടിക്കൽ",
+      "ഇലകളും കായ്കളും വികൃതമാകൽ",
+      "കായ്വിളവും ഗുണനിലവാരവും കുറയൽ"
+    ],
+    "treatment_en": [
+      "Remove and destroy infected plants immediately",
+      "Control aphid vectors with Imidacloprid @ 0.5ml per liter",
+      "Use reflective mulches to repel aphids",
+      "No cure available - focus on prevention",
+      "Disinfect tools with 10% bleach solution"
+    ],
+    "treatment_ml": [
+      "രോഗബാധിത ചെടികൾ ഉടൻ നീക്കം ചെയ്ത് നശിപ്പിക്കുക",
+      "ഇമിഡാക്ലോപ്രിഡ് @ 0.5 മില്ലി ഒരു ലിറ്ററിൽ ഉപയോഗിച്ച് മുഞ്ഞകളെ നിയന്ത്രിക്കുക",
+      "മുഞ്ഞകളെ അകറ്റാൻ പ്രതിഫലിപ്പിക്കുന്ന മൾച്ച് ഉപയോഗിക്കുക",
+      "ചികിത്സാമാർഗ്ഗം ലഭ്യമല്ല - പ്രതിരോധത്തിൽ ശ്രദ്ധിക്കുക",
+      "10% ബ്ലീച്ച് ലായനി ഉപയോഗിച്ച് ഉപകരണങ്ങൾ അണുവിമുക്തമാക്കുക"
+    ],
+    "prevention_en": [
+      "Use certified virus-free seeds",
+      "Control aphid populations",
+      "Practice strict sanitation",
+      "Avoid tobacco use near plants",
+      "Plant resistant varieties"
+    ],
+    "prevention_ml": [
+      "വൈറസ് രഹിത സാക്ഷ്യപ്പെടുത്തിയ വിത്തുകൾ ഉപയോഗിക്കുക",
+      "മുഞ്ഞകളുടെ എണ്ണം നിയന്ത്രിക്കുക",
+      "കർശനമായ ശുചിത്വം പാലിക്കുക",
+      "ചെടികൾക്ക് സമീപം പുകയില ഉപയോഗം ഒഴിവാക്കുക",
+      "പ്രതിരോധ ഇനങ്ങൾ നടുക"
+    ]
+  },
+  "plant_Strawberry___healthy": {
+    "common_name_en": "Healthy Strawberry",
+    "common_name_ml": "ആരോഗ്യമുള്ള സ്ട്രോബെറി",
+    "severity": "None",
+    "type": "Healthy",
+    "symptoms_en": [
+      "Vibrant green foliage",
+      "No visible spots or lesions",
+      "Normal growth and development",
+      "Good fruit production"
+    ],
+    "symptoms_ml": [
+      "ഊർജ്ജസ്വലമായ പച്ച ഇലകൾ",
+      "ദൃശ്യമായ പാടുകളോ മുറിവുകളോ ഇല്ല",
+      "സാധാരണ വളർച്ചയും വികാസവും",
+      "നല്ല കായ്ഫല ഉത്പാദനം"
+    ],
+    "treatment_en": [
+      "No treatment needed",
+      "Continue regular care practices",
+      "Monitor for any changes"
+    ],
+    "treatment_ml": [
+      "ചികിത്സ ആവശ്യമില്ല",
+      "പതിവ് പരിചരണം തുടരുക",
+      "മാറ്റങ്ങൾക്കായി നിരീക്ഷിക്കുക"
+    ],
+    "prevention_en": [
+      "Maintain proper watering",
+      "Ensure adequate nutrition",
+      "Practice crop rotation",
+      "Remove weeds regularly",
+      "Monitor for pests and diseases"
+    ],
+    "prevention_ml": [
+      "ശരിയായ നനയ്ക്കൽ നിലനിർത്തുക",
+      "മതിയായ പോഷണം ഉറപ്പാക്കുക",
+      "വിള മാറ്റിക്കൃഷി പാലിക്കുക",
+      "കളകൾ പതിവായി നീക്കം ചെയ്യുക",
+      "കീടങ്ങൾക്കും രോഗങ്ങൾക്കുമായി നിരീക്ഷിക്കുക"
+    ]
+  },
+  "plant_Apple___healthy": {
+    "common_name_en": "Healthy Apple",
+    "common_name_ml": "ആരോഗ്യമുള്ള ആപ്പിൾ",
+    "severity": "None",
+    "type": "Healthy",
+    "symptoms_en": [
+      "Dark green healthy leaves",
+      "No disease symptoms",
+      "Normal fruit development",
+      "Vigorous growth"
+    ],
+    "symptoms_ml": [
+      "കടും പച്ച ആരോഗ്യമുള്ള ഇലകൾ",
+      "രോഗലക്ഷണങ്ങളൊന്നുമില്ല",
+      "സാധാരണ കായ്ഫല വികാസം",
+      "കരുത്തുള്ള വളർച്ച"
+    ],
+    "treatment_en": [
+      "No treatment needed",
+      "Continue routine maintenance",
+      "Regular monitoring"
+    ],
+    "treatment_ml": [
+      "ചികിത്സ ആവശ്യമില്ല",
+      "പതിവ് അറ്റകുറ്റപ്പണി തുടരുക",
+      "പതിവ് നിരീക്ഷണം"
+    ],
+    "prevention_en": [
+      "Prune for air circulation",
+      "Apply balanced fertilizers",
+      "Monitor for pests regularly",
+      "Remove fallen leaves and fruits",
+      "Maintain soil health"
+    ],
+    "prevention_ml": [
+      "വായുസഞ്ചാരത്തിനായി വള്ളിമുറിക്കുക",
+      "സമതുലിത രാസവളങ്ങൾ പ്രയോഗിക്കുക",
+      "കീടങ്ങൾക്കായി പതിവായി നിരീക്ഷിക്കുക",
+      "വീണ ഇലകളും കായ്കളും നീക്കം ചെയ്യുക",
+      "മണ്ണിന്റെ ആരോഗ്യം നിലനിർത്തുക"
+    ]
+  },
+  "plant_Grape___Black_rot": {
+    "common_name_en": "Grape Black Rot",
+    "common_name_ml": "മുന്തിരി ബ്ലാക്ക് റോട്ട്",
+    "severity": "High",
+    "type": "Fungal",
+    "symptoms_en": [
+      "Circular tan spots on leaves",
+      "Black shriveled mummified berries",
+      "Lesions on shoots and tendrils",
+      "Premature fruit drop"
+    ],
+    "symptoms_ml": [
+      "ഇലകളിൽ വൃത്താകൃതിയിലുള്ള തവിട്ടുനിറ പാടുകൾ",
+      "കറുത്ത ചുരുങ്ങിയ മമ്മിഫൈഡ് മുന്തിരിപ്പഴങ്ങൾ",
+      "ചില്ലകളിലും വള്ളികളിലും മുറിവുകൾ",
+      "സമയത്തിന് മുമ്പ് കായ്കൾ കൊഴിയൽ"
+    ],
+    "treatment_en": [
+      "Apply Mancozeb 75% WP @ 2.5g per liter",
+      "Use Myclobutanil @ 1ml per liter",
+      "Spray at 10-14 day intervals",
+      "Remove and destroy mummified berries",
+      "Apply during bloom and fruit development"
+    ],
+    "treatment_ml": [
+      "മാൻകോസെബ് 75% WP @ 2.5 ഗ്രാം ഒരു ലിറ്ററിൽ പ്രയോഗിക്കുക",
+      "മൈക്ലോബ്യൂട്ടാനിൽ @ 1 മില്ലി ഒരു ലിറ്ററിൽ ഉപയോഗിക്കുക",
+      "10-14 ദിവസത്തെ ഇടവേളകളിൽ സ്പ്രേ ചെയ്യുക",
+      "മമ്മിഫൈഡ് മുന്തിരിപ്പഴങ്ങൾ നീക്കം ചെയ്ത് നശിപ്പിക്കുക",
+      "പൂക്കലിലും കായ്ഫല വികാസത്തിലും പ്രയോഗിക്കുക"
+    ],
+    "prevention_en": [
+      "Prune for good air circulation",
+      "Remove all mummies from vines",
+      "Clean up fallen debris",
+      "Plant resistant varieties",
+      "Avoid overhead irrigation"
+    ],
+    "prevention_ml": [
+      "നല്ല വായുസഞ്ചാരത്തിനായി വള്ളിമുറിക്കുക",
+      "മമ്മികൾ എല്ലാം വള്ളികളിൽ നിന്നും നീക്കം ചെയ്യുക",
+      "വീണ അവശിഷ്ടങ്ങൾ വൃത്തിയാക്കുക",
+      "പ്രതിരോധ ഇനങ്ങൾ നടുക",
+      "മുകളിൽ നിന്ന് നനയ്ക്കുന്നത് ഒഴിവാക്കുക"
+    ]
+  },
+  "plant_Potato___Early_blight": {
+    "common_name_en": "Potato Early Blight",
+    "common_name_ml": "ഉരുളക്കിഴങ്ങ് എർലി ബ്ലൈറ്റ്",
+    "severity": "Medium",
+    "type": "Fungal",
+    "symptoms_en": [
+      "Brown spots with concentric rings on leaves",
+      "Target-like lesions",
+      "Lower leaves affected first",
+      "Premature defoliation"
+    ],
+    "symptoms_ml": [
+      "ഇലകളിൽ കേന്ദ്രീകൃത വളയങ്ങളോടുകൂടിയ തവിട്ട് പാടുകൾ",
+      "ലക്ഷ്യം പോലെയുള്ള മുറിവുകൾ",
+      "താഴത്തെ ഇലകൾ ആദ്യം ബാധിക്കപ്പെടുന്നു",
+      "സമയത്തിന് മുമ്പ് ഇലകൊഴിയൽ"
+    ],
+    "treatment_en": [
+      "Apply Mancozeb 75% WP @ 2.5g per liter",
+      "Use Chlorothalonil @ 2g per liter",
+      "Spray at 7-10 day intervals",
+      "Remove affected lower leaves",
+      "Apply at first sign of disease"
+    ],
+    "treatment_ml": [
+      "മാൻകോസെബ് 75% WP @ 2.5 ഗ്രാം ഒരു ലിറ്ററിൽ പ്രയോഗിക്കുക",
+      "ക്ലോറോതലോനിൽ @ 2 ഗ്രാം ഒരു ലിറ്ററിൽ ഉപയോഗിക്കുക",
+      "7-10 ദിവസത്തെ ഇടവേളകളിൽ സ്പ്രേ ചെയ്യുക",
+      "ബാധിച്ച താഴത്തെ ഇലകൾ നീക്കം ചെയ്യുക",
+      "രോഗത്തിന്റെ ആദ്യ ലക്ഷണത്തിൽ പ്രയോഗിക്കുക"
+    ],
+    "prevention_en": [
+      "Practice 2-3 year crop rotation",
+      "Use certified disease-free seeds",
+      "Maintain proper plant spacing",
+      "Avoid overhead irrigation",
+      "Apply balanced fertilization"
+    ],
+    "prevention_ml": [
+      "2-3 വർഷത്തെ വിള മാറ്റിക്കൃഷി പാലിക്കുക",
+      "രോഗമില്ലാത്ത സാക്ഷ്യപ്പെടുത്തിയ വിത്തുകൾ ഉപയോഗിക്കുക",
+      "ശരിയായ ചെടി അകലം നിലനിർത്തുക",
+      "മുകളിൽ നിന്ന് നനയ്ക്കുന്നത് ഒഴിവാക്കുക",
+      "സമതുലിത രാസവളം പ്രയോഗിക്കുക"
+    ]
+  },
+  "plant_Cherry_(including_sour)___healthy": {
+    "common_name_en": "Healthy Cherry",
+    "common_name_ml": "ആരോഗ്യമുള്ള ചെറി",
+    "severity": "None",
+    "type": "Healthy",
+    "symptoms_en": [
+      "Glossy green leaves",
+      "No signs of disease",
+      "Good fruit set",
+      "Healthy vigorous growth"
+    ],
+    "symptoms_ml": [
+      "തിളങ്ങുന്ന പച്ച ഇലകൾ",
+      "രോഗലക്ഷണങ്ങളൊന്നുമില്ല",
+      "നല്ല കായ്ഫല രൂപീകരണം",
+      "ആരോഗ്യകരമായ കരുത്തുള്ള വളർച്ച"
+    ],
+    "treatment_en": [
+      "No treatment required",
+      "Continue standard care",
+      "Regular monitoring"
+    ],
+    "treatment_ml": [
+      "ചികിത്സ ആവശ്യമില്ല",
+      "സാധാരണ പരിചരണം തുടരുക",
+      "പതിവ് നിരീക്ഷണം"
+    ],
+    "prevention_en": [
+      "Prune for air circulation",
+      "Apply balanced fertilizers",
+      "Monitor for pests",
+      "Remove fallen fruit and leaves",
+      "Ensure proper drainage"
+    ],
+    "prevention_ml": [
+      "വായുസഞ്ചാരത്തിനായി വള്ളിമുറിക്കുക",
+      "സമതുലിത രാസവളങ്ങൾ പ്രയോഗിക്കുക",
+      "കീടങ്ങൾക്കായി നിരീക്ഷിക്കുക",
+      "വീണ പഴങ്ങളും ഇലകളും നീക്കം ചെയ്യുക",
+      "ശരിയായ നീർവാർച്ച ഉറപ്പാക്കുക"
+    ]
+  },
+  "plant_Corn_(maize)___Common_rust_": {
+    "common_name_en": "Corn Common Rust",
+    "common_name_ml": "ചോളം കോമൺ റസ്റ്റ്",
+    "severity": "Medium",
+    "type": "Fungal",
+    "symptoms_en": [
+      "Circular to elongated brown pustules on leaves",
+      "Reddish-brown powder when rubbed",
+      "Pustules on both leaf surfaces",
+      "Reduced photosynthesis"
+    ],
+    "symptoms_ml": [
+      "ഇലകളിൽ വൃത്താകാരം മുതൽ നീളമുള്ള തവിട്ട് കുരുക്കൾ",
+      "തടവുമ്പോൾ ചുവപ്പ്-തവിട്ട് പൊടി",
+      "ഇലയുടെ ഇരു വശങ്ങളിലും കുരുക്കൾ",
+      "പ്രകാശസംശ്ലേഷണം കുറയുന്നു"
+    ],
+    "treatment_en": [
+      "Apply Mancozeb 75% WP @ 2.5g per liter",
+      "Use Propiconazole @ 1ml per liter",
+      "Spray at 10-14 day intervals",
+      "Apply at early disease appearance",
+      "Ensure good coverage of leaves"
+    ],
+    "treatment_ml": [
+      "മാൻകോസെബ് 75% WP @ 2.5 ഗ്രാം ഒരു ലിറ്ററിൽ പ്രയോഗിക്കുക",
+      "പ്രൊപികോണസോൾ @ 1 മില്ലി ഒരു ലിറ്ററിൽ ഉപയോഗിക്കുക",
+      "10-14 ദിവസത്തെ ഇടവേളകളിൽ സ്പ്രേ ചെയ്യുക",
+      "രോഗം ആദ്യം കാണുമ്പോൾ പ്രയോഗിക്കുക",
+      "ഇലകളുടെ നല്ല കവറേജ് ഉറപ്പാക്കുക"
+    ],
+    "prevention_en": [
+      "Plant resistant hybrids",
+      "Practice crop rotation",
+      "Remove volunteer corn plants",
+      "Ensure proper plant spacing",
+      "Monitor fields regularly"
+    ],
+    "prevention_ml": [
+      "പ്രതിരോധ സങ്കരയിനങ്ങൾ നടുക",
+      "വിള മാറ്റിക്കൃഷി പാലിക്കുക",
+      "സ്വയം മുളച്ച ചോള ചെടികൾ നീക്കം ചെയ്യുക",
+      "ശരിയായ ചെടി അകലം ഉറപ്പാക്കുക",
+      "വയലുകൾ പതിവായി നിരീക്ഷിക്കുക"
+    ]
+  },
+  "plant_Grape___Esca_(Black_Measles)": {
+    "common_name_en": "Grape Esca (Black Measles)",
+    "common_name_ml": "മുന്തിരി എസ്ക (ബ്ലാക്ക് മീസിൽസ്)",
+    "severity": "High",
+    "type": "Fungal",
+    "symptoms_en": [
+      "Tiger-stripe pattern on leaves",
+      "Interveinal yellowing and necrosis",
+      "Dark streaking in wood",
+      "Berry spotting and shriveling"
+    ],
+    "symptoms_ml": [
+      "ഇലകളിൽ കടുവയുടെ വരകൾ പോലെയുള്ള പാറ്റേൺ",
+      "ഞരമ്പുകൾക്കിടയിൽ മഞ്ഞനിറവും നെക്രോസിസും",
+      "മരത്തിൽ ഇരുണ്ട വരകൾ",
+      "മുന്തിരിപ്പഴങ്ങളിൽ പാടുകളും ചുരുങ്ങലും"
+    ],
+    "treatment_en": [
+      "No effective chemical cure available",
+      "Prune out infected wood in winter",
+      "Apply Bordeaux mixture @ 1% as preventive",
+      "Use Trichoderma as biocontrol",
+      "Remove severely affected vines"
+    ],
+    "treatment_ml": [
+      "ഫലപ്രദമായ രാസ ചികിത്സ ലഭ്യമല്ല",
+      "ശീതകാലത്ത് രോഗബാധിത മരം വെട്ടിമാറ്റുക",
+      "ബോർഡോ മിശ്രിതം @ 1% പ്രതിരോധമായി പ്രയോഗിക്കുക",
+      "ട്രൈക്കോഡെർമ ജൈവനിയന്ത്രണമായി ഉപയോഗിക്കുക",
+      "കഠിനമായി ബാധിച്ച വള്ളികൾ നീക്കം ചെയ്യുക"
+    ],
+    "prevention_en": [
+      "Use clean pruning tools",
+      "Prune during dry weather",
+      "Protect pruning wounds",
+      "Avoid water stress",
+      "Plant resistant varieties"
+    ],
+    "prevention_ml": [
+      "വൃത്തിയുള്ള വള്ളിമുറിക്കൽ ഉപകരണങ്ങൾ ഉപയോഗിക്കുക",
+      "വരണ്ട കാലാവസ്ഥയിൽ വള്ളിമുറിക്കുക",
+      "വള്ളിമുറിക്കൽ മുറിവുകൾ സംരക്ഷിക്കുക",
+      "ജല സമ്മർദ്ദം ഒഴിവാക്കുക",
+      "പ്രതിരോധ ഇനങ്ങൾ നടുക"
+    ]
+  },
+  "plant_Raspberry___healthy": {
+    "common_name_en": "Healthy Raspberry",
+    "common_name_ml": "ആരോഗ്യമുള്ള റാസ്ബെറി",
+    "severity": "None",
+    "type": "Healthy",
+    "symptoms_en": [
+      "Bright green canes and leaves",
+      "No disease symptoms",
+      "Good fruit development",
+      "Vigorous cane growth"
+    ],
+    "symptoms_ml": [
+      "തിളങ്ങുന്ന പച്ച കാമ്പുകളും ഇലകളും",
+      "രോഗലക്ഷണങ്ങളൊന്നുമില്ല",
+      "നല്ല കായ്ഫല വികാസം",
+      "കരുത്തുള്ള കാമ്പ് വളർച്ച"
+    ],
+    "treatment_en": [
+      "No treatment needed",
+      "Continue regular care",
+      "Monitor plant health"
+    ],
+    "treatment_ml": [
+      "ചികിത്സ ആവശ്യമില്ല",
+      "പതിവ് പരിചരണം തുടരുക",
+      "ചെടിയുടെ ആരോഗ്യം നിരീക്ഷിക്കുക"
+    ],
+    "prevention_en": [
+      "Prune old canes after fruiting",
+      "Ensure good air circulation",
+      "Apply balanced fertilizers",
+      "Remove weeds regularly",
+      "Monitor for pests and diseases"
+    ],
+    "prevention_ml": [
+      "കായ്ക്കിയതിനുശേഷം പഴയ കാമ്പുകൾ മുറിക്കുക",
+      "നല്ല വായുസഞ്ചാരം ഉറപ്പാക്കുക",
+      "സമതുലിത രാസവളങ്ങൾ പ്രയോഗിക്കുക",
+      "കളകൾ പതിവായി നീക്കം ചെയ്യുക",
+      "കീടങ്ങൾക്കും രോഗങ്ങൾക്കുമായി നിരീക്ഷിക്കുക"
+    ]
+  },
+  "plant_Tomato___Leaf_Mold": {
+    "common_name_en": "Tomato Leaf Mold",
+    "common_name_ml": "തക്കാളി ഇല പൂപ്പൽ",
+    "severity": "Medium",
+    "type": "Fungal",
+    "symptoms_en": [
+      "Pale green to yellow spots on upper leaf surface",
+      "Olive-green to gray fuzzy growth on undersides",
+      "Leaves curl and die",
+      "Reduced yield"
+    ],
+    "symptoms_ml": [
+      "ഇലയുടെ മുകളിൽ ഇളം പച്ച മുതൽ മഞ്ഞ പാടുകൾ",
+      "അടിവശത്ത് ഒലിവ്-പച്ച മുതൽ ചാരനിറം മങ്ങിയ വളർച്ച",
+      "ഇലകൾ ചുരുണ്ട് മരിക്കുന്നു",
+      "വിളവ് കുറയുന്നു"
+    ],
+    "treatment_en": [
+      "Apply Chlorothalonil @ 2g per liter",
+      "Use Copper oxychloride @ 3g per liter",
+      "Spray at 7-10 day intervals",
+      "Improve air circulation",
+      "Reduce humidity in greenhouse"
+    ],
+    "treatment_ml": [
+      "ക്ലോറോതലോനിൽ @ 2 ഗ്രാം ഒരു ലിറ്ററിൽ പ്രയോഗിക്കുക",
+      "കോപ്പർ ഓക്സിക്ലോറൈഡ് @ 3 ഗ്രാം ഒരു ലിറ്ററിൽ ഉപയോഗിക്കുക",
+      "7-10 ദിവസത്തെ ഇടവേളകളിൽ സ്പ്രേ ചെയ്യുക",
+      "വായുസഞ്ചാരം മെച്ചപ്പെടുത്തുക",
+      "ഹരിതഗൃഹത്തിൽ ഈർപ്പം കുറയ്ക്കുക"
+    ],
+    "prevention_en": [
+      "Plant resistant varieties",
+      "Ensure proper spacing",
+      "Use drip irrigation",
+      "Maintain low humidity",
+      "Remove infected leaves promptly"
+    ],
+    "prevention_ml": [
+      "പ്രതിരോധ ഇനങ്ങൾ നടുക",
+      "ശരിയായ അകലം ഉറപ്പാക്കുക",
+      "ഡ്രിപ്പ് നനയ്ക്കൽ ഉപയോഗിക്കുക",
+      "കുറഞ്ഞ ഈർപ്പം നിലനിർത്തുക",
+      "രോഗബാധിത ഇലകൾ ഉടൻ നീക്കം ചെയ്യുക"
+    ]
+  },
+  "plant_Tomato___Spider_mites Two-spotted_spider_mite": {
+    "common_name_en": "Tomato Spider Mites",
+    "common_name_ml": "തക്കാളി സ്പൈഡർ മൈറ്റ്സ്",
+    "severity": "Medium",
+    "type": "Pest",
+    "symptoms_en": [
+      "Fine stippling on leaves",
+      "Yellowing and bronzing of foliage",
+      "Fine webbing on plant",
+      "Leaf drop in severe cases"
+    ],
+    "symptoms_ml": [
+      "ഇലകളിൽ സൂക്ഷ്മമായ പുള്ളികൾ",
+      "ഇലകൾ മഞ്ഞയും വെങ്കലനിറവും ആകുന്നു",
+      "ചെടിയിൽ സൂക്ഷ്മമായ വല",
+      "കഠിനമായ സന്ദർഭങ്ങളിൽ ഇലകൊഴിയൽ"
+    ],
+    "treatment_en": [
+      "Spray Abamectin @ 0.5ml per liter",
+      "Use neem oil @ 5ml per liter",
+      "Apply Spiromesifen @ 1ml per liter",
+      "Spray water forcefully to dislodge mites",
+      "Apply at 5-7 day intervals"
+    ],
+    "treatment_ml": [
+      "അബാമെക്ടിൻ @ 0.5 മില്ലി ഒരു ലിറ്ററിൽ സ്പ്രേ ചെയ്യുക",
+      "വേപ്പെണ്ണ @ 5 മില്ലി ഒരു ലിറ്ററിൽ ഉപയോഗിക്കുക",
+      "സ്പൈറോമെസിഫെൻ @ 1 മില്ലി ഒരു ലിറ്ററിൽ പ്രയോഗിക്കുക",
+      "കാശ് നീക്കം ചെയ്യാൻ വെള്ളം ശക്തമായി സ്പ്രേ ചെയ്യുക",
+      "5-7 ദിവസത്തെ ഇടവേളകളിൽ പ്രയോഗിക്കുക"
+    ],
+    "prevention_en": [
+      "Maintain proper irrigation",
+      "Avoid drought stress",
+      "Encourage natural predators",
+      "Remove heavily infested leaves",
+      "Keep area weed-free"
+    ],
+    "prevention_ml": [
+      "ശരിയായ നനയ്ക്കൽ നിലനിർത്തുക",
+      "വരൾച്ച സമ്മർദ്ദം ഒഴിവാക്കുക",
+      "സ്വാഭാവിക വേട്ടക്കാരെ പ്രോത്സാഹിപ്പിക്കുക",
+      "കൂടുതൽ ബാധിച്ച ഇലകൾ നീക്കം ചെയ്യുക",
+      "പ്രദേശം കളകളില്ലാതെ സൂക്ഷിക്കുക"
+    ]
+  },
+  "plant_Pepper,_bell___Bacterial_spot": {
+    "common_name_en": "Bell Pepper Bacterial Spot",
+    "common_name_ml": "പെരുങ്കായം ബാക്ടീരിയൽ സ്പോട്ട്",
+    "severity": "High",
+    "type": "Bacterial",
+    "symptoms_en": [
+      "Dark brown spots on leaves",
+      "Yellow halos around spots",
+      "Raised corky lesions on fruits",
+      "Defoliation in severe cases"
+    ],
+    "symptoms_ml": [
+      "ഇലകളിൽ കടും തവിട്ട് പാടുകൾ",
+      "പാടുകൾക്ക് ചുറ്റും മഞ്ഞ വളയങ്ങൾ",
+      "കായ്കളിൽ ഉയർന്ന കോർക്കി മുറിവുകൾ",
+      "കഠിനമായ സന്ദർഭങ്ങളിൽ ഇലകൊഴിയൽ"
+    ],
+    "treatment_en": [
+      "Apply Copper oxychloride @ 3g per liter",
+      "Use Streptomycin @ 0.5g per liter",
+      "Spray at 7-10 day intervals",
+      "Remove and destroy infected plants",
+      "Avoid working with wet plants"
+    ],
+    "treatment_ml": [
+      "കോപ്പർ ഓക്സിക്ലോറൈഡ് @ 3 ഗ്രാം ഒരു ലിറ്ററിൽ പ്രയോഗിക്കുക",
+      "സ്ട്രെപ്റ്റോമൈസിൻ @ 0.5 ഗ്രാം ഒരു ലിറ്ററിൽ ഉപയോഗിക്കുക",
+      "7-10 ദിവസത്തെ ഇടവേളകളിൽ സ്പ്രേ ചെയ്യുക",
+      "രോഗബാധിത ചെടികൾ നീക്കം ചെയ്ത് നശിപ്പിക്കുക",
+      "നനഞ്ഞ ചെടികളിൽ പ്രവർത്തിക്കുന്നത് ഒഴിവാക്കുക"
+    ],
+    "prevention_en": [
+      "Use certified disease-free seeds",
+      "Practice 2-year crop rotation",
+      "Avoid overhead irrigation",
+      "Maintain proper plant spacing",
+      "Remove crop debris"
+    ],
+    "prevention_ml": [
+      "രോഗമില്ലാത്ത സാക്ഷ്യപ്പെടുത്തിയ വിത്തുകൾ ഉപയോഗിക്കുക",
+      "2 വർഷത്തെ വിള മാറ്റിക്കൃഷി പാലിക്കുക",
+      "മുകളിൽ നിന്ന് നനയ്ക്കുന്നത് ഒഴിവാക്കുക",
+      "ശരിയായ ചെടി അകലം നിലനിർത്തുക",
+      "വിള അവശിഷ്ടങ്ങൾ നീക്കം ചെയ്യുക"
+    ]
+  },
+  "plant_Corn_(maize)___healthy": {
+    "common_name_en": "Healthy Corn",
+    "common_name_ml": "ആരോഗ്യമുള്ള ചോളം",
+    "severity": "None",
+    "type": "Healthy",
+    "symptoms_en": [
+      "Deep green healthy leaves",
+      "No disease or pest symptoms",
+      "Good ear development",
+      "Normal plant vigor"
+    ],
+    "symptoms_ml": [
+      "കടും പച്ച ആരോഗ്യമുള്ള ഇലകൾ",
+      "രോഗമോ കീടമോ ഇല്ല",
+      "നല്ല കതിർ വികാസം",
+      "സാധാരണ ചെടി കരുത്ത്"
+    ],
+    "treatment_en": [
+      "No treatment required",
+      "Continue regular maintenance",
+      "Monitor for changes"
+    ],
+    "treatment_ml": [
+      "ചികിത്സ ആവശ്യമില്ല",
+      "പതിവ് അറ്റകുറ്റപ്പണി തുടരുക",
+      "മാറ്റങ്ങൾക്കായി നിരീക്ഷിക്കുക"
+    ],
+    "prevention_en": [
+      "Apply balanced fertilizers",
+      "Maintain proper irrigation",
+      "Control weeds",
+      "Monitor for pests",
+      "Practice crop rotation"
+    ],
+    "prevention_ml": [
+      "സമതുലിത രാസവളങ്ങൾ പ്രയോഗിക്കുക",
+      "ശരിയായ നനയ്ക്കൽ നിലനിർത്തുക",
+      "കളകൾ നിയന്ത്രിക്കുക",
+      "കീടങ്ങൾക്കായി നിരീക്ഷിക്കുക",
+      "വിള മാറ്റിക്കൃഷി പാലിക്കുക"
+    ]
+  },
+  "rice_Hispa": {
+    "common_name_en": "Rice Hispa",
+    "common_name_ml": "നെൽ ഹിസ്പ",
+    "severity": "Medium",
+    "type": "Pest",
+    "symptoms_en": [
+      "Parallel white streaks on leaves",
+      "Tunneling inside leaf blade",
+      "Drying of leaves",
+      "Reduced plant vigor"
+    ],
+    "symptoms_ml": [
+      "ഇലകളിൽ സമാന്തര വെളുത്ത വരകൾ",
+      "ഇലയ്ക്കുള്ളിൽ തുരക്കൽ",
+      "ഇലകൾ ഉണങ്ങൽ",
+      "ചെടിയുടെ കരുത്ത് കുറയൽ"
+    ],
+    "treatment_en": [
+      "Apply Chlorpyriphos @ 2ml per liter",
+      "Use Cartap hydrochloride @ 2g per liter",
+      "Spray Fipronil @ 1.5ml per liter",
+      "Remove and destroy affected leaves",
+      "Apply at early infestation stage"
+    ],
+    "treatment_ml": [
+      "ക്ലോർപൈറിഫോസ് @ 2 മില്ലി ഒരു ലിറ്ററിൽ പ്രയോഗിക്കുക",
+      "കാർട്ടാപ് ഹൈഡ്രോക്ലോറൈഡ് @ 2 ഗ്രാം ഒരു ലിറ്ററിൽ ഉപയോഗിക്കുക",
+      "ഫിപ്രോണിൽ @ 1.5 മില്ലി ഒരു ലിറ്ററിൽ സ്പ്രേ ചെയ്യുക",
+      "ബാധിച്ച ഇലകൾ നീക്കം ചെയ്ത് നശിപ്പിക്കുക",
+      "ആദ്യ ആക്രമണ ഘട്ടത്തിൽ പ്രയോഗിക്കുക"
+    ],
+    "prevention_en": [
+      "Avoid close plant spacing",
+      "Encourage natural predators",
+      "Remove grassy weeds",
+      "Use light traps",
+      "Clip leaf tips at transplanting"
+    ],
+    "prevention_ml": [
+      "അടുത്ത ചെടി അകലം ഒഴിവാക്കുക",
+      "സ്വാഭാവിക വേട്ടക്കാരെ പ്രോത്സാഹിപ്പിക്കുക",
+      "പുല്ലു കളകൾ നീക്കം ചെയ്യുക",
+      "വെളിച്ച കെണികൾ ഉപയോഗിക്കുക",
+      "നടുമ്പോൾ ഇല അറ്റം മുറിക്കുക"
+    ]
+  },
+  "rice_Healthy": {
+    "common_name_en": "Healthy Rice",
+    "common_name_ml": "ആരോഗ്യമുള്ള നെൽ",
+    "severity": "None",
+    "type": "Healthy",
+    "symptoms_en": [
+      "Uniform green color",
+      "No disease symptoms",
+      "Good tillering",
+      "Normal grain development"
+    ],
+    "symptoms_ml": [
+      "ഏകീകൃത പച്ച നിറം",
+      "രോഗലക്ഷണങ്ങളൊന്നുമില്ല",
+      "നല്ല കൊമ്പിടൽ",
+      "സാധാരണ ധാന്യ വികാസം"
+    ],
+    "treatment_en": [
+      "No treatment needed",
+      "Continue standard practices",
+      "Regular monitoring"
+    ],
+    "treatment_ml": [
+      "ചികിത്സ ആവശ്യമില്ല",
+      "സാധാരണ രീതികൾ തുടരുക",
+      "പതിവ് നിരീക്ഷണം"
+    ],
+    "prevention_en": [
+      "Maintain optimal water levels",
+      "Apply balanced fertilizers",
+      "Control weeds",
+      "Monitor for pests and diseases",
+      "Use quality seeds"
+    ],
+    "prevention_ml": [
+      "അനുയോജ്യമായ ജലനിലവാരം നിലനിർത്തുക",
+      "സമതുലിത രാസവളങ്ങൾ പ്രയോഗിക്കുക",
+      "കളകൾ നിയന്ത്രിക്കുക",
+      "കീടങ്ങൾക്കും രോഗങ്ങൾക്കുമായി നിരീക്ഷിക്കുക",
+      "ഗുണനിലവാരമുള്ള വിത്തുകൾ ഉപയോഗിക്കുക"
+    ]
+  },
+  "rice_BrownSpot": {
+    "common_name_en": "Rice Brown Spot",
+    "common_name_ml": "നെൽ ബ്രൗൺ സ്പോട്ട്",
+    "severity": "Medium",
+    "type": "Fungal",
+    "symptoms_en": [
+      "Circular brown spots on leaves",
+      "Spots with gray centers",
+      "Lesions on leaf sheath and grains",
+      "Poor grain quality"
+    ],
+    "symptoms_ml": [
+      "ഇലകളിൽ വൃത്താകാര തവിട്ട് പാടുകൾ",
+      "ചാര നിറത്തിലുള്ള കേന്ദ്രമുള്ള പാടുകൾ",
+      "ഇലയുറയിലും ധാന്യങ്ങളിലും മുറിവുകൾ",
+      "മോശം ധാന്യ ഗുണനിലവാരം"
+    ],
+    "treatment_en": [
+      "Apply Mancozeb @ 2.5g per liter",
+      "Use Carbendazim @ 1g per liter",
+      "Spray at 10-day intervals",
+      "Apply potash fertilizers to strengthen plants",
+      "Ensure proper drainage"
+    ],
+    "treatment_ml": [
+      "മാൻകോസെബ് @ 2.5 ഗ്രാം ഒരു ലിറ്ററിൽ പ്രയോഗിക്കുക",
+      "കാർബെൻഡാസിം @ 1 ഗ്രാം ഒരു ലിറ്ററിൽ ഉപയോഗിക്കുക",
+      "10 ദിവസത്തെ ഇടവേളകളിൽ സ്പ്രേ ചെയ്യുക",
+      "ചെടികൾ ശക്തമാക്കാൻ പൊട്ടാഷ് വളങ്ങൾ പ്രയോഗിക്കുക",
+      "ശരിയായ നീർവാർച്ച ഉറപ്പാക്കുക"
+    ],
+    "prevention_en": [
+      "Use resistant varieties",
+      "Apply balanced fertilization",
+      "Avoid nutrient deficiency",
+      "Use disease-free seeds",
+      "Maintain proper water management"
+    ],
+    "prevention_ml": [
+      "പ്രതിരോധ ഇനങ്ങൾ ഉപയോഗിക്കുക",
+      "സമതുലിത വളപ്രയോഗം നടത്തുക",
+      "പോഷക കുറവ് ഒഴിവാക്കുക",
+      "രോഗമില്ലാത്ത വിത്തുകൾ ഉപയോഗിക്കുക",
+      "ശരിയായ ജലനിയന്ത്രണം നിലനിർത്തുക"
+    ]
+  },
+  "rice_LeafBlast": {
+    "common_name_en": "Rice Leaf Blast",
+    "common_name_ml": "നെൽ ഇല ബ്ലാസ്റ്റ്",
+    "severity": "High",
+    "type": "Fungal",
+    "symptoms_en": [
+      "Diamond-shaped lesions on leaves",
+      "Gray-white centers with brown margins",
+      "Lesions on neck and panicles",
+      "Severe yield loss"
+    ],
+    "symptoms_ml": [
+      "ഇലകളിൽ വജ്രത്തിന്റെ ആകൃതിയിലുള്ള മുറിവുകൾ",
+      "തവിട്ട് അതിരുകളോടെ ചാര-വെളുത്ത കേന്ദ്രങ്ങൾ",
+      "കഴുത്തിലും കതിരിലും മുറിവുകൾ",
+      "കഠിനമായ വിളവ് നഷ്ടം"
+    ],
+    "treatment_en": [
+      "Apply Tricyclazole @ 0.6g per liter",
+      "Use Carbendazim @ 1g per liter",
+      "Spray Isoprothiolane @ 1.5ml per liter",
+      "Apply at 7-10 day intervals",
+      "Spray during early morning or evening"
+    ],
+    "treatment_ml": [
+      "ട്രൈസൈക്ലാസോൾ @ 0.6 ഗ്രാം ഒരു ലിറ്ററിൽ പ്രയോഗിക്കുക",
+      "കാർബെൻഡാസിം @ 1 ഗ്രാം ഒരു ലിറ്ററിൽ ഉപയോഗിക്കുക",
+      "ഐസോപ്രോത്തിയോലെയ്ൻ @ 1.5 മില്ലി ഒരു ലിറ്ററിൽ സ്പ്രേ ചെയ്യുക",
+      "7-10 ദിവസത്തെ ഇടവേളകളിൽ പ്രയോഗിക്കുക",
+      "അതിരാവിലെയോ വൈകുന്നേരമോ സ്പ്രേ ചെയ്യുക"
+    ],
+    "prevention_en": [
+      "Use resistant varieties",
+      "Avoid excessive nitrogen",
+      "Maintain proper water levels",
+      "Remove infected stubble",
+      "Use disease-free seeds"
+    ],
+    "prevention_ml": [
+      "പ്രതിരോധ ഇനങ്ങൾ ഉപയോഗിക്കുക",
+      "അമിത നൈട്രജൻ ഒഴിവാക്കുക",
+      "ശരിയായ ജലനിലവാരം നിലനിർത്തുക",
+      "രോഗബാധിത കാമ്പ് നീക്കം ചെയ്യുക",
+      "രോഗമില്ലാത്ത വിത്തുകൾ ഉപയോഗിക്കുക"
+    ]
+  },
+  "wheat_Yellow Rust": {
+    "common_name_en": "Wheat Yellow Rust",
+    "common_name_ml": "ഗോതമ്പ് യെല്ലോ റസ്റ്റ്",
+    "severity": "High",
+    "type": "Fungal",
+    "symptoms_en": [
+      "Yellow-orange pustules in stripes on leaves",
+      "Pustules arranged in rows",
+      "Severe chlorosis",
+      "Yield reduction up to 40%"
+    ],
+    "symptoms_ml": [
+      "ഇലകളിൽ വരകളായി മഞ്ഞ-ഓറഞ്ച് കുരുക്കൾ",
+      "വരികളിൽ ക്രമീകരിച്ച കുരുക്കൾ",
+      "കഠിനമായ ക്ലോറോസിസ്",
+      "40% വരെ വിളവ് കുറവ്"
+    ],
+    "treatment_en": [
+      "Apply Propiconazole @ 1ml per liter",
+      "Use Tebuconazole @ 1ml per liter",
+      "Spray Mancozeb @ 2.5g per liter",
+      "Apply at first appearance",
+      "Repeat after 15 days if needed"
+    ],
+    "treatment_ml": [
+      "പ്രൊപികോണസോൾ @ 1 മില്ലി ഒരു ലിറ്ററിൽ പ്രയോഗിക്കുക",
+      "ടെബുകോണസോൾ @ 1 മില്ലി ഒരു ലിറ്ററിൽ ഉപയോഗിക്കുക",
+      "മാൻകോസെബ് @ 2.5 ഗ്രാം ഒരു ലിറ്ററിൽ സ്പ്രേ ചെയ്യുക",
+      "ആദ്യം കാണുമ്പോൾ പ്രയോഗിക്കുക",
+      "ആവശ്യമെങ്കിൽ 15 ദിവസത്തിന് ശേഷം ആവർത്തിക്കുക"
+    ],
+    "prevention_en": [
+      "Plant resistant varieties",
+      "Avoid late sowing",
+      "Remove volunteer plants",
+      "Practice crop rotation",
+      "Use disease-free seeds"
+    ],
+    "prevention_ml": [
+      "പ്രതിരോധ ഇനങ്ങൾ നടുക",
+      "വൈകി വിതയ്ക്കുന്നത് ഒഴിവാക്കുക",
+      "സ്വയം മുളച്ച ചെടികൾ നീക്കം ചെയ്യുക",
+      "വിള മാറ്റിക്കൃഷി പാലിക്കുക",
+      "രോഗമില്ലാത്ത വിത്തുകൾ ഉപയോഗിക്കുക"
+    ]
+  },
+  "wheat_Mildew": {
+    "common_name_en": "Wheat Powdery Mildew",
+    "common_name_ml": "ഗോതമ്പ് പൗഡറി മിൽഡ്യൂ",
+    "severity": "Medium",
+    "type": "Fungal",
+    "symptoms_en": [
+      "White powdery growth on leaves",
+      "Fluffy patches on both surfaces",
+      "Yellowing and drying of leaves",
+      "Reduced photosynthesis"
+    ],
+    "symptoms_ml": [
+      "ഇലകളിൽ വെളുത്ത പൊടിപടലം പോലെയുള്ള വളർച്ച",
+      "ഇരു വശങ്ങളിലും മങ്ങിയ പാടുകൾ",
+      "ഇലകൾ മഞ്ഞയാകുകയും ഉണങ്ങുകയും ചെയ്യുന്നു",
+      "പ്രകാശസംശ്ലേഷണം കുറയുന്നു"
+    ],
+    "treatment_en": [
+      "Apply Sulfur @ 3g per liter",
+      "Use Propiconazole @ 1ml per liter",
+      "Spray Triadimefon @ 1ml per liter",
+      "Apply at 10-15 day intervals",
+      "Ensure good coverage"
+    ],
+    "treatment_ml": [
+      "സൾഫർ @ 3 ഗ്രാം ഒരു ലിറ്ററിൽ പ്രയോഗിക്കുക",
+      "പ്രൊപികോണസോൾ @ 1 മില്ലി ഒരു ലിറ്ററിൽ ഉപയോഗിക്കുക",
+      "ട്രയാഡിമെഫോൺ @ 1 മില്ലി ഒരു ലിറ്ററിൽ സ്പ്രേ ചെയ്യുക",
+      "10-15 ദിവസത്തെ ഇടവേളകളിൽ പ്രയോഗിക്കുക",
+      "നല്ല കവറേജ് ഉറപ്പാക്കുക"
+    ],
+    "prevention_en": [
+      "Plant resistant varieties",
+      "Avoid excessive nitrogen",
+      "Ensure proper spacing",
+      "Remove infected debris",
+      "Practice balanced fertilization"
+    ],
+    "prevention_ml": [
+      "പ്രതിരോധ ഇനങ്ങൾ നടുക",
+      "അമിത നൈട്രജൻ ഒഴിവാക്കുക",
+      "ശരിയായ അകലം ഉറപ്പാക്കുക",
+      "രോഗബാധിത അവശിഷ്ടങ്ങൾ നീക്കം ചെയ്യുക",
+      "സമതുലിത വളപ്രയോഗം പാലിക്കുക"
+    ]
+  },
+  "wheat_Brown Rust": {
+    "common_name_en": "Wheat Brown Rust",
+    "common_name_ml": "ഗോതമ്പ് ബ്രൗൺ റസ്റ്റ്",
+    "severity": "Medium",
+    "type": "Fungal",
+    "symptoms_en": [
+      "Orange-brown pustules on leaves",
+      "Random distribution on leaf surface",
+      "Yellowing between pustules",
+      "Reduced grain quality"
+    ],
+    "symptoms_ml": [
+      "ഇലകളിൽ ഓറഞ്ച്-തവിട്ട് കുരുക്കൾ",
+      "ഇലപ്പരപ്പിൽ ക്രമരഹിതമായ വിതരണം",
+      "കുരുകൾക്കിടയിൽ മഞ്ഞനിറം",
+      "ധാന്യ ഗുണനിലവാരം കുറയുന്നു"
+    ],
+    "treatment_en": [
+      "Apply Propiconazole @ 1ml per liter",
+      "Use Mancozeb @ 2.5g per liter",
+      "Spray Tebuconazole @ 1ml per liter",
+      "Apply at early infection",
+      "Repeat if necessary after 15 days"
+    ],
+    "treatment_ml": [
+      "പ്രൊപികോണസോൾ @ 1 മില്ലി ഒരു ലിറ്ററിൽ പ്രയോഗിക്കുക",
+      "മാൻകോസെബ് @ 2.5 ഗ്രാം ഒരു ലിറ്ററിൽ ഉപയോഗിക്കുക",
+      "ടെബുകോണസോൾ @ 1 മില്ലി ഒരു ലിറ്ററിൽ സ്പ്രേ ചെയ്യുക",
+      "ആദ്യ അണുബാധയിൽ പ്രയോഗിക്കുക",
+      "ആവശ്യമെങ്കിൽ 15 ദിവസത്തിന് ശേഷം ആവർത്തിക്കുക"
+    ],
+    "prevention_en": [
+      "Use resistant varieties",
+      "Adjust sowing time",
+      "Remove volunteer plants",
+      "Practice crop rotation",
+      "Monitor fields regularly"
+    ],
+    "prevention_ml": [
+      "പ്രതിരോധ ഇനങ്ങൾ ഉപയോഗിക്കുക",
+      "വിതയ്ക്കൽ സമയം ക്രമീകരിക്കുക",
+      "സ്വയം മുളച്ച ചെടികൾ നീക്കം ചെയ്യുക",
+      "വിള മാറ്റിക്കൃഷി പാലിക്കുക",
+      "വയലുകൾ പതിവായി നിരീക്ഷിക്കുക"
+    ]
+  },
+  "wheat_Common Root Rot": {
+    "common_name_en": "Wheat Common Root Rot",
+    "common_name_ml": "ഗോതമ്പ് കോമൺ റൂട്ട് റോട്ട്",
+    "severity": "High",
+    "type": "Fungal",
+    "symptoms_en": [
+      "Browning of roots and crown",
+      "Rotting of crown tissue",
+      "Stunted plant growth",
+      "White heads with no grain"
+    ],
+    "symptoms_ml": [
+      "വേരുകളുടെയും കിരീടത്തിന്റെയും തവിട്ടു നിറം",
+      "കിരീട ടിഷ്യു ചീയൽ",
+      "ചെടിയുടെ വളർച്ച മുരടിക്കൽ",
+      "ധാന്യമില്ലാത്ത വെളുത്ത തലകൾ"
+    ],
+    "treatment_en": [
+      "Seed treatment with Carbendazim @ 2g per kg",
+      "Apply Trichoderma @ 5g per kg seed",
+      "Use Mancozeb as seed treatment",
+      "Improve soil drainage",
+      "Avoid waterlogging"
+    ],
+    "treatment_ml": [
+      "കാർബെൻഡാസിം @ 2 ഗ്രാം ഒരു കിലോയിൽ വിത്ത് ശുദ്ധീകരണം",
+      "ട്രൈക്കോഡെർമ @ 5 ഗ്രാം ഒരു കിലോ വിത്തിൽ പ്രയോഗിക്കുക",
+      "മാൻകോസെബ് വിത്ത് ശുദ്ധീകരണമായി ഉപയോഗിക്കുക",
+      "മണ്ണിന്റെ നീർവാർച്ച മെച്ചപ്പെടുത്തുക",
+      "ജലക്കെട്ട് ഒഴിവാക്കുക"
+    ],
+    "prevention_en": [
+      "Practice crop rotation",
+      "Use disease-free seeds",
+      "Ensure proper drainage",
+      "Avoid deep planting",
+      "Maintain soil health"
+    ],
+    "prevention_ml": [
+      "വിള മാറ്റിക്കൃഷി പാലിക്കുക",
+      "രോഗമില്ലാത്ത വിത്തുകൾ ഉപയോഗിക്കുക",
+      "ശരിയായ നീർവാർച്ച ഉറപ്പാക്കുക",
+      "ആഴത്തിൽ നടുന്നത് ഒഴിവാക്കുക",
+      "മണ്ണിന്റെ ആരോഗ്യം നിലനിർത്തുക"
+    ]
+  },
+  "wheat_Blast": {
+    "common_name_en": "Wheat Blast",
+    "common_name_ml": "ഗോതമ്പ് ബ്ലാസ്റ്റ്",
+    "severity": "Very High",
+    "type": "Fungal",
+    "symptoms_en": [
+      "Eye-shaped lesions on leaves",
+      "Gray-white centers with brown edges",
+      "Spike bleaching",
+      "Complete yield loss possible"
+    ],
+    "symptoms_ml": [
+      "ഇലകളിൽ കണ്ണിന്റെ ആകൃതിയിലുള്ള മുറിവുകൾ",
+      "തവിട്ട് അറ്റങ്ങളോടെ ചാര-വെളുത്ത കേന്ദ്രങ്ങൾ",
+      "കതിർ വെളുപ്പ്",
+      "പൂർണ്ണ വിളവ് നഷ്ടം സാധ്യമാണ്"
+    ],
+    "treatment_en": [
+      "Apply Tricyclazole @ 0.6g per liter",
+      "Use Tebuconazole @ 1ml per liter",
+      "Spray immediately at first sign",
+      "Apply at heading stage preventively",
+      "No effective cure once established"
+    ],
+    "treatment_ml": [
+      "ട്രൈസൈക്ലാസോൾ @ 0.6 ഗ്രാം ഒരു ലിറ്ററിൽ പ്രയോഗിക്കുക",
+      "ടെബുകോണസോൾ @ 1 മില്ലി ഒരു ലിറ്ററിൽ ഉപയോഗിക്കുക",
+      "ആദ്യ ലക്ഷണത്തിൽ ഉടൻ സ്പ്രേ ചെയ്യുക",
+      "തലപ്പ് ഘട്ടത്തിൽ പ്രതിരോധമായി പ്രയോഗിക്കുക",
+      "സ്ഥാപിതമായാൽ ഫലപ്രദമായ ചികിത്സയില്ല"
+    ],
+    "prevention_en": [
+      "Use certified disease-free seeds",
+      "Avoid growing near rice fields",
+      "Plant resistant varieties",
+      "Proper crop rotation",
+      "Remove infected crop residue"
+    ],
+    "prevention_ml": [
+      "സാക്ഷ്യപ്പെടുത്തിയ രോഗമില്ലാത്ത വിത്തുകൾ ഉപയോഗിക്കുക",
+      "നെൽവയലുകൾക്ക് സമീപം കൃഷി ചെയ്യുന്നത് ഒഴിവാക്കുക",
+      "പ്രതിരോധ ഇനങ്ങൾ നടുക",
+      "ശരിയായ വിള മാറ്റിക്കൃഷി",
+      "രോഗബാധിത വിള അവശിഷ്ടം നീക്കം ചെയ്യുക"
+    ]
+  },
+  "wheat_Mite": {
+    "common_name_en": "Wheat Mite",
+    "common_name_ml": "ഗോതമ്പ് കാശ്",
+    "severity": "Medium",
+    "type": "Pest",
+    "symptoms_en": [
+      "Yellow streaking on leaves",
+      "Silvery appearance of leaves",
+      "Curling and drying of leaf tips",
+      "Reduced plant vigor"
+    ],
+    "symptoms_ml": [
+      "ഇലകളിൽ മഞ്ഞ വരകൾ",
+      "ഇലകൾക്ക് വെള്ളിപ്പോലെയുള്ള രൂപം",
+      "ഇലയുടെ അറ്റം ചുരുണ്ട് ഉണങ്ങൽ",
+      "ചെടിയുടെ കരുത്ത് കുറയൽ"
+    ],
+    "treatment_en": [
+      "Apply Dicofol @ 2.5ml per liter",
+      "Use Sulfur @ 3g per liter",
+      "Spray Propargite @ 2ml per liter",
+      "Apply during cool hours",
+      "Repeat after 10-15 days"
+    ],
+    "treatment_ml": [
+      "ഡൈക്കോഫോൾ @ 2.5 മില്ലി ഒരു ലിറ്ററിൽ പ്രയോഗിക്കുക",
+      "സൾഫർ @ 3 ഗ്രാം ഒരു ലിറ്ററിൽ ഉപയോഗിക്കുക",
+      "പ്രൊപാർഗൈറ്റ് @ 2 മില്ലി ഒരു ലിറ്ററിൽ സ്പ്രേ ചെയ്യുക",
+      "തണുത്ത സമയത്ത് പ്രയോഗിക്കുക",
+      "10-15 ദിവസത്തിന് ശേഷം ആവർത്തിക്കുക"
+    ],
+    "prevention_en": [
+      "Maintain field hygiene",
+      "Remove grassy weeds",
+      "Avoid water stress",
+      "Monitor regularly",
+      "Encourage natural predators"
+    ],
+    "prevention_ml": [
+      "വയൽ ശുചിത്വം നിലനിർത്തുക",
+      "പുല്ലു കളകൾ നീക്കം ചെയ്യുക",
+      "ജല സമ്മർദ്ദം ഒഴിവാക്കുക",
+      "പതിവായി നിരീക്ഷിക്കുക",
+      "സ്വാഭാവിക വേട്ടക്കാരെ പ്രോത്സാഹിപ്പിക്കുക"
+    ]
+  },
+  "wheat_Septoria": {
+    "common_name_en": "Wheat Septoria",
+    "common_name_ml": "ഗോതമ്പ് സെപ്റ്റോറിയ",
+    "severity": "High",
+    "type": "Fungal",
+    "symptoms_en": [
+      "Tan blotches with dark borders on leaves",
+      "Small black fruiting bodies in lesions",
+      "Progressive yellowing",
+      "Reduced photosynthetic area"
+    ],
+    "symptoms_ml": [
+      "ഇലകളിൽ ഇരുണ്ട അതിരുകളോടെ തവിട്ട് പാടുകൾ",
+      "മുറിവുകളിൽ ചെറിയ കറുത്ത ഫലവൃക്ഷങ്ങൾ",
+      "പുരോഗമനപരമായ മഞ്ഞനിറം",
+      "പ്രകാശസംശ്ലേഷണ പ്രദേശം കുറയൽ"
+    ],
+    "treatment_en": [
+      "Apply Propiconazole @ 1ml per liter",
+      "Use Chlorothalonil @ 2g per liter",
+      "Spray Azoxystrobin @ 1ml per liter",
+      "Apply at early disease stage",
+      "Repeat every 14-21 days"
+    ],
+    "treatment_ml": [
+      "പ്രൊപികോണസോൾ @ 1 മില്ലി ഒരു ലിറ്ററിൽ പ്രയോഗിക്കുക",
+      "ക്ലോറോതലോനിൽ @ 2 ഗ്രാം ഒരു ലിറ്ററിൽ ഉപയോഗിക്കുക",
+      "അസോക്സിസ്ട്രോബിൻ @ 1 മില്ലി ഒരു ലിറ്ററിൽ സ്പ്രേ ചെയ്യുക",
+      "ആദ്യ രോഗ ഘട്ടത്തിൽ പ്രയോഗിക്കുക",
+      "14-21 ദിവസം കൂടുമ്പോൾ ആവർത്തിക്കുക"
+    ],
+    "prevention_en": [
+      "Use resistant varieties",
+      "Practice crop rotation",
+      "Remove crop residue",
+      "Ensure proper spacing",
+      "Avoid excessive nitrogen"
+    ],
+    "prevention_ml": [
+      "പ്രതിരോധ ഇനങ്ങൾ ഉപയോഗിക്കുക",
+      "വിള മാറ്റിക്കൃഷി പാലിക്കുക",
+      "വിള അവശിഷ്ടം നീക്കം ചെയ്യുക",
+      "ശരിയായ അകലം ഉറപ്പാക്കുക",
+      "അമിത നൈട്രജൻ ഒഴിവാക്കുക"
+    ]
+  },
+  "wheat_Healthy": {
+    "common_name_en": "Healthy Wheat",
+    "common_name_ml": "ആരോഗ്യമുള്ള ഗോതമ്പ്",
+    "severity": "None",
+    "type": "Healthy",
+    "symptoms_en": [
+      "Dark green foliage",
+      "No disease symptoms",
+      "Good tillering",
+      "Normal grain development"
+    ],
+    "symptoms_ml": [
+      "കടും പച്ച ഇലകൾ",
+      "രോഗലക്ഷണങ്ങളൊന്നുമില്ല",
+      "നല്ല കൊമ്പിടൽ",
+      "സാധാരണ ധാന്യ വികാസം"
+    ],
+    "treatment_en": [
+      "No treatment needed",
+      "Continue standard practices",
+      "Regular monitoring"
+    ],
+    "treatment_ml": [
+      "ചികിത്സ ആവശ്യമില്ല",
+      "സാധാരണ രീതികൾ തുടരുക",
+      "പതിവ് നിരീക്ഷണം"
+    ],
+    "prevention_en": [
+      "Apply balanced fertilizers",
+      "Maintain proper irrigation",
+      "Control weeds",
+      "Monitor for pests and diseases",
+      "Practice crop rotation"
+    ],
+    "prevention_ml": [
+      "സമതുലിത രാസവളങ്ങൾ പ്രയോഗിക്കുക",
+      "ശരിയായ നനയ്ക്കൽ നിലനിർത്തുക",
+      "കളകൾ നിയന്ത്രിക്കുക",
+      "കീടങ്ങൾക്കും രോഗങ്ങൾക്കുമായി നിരീക്ഷിക്കുക",
+      "വിള മാറ്റിക്കൃഷി പാലിക്കുക"
+    ]
+  },
+  "wheat_Leaf Blight": {
+    "common_name_en": "Wheat Leaf Blight",
+    "common_name_ml": "ഗോതമ്പ് ഇല ബ്ലൈറ്റ്",
+    "severity": "Medium",
+    "type": "Fungal",
+    "symptoms_en": [
+      "Brown oval spots on leaves",
+      "Spots with yellow halos",
+      "Coalescing of lesions",
+      "Premature leaf death"
+    ],
+    "symptoms_ml": [
+      "ഇലകളിൽ തവിട്ട് ഓവൽ പാടുകൾ",
+      "മഞ്ഞ വളയങ്ങളോടുകൂടിയ പാടുകൾ",
+      "മുറിവുകൾ ചേർന്നുപോകൽ",
+      "സമയത്തിന് മുമ്പ് ഇല മരണം"
+    ],
+    "treatment_en": [
+      "Apply Mancozeb @ 2.5g per liter",
+      "Use Propiconazole @ 1ml per liter",
+      "Spray at 10-14 day intervals",
+      "Remove infected leaves",
+      "Ensure good coverage"
+    ],
+    "treatment_ml": [
+      "മാൻകോസെബ് @ 2.5 ഗ്രാം ഒരു ലിറ്ററിൽ പ്രയോഗിക്കുക",
+      "പ്രൊപികോണസോൾ @ 1 മില്ലി ഒരു ലിറ്ററിൽ ഉപയോഗിക്കുക",
+      "10-14 ദിവസത്തെ ഇടവേളകളിൽ സ്പ്രേ ചെയ്യുക",
+      "രോഗബാധിത ഇലകൾ നീക്കം ചെയ്യുക",
+      "നല്ല കവറേജ് ഉറപ്പാക്കുക"
+    ],
+    "prevention_en": [
+      "Use resistant varieties",
+      "Practice crop rotation",
+      "Remove crop debris",
+      "Maintain proper spacing",
+      "Avoid excessive irrigation"
+    ],
+    "prevention_ml": [
+      "പ്രതിരോധ ഇനങ്ങൾ ഉപയോഗിക്കുക",
+      "വിള മാറ്റിക്കൃഷി പാലിക്കുക",
+      "വിള അവശിഷ്ടങ്ങൾ നീക്കം ചെയ്യുക",
+      "ശരിയായ അകലം നിലനിർത്തുക",
+      "അമിത നനയ്ക്കൽ ഒഴിവാക്കുക"
+    ]
+  },
+  "wheat_Black Rust": {
+    "common_name_en": "Wheat Black Rust (Stem Rust)",
+    "common_name_ml": "ഗോതമ്പ് ബ്ലാക്ക് റസ്റ്റ് (സ്റ്റെം റസ്റ്റ്)",
+    "severity": "Very High",
+    "type": "Fungal",
+    "symptoms_en": [
+      "Reddish-brown pustules on stems and leaves",
+      "Pustules turn black at maturity",
+      "Stem weakness and lodging",
+      "Severe yield loss"
+    ],
+    "symptoms_ml": [
+      "തണ്ടുകളിലും ഇലകളിലും ചുവപ്പ്-തവിട്ട് കുരുക്കൾ",
+      "പക്വതയിൽ കുരുക്കൾ കറുപ്പായി മാറുന്നു",
+      "തണ്ട് ബലഹീനതയും വീഴ്ചയും",
+      "കഠിനമായ വിളവ് നഷ്ടം"
+    ],
+    "treatment_en": [
+      "Apply Propiconazole @ 1ml per liter immediately",
+      "Use Tebuconazole @ 1ml per liter",
+      "Spray Mancozeb @ 2.5g per liter",
+      "Apply at first appearance",
+      "Repeat after 10-15 days"
+    ],
+    "treatment_ml": [
+      "പ്രൊപികോണസോൾ @ 1 മില്ലി ഒരു ലിറ്ററിൽ ഉടൻ പ്രയോഗിക്കുക",
+      "ടെബുകോണസോൾ @ 1 മില്ലി ഒരു ലിറ്ററിൽ ഉപയോഗിക്കുക",
+      "മാൻകോസെബ് @ 2.5 ഗ്രാം ഒരു ലിറ്ററിൽ സ്പ്രേ ചെയ്യുക",
+      "ആദ്യം കാണുമ്പോൾ പ്രയോഗിക്കുക",
+      "10-15 ദിവസത്തിന് ശേഷം ആവർത്തിക്കുക"
+    ],
+    "prevention_en": [
+      "Plant resistant varieties",
+      "Remove volunteer plants",
+      "Monitor fields regularly",
+      "Destroy barberry bushes nearby",
+      "Use disease-free seeds"
+    ],
+    "prevention_ml": [
+      "പ്രതിരോധ ഇനങ്ങൾ നടുക",
+      "സ്വയം മുളച്ച ചെടികൾ നീക്കം ചെയ്യുക",
+      "വയലുകൾ പതിവായി നിരീക്ഷിക്കുക",
+      "സമീപത്തുള്ള ബാർബെറി കുറ്റിച്ചെടികൾ നശിപ്പിക്കുക",
+      "രോഗമില്ലാത്ത വിത്തുകൾ ഉപയോഗിക്കുക"
+    ]
+  },
+  "wheat_Tan spot": {
+    "common_name_en": "Wheat Tan Spot",
+    "common_name_ml": "ഗോതമ്പ് ടാൻ സ്പോട്ട്",
+    "severity": "Medium",
+    "type": "Fungal",
+    "symptoms_en": [
+      "Tan-colored oval spots on leaves",
+      "Dark center with yellow halo",
+      "Lesion expansion in humid conditions",
+      "Reduced grain quality"
+    ],
+    "symptoms_ml": [
+      "ഇലകളിൽ തവിട്ടുനിറത്തിലുള്ള ഓവൽ പാടുകൾ",
+      "മഞ്ഞ വളയത്തോടുകൂടിയ ഇരുണ്ട കേന്ദ്രം",
+      "ആർദ്ര സാഹചര്യങ്ങളിൽ മുറിവ് വികസനം",
+      "ധാന്യ ഗുണനിലവാരം കുറയൽ"
+    ],
+    "treatment_en": [
+      "Apply Propiconazole @ 1ml per liter",
+      "Use Tebuconazole @ 1ml per liter",
+      "Spray at flag leaf emergence",
+      "Repeat if disease persists",
+      "Ensure thorough coverage"
+    ],
+    "treatment_ml": [
+      "പ്രൊപികോണസോൾ @ 1 മില്ലി ഒരു ലിറ്ററിൽ പ്രയോഗിക്കുക",
+      "ടെബുകോണസോൾ @ 1 മില്ലി ഒരു ലിറ്ററിൽ ഉപയോഗിക്കുക",
+      "ഫ്ലാഗ് ഇല പുറത്തുവരുമ്പോൾ സ്പ്രേ ചെയ്യുക",
+      "രോഗം തുടരുകയാണെങ്കിൽ ആവർത്തിക്കുക",
+      "സമ്പൂർണ്ണ കവറേജ് ഉറപ്പാക്കുക"
+    ],
+    "prevention_en": [
+      "Use resistant varieties",
+      "Practice crop rotation with non-hosts",
+      "Bury crop residue by deep tillage",
+      "Maintain balanced nutrition",
+      "Avoid continuous wheat cultivation"
+    ],
+    "prevention_ml": [
+      "പ്രതിരോധ ഇനങ്ങൾ ഉപയോഗിക്കുക",
+      "ആതിഥേയരല്ലാത്തവയുമായി വിള മാറ്റിക്കൃഷി",
+      "ആഴത്തിൽ ഉഴുതുകൊണ്ട് വിള അവശിഷ്ടം കുഴിച്ചുമൂടുക",
+      "സമതുലിത പോഷണം നിലനിർത്തുക",
+      "തുടർച്ചയായ ഗോതമ്പ് കൃഷി ഒഴിവാക്കുക"
+    ]
+  },
+  "wheat_Stem fly": {
+    "common_name_en": "Wheat Stem Fly",
+    "common_name_ml": "ഗോതമ്പ് സ്റ്റെം ഈച്ച",
+    "severity": "Medium",
+    "type": "Pest",
+    "symptoms_en": [
+      "Yellowing and drying of central shoot",
+      "Dead heart formation",
+      "Tunneling inside stem",
+      "Weak and lodged plants"
+    ],
+    "symptoms_ml": [
+      "കേന്ദ്ര ചില്ല മഞ്ഞയാകുകയും ഉണങ്ങുകയും ചെയ്യുന്നു",
+      "ഡെഡ് ഹാർട്ട് രൂപീകരണം",
+      "തണ്ടിനുള്ളിൽ തുരക്കൽ",
+      "ദുർബലവും വീണതുമായ ചെടികൾ"
+    ],
+    "treatment_en": [
+      "Apply Chlorpyriphos @ 2ml per liter",
+      "Use Imidacloprid @ 0.5ml per liter",
+      "Spray at early tillering stage",
+      "Remove and destroy dead hearts",
+      "Apply during cool hours"
+    ],
+    "treatment_ml": [
+      "ക്ലോർപൈറിഫോസ് @ 2 മില്ലി ഒരു ലിറ്ററിൽ പ്രയോഗിക്കുക",
+      "ഇമിഡാക്ലോപ്രിഡ് @ 0.5 മില്ലി ഒരു ലിറ്ററിൽ ഉപയോഗിക്കുക",
+      "ആദ്യ കൊമ്പിടൽ ഘട്ടത്തിൽ സ്പ്രേ ചെയ്യുക",
+      "ഡെഡ് ഹാർട്ടുകൾ നീക്കം ചെയ്ത് നശിപ്പിക്കുക",
+      "തണുത്ത സമയത്ത് പ്രയോഗിക്കുക"
+    ],
+    "prevention_en": [
+      "Adjust sowing time",
+      "Avoid late sowing",
+      "Deep summer ploughing",
+      "Remove alternate host plants",
+      "Monitor fields regularly"
+    ],
+    "prevention_ml": [
+      "വിതയ്ക്കൽ സമയം ക്രമീകരിക്കുക",
+      "വൈകി വിതയ്ക്കുന്നത് ഒഴിവാക്കുക",
+      "വേനൽ ആഴത്തിൽ ഉഴൽ",
+      "പകരം ആതിഥേയ ചെടികൾ നീക്കം ചെയ്യുക",
+      "വയലുകൾ പതിവായി നിരീക്ഷിക്കുക"
+    ]
+  },
+  "wheat_Smut": {
+    "common_name_en": "Wheat Smut",
+    "common_name_ml": "ഗോതമ്പ് സ്മട്ട്",
+    "severity": "High",
+    "type": "Fungal",
+    "symptoms_en": [
+      "Black powdery mass in grain",
+      "Destroyed grain replaced by spores",
+      "Fishy odor from affected heads",
+      "Complete grain loss in infected spikes"
+    ],
+    "symptoms_ml": [
+      "ധാന്യത്തിൽ കറുത്ത പൊടി പിണ്ഡം",
+      "നശിച്ച ധാന്യം ബീജങ്ങളാൽ മാറ്റിസ്ഥാപിക്കപ്പെട്ടു",
+      "ബാധിച്ച തലകളിൽ നിന്ന് മത്സ്യ ഗന്ധം",
+      "രോഗബാധിത കതിരുകളിൽ പൂർണ്ണ ധാന്യ നഷ്ടം"
+    ],
+    "treatment_en": [
+      "Seed treatment with Carboxin @ 2g per kg",
+      "Use Tebuconazole @ 1.5g per kg seed",
+      "Treat seeds before sowing",
+      "No field treatment available",
+      "Remove infected plants"
+    ],
+    "treatment_ml": [
+      "കാർബോക്സിൻ @ 2 ഗ്രാം ഒരു കിലോയിൽ വിത്ത് ശുദ്ധീകരണം",
+      "ടെബുകോണസോൾ @ 1.5 ഗ്രാം ഒരു കിലോ വിത്തിൽ ഉപയോഗിക്കുക",
+      "വിതയ്ക്കുന്നതിന് മുമ്പ് വിത്ത് ശുദ്ധീകരിക്കുക",
+      "വയൽ ചികിത്സ ലഭ്യമല്ല",
+      "രോഗബാധിത ചെടികൾ നീക്കം ചെയ്യുക"
+    ],
+    "prevention_en": [
+      "Use certified disease-free seeds",
+      "Treat all seeds before sowing",
+      "Practice crop rotation",
+      "Remove smutted heads before harvest",
+      "Clean equipment thoroughly"
+    ],
+    "prevention_ml": [
+      "സാക്ഷ്യപ്പെടുത്തിയ രോഗമില്ലാത്ത വിത്തുകൾ ഉപയോഗിക്കുക",
+      "വിതയ്ക്കുന്നതിന് മുമ്പ് എല്ലാ വിത്തുകളും ശുദ്ധീകരിക്കുക",
+      "വിള മാറ്റിക്കൃഷി പാലിക്കുക",
+      "വിളവെടുപ്പിന് മുമ്പ് സ്മട്ട് തലകൾ നീക്കം ചെയ്യുക",
+      "ഉപകരണങ്ങൾ നന്നായി വൃത്തിയാക്കുക"
+    ]
+  },
+  "wheat_Aphid": {
+    "common_name_en": "Wheat Aphid",
+    "common_name_ml": "ഗോതമ്പ് മുഞ്ഞ",
+    "severity": "Medium",
+    "type": "Pest",
+    "symptoms_en": [
+      "Clusters of small insects on leaves and stems",
+      "Sticky honeydew on plants",
+      "Yellowing and curling of leaves",
+      "Sooty mold on honeydew"
+    ],
+    "symptoms_ml": [
+      "ഇലകളിലും തണ്ടുകളിലും ചെറിയ പ്രാണികളുടെ കൂട്ടങ്ങൾ",
+      "ചെടികളിൽ ഒട്ടിപ്പിടിക്കുന്ന തേൻ മഞ്ഞ്",
+      "ഇലകൾ മഞ്ഞയാകുകയും ചുരുളുകയും ചെയ്യുന്നു",
+      "തേൻ മഞ്ഞിൽ സൂട്ടി പൂപ്പൽ"
+    ],
+    "treatment_en": [
+      "Apply Imidacloprid @ 0.5ml per liter",
+      "Use Dimethoate @ 2ml per liter",
+      "Spray Thiamethoxam @ 0.3g per liter",
+      "Apply at early infestation",
+      "Repeat if necessary after 10 days"
+    ],
+    "treatment_ml": [
+      "ഇമിഡാക്ലോപ്രിഡ് @ 0.5 മില്ലി ഒരു ലിറ്ററിൽ പ്രയോഗിക്കുക",
+      "ഡൈമെതോയേറ്റ് @ 2 മില്ലി ഒരു ലിറ്ററിൽ ഉപയോഗിക്കുക",
+      "തയാമെതോക്സാം @ 0.3 ഗ്രാം ഒരു ലിറ്ററിൽ സ്പ്രേ ചെയ്യുക",
+      "ആദ്യ ആക്രമണത്തിൽ പ്രയോഗിക്കുക",
+      "ആവശ്യമെങ്കിൽ 10 ദിവസത്തിന് ശേഷം ആവർത്തിക്കുക"
+    ],
+    "prevention_en": [
+      "Encourage natural predators",
+      "Avoid excessive nitrogen",
+      "Monitor fields regularly",
+      "Remove alternate host weeds",
+      "Use yellow sticky traps"
+    ],
+    "prevention_ml": [
+      "സ്വാഭാവിക വേട്ടക്കാരെ പ്രോത്സാഹിപ്പിക്കുക",
+      "അമിത നൈട്രജൻ ഒഴിവാക്കുക",
+      "വയലുകൾ പതിവായി നിരീക്ഷിക്കുക",
+      "പകരം ആതിഥേയ കളകൾ നീക്കം ചെയ്യുക",
+      "മഞ്ഞ ഒട്ടിപ്പിടിക്കുന്ന കെണികൾ ഉപയോഗിക്കുക"
+    ]
+  },
+  "wheat_Fusarium Head Blight": {
+    "common_name_en": "Wheat Fusarium Head Blight",
+    "common_name_ml": "ഗോതമ്പ് ഫ്യൂസേറിയം ഹെഡ് ബ്ലൈറ്റ്",
+    "severity": "Very High",
+    "type": "Fungal",
+    "symptoms_en": [
+      "Premature bleaching of spikelets",
+      "Pink-orange fungal growth on heads",
+      "Shriveled and discolored kernels",
+      "Mycotoxin contamination of grain"
+    ],
+    "symptoms_ml": [
+      "സ്പൈക്ക്ലെറ്റുകളുടെ അകാല വെളുപ്പ്",
+      "തലകളിൽ പിങ്ക്-ഓറഞ്ച് ഫംഗൽ വളർച്ച",
+      "ചുരുണ്ടതും നിറം മാറിയതുമായ ധാന്യങ്ങൾ",
+      "ധാന്യത്തിന്റെ മൈക്കോടോക്സിൻ മലിനീകരണം"
+    ],
+    "treatment_en": [
+      "Apply Tebuconazole @ 1ml per liter at flowering",
+      "Use Propiconazole @ 1ml per liter",
+      "Spray at early anthesis (10% flowering)",
+      "Second spray 7 days later if wet conditions",
+      "No effective cure after infection"
+    ],
+    "treatment_ml": [
+      "പൂക്കുമ്പോൾ ടെബുകോണസോൾ @ 1 മില്ലി ഒരു ലിറ്ററിൽ പ്രയോഗിക്കുക",
+      "പ്രൊപികോണസോൾ @ 1 മില്ലി ഒരു ലിറ്ററിൽ ഉപയോഗിക്കുക",
+      "ആദ്യ ആന്തസിസിൽ (10% പൂക്കൽ) സ്പ്രേ ചെയ്യുക",
+      "നനഞ്ഞ സാഹചര്യങ്ങളിൽ 7 ദിവസത്തിന് ശേഷം രണ്ടാം സ്പ്രേ",
+      "അണുബാധയ്ക്ക് ശേഷം ഫലപ്രദമായ ചികിത്സയില്ല"
+    ],
+    "prevention_en": [
+      "Plant moderately resistant varieties",
+      "Avoid wheat after corn",
+      "Bury crop residue",
+      "Ensure good drainage",
+      "Avoid flowering during wet periods if possible"
+    ],
+    "prevention_ml": [
+      "മിതമായ പ്രതിരോധ ഇനങ്ങൾ നടുക",
+      "ചോളത്തിനുശേഷം ഗോതമ്പ് ഒഴിവാക്കുക",
+      "വിള അവശിഷ്ടം കുഴിച്ചുമൂടുക",
+      "നല്ല നീർവാർച്ച ഉറപ്പാക്കുക",
+      "സാധ്യമെങ്കിൽ നനഞ്ഞ കാലയളവിൽ പൂക്കുന്നത് ഒഴിവാക്കുക"
+    ]
+  },
+  "mango_Powdery Mildew": {
+    "common_name_en": "Mango Powdery Mildew",
+    "common_name_ml": "മാങ്ങ പൗഡറി മിൽഡ്യൂ",
+    "severity": "High",
+    "type": "Fungal",
+    "symptoms_en": [
+      "White powdery coating on flowers and young leaves",
+      "Flower drop and poor fruit set",
+      "Distorted young leaves",
+      "Reduced yield"
+    ],
+    "symptoms_ml": [
+      "പൂക്കളിലും ഇളം ഇലകളിലും വെളുത്ത പൊടി പടലം",
+      "പൂക്കൾ കൊഴിയലും മോശം കായ് രൂപീകരണവും",
+      "ഇളം ഇലകൾ വികൃതമാകൽ",
+      "വിളവ് കുറയൽ"
+    ],
+    "treatment_en": [
+      "Apply Sulfur @ 3g per liter",
+      "Use Hexaconazole @ 2ml per liter",
+      "Spray Triadimefon @ 1ml per liter",
+      "Apply at bud break and flowering",
+      "Repeat at 15-day intervals"
+    ],
+    "treatment_ml": [
+      "സൾഫർ @ 3 ഗ്രാം ഒരു ലിറ്ററിൽ പ്രയോഗിക്കുക",
+      "ഹെക്സാകോണസോൾ @ 2 മില്ലി ഒരു ലിറ്ററിൽ ഉപയോഗിക്കുക",
+      "ട്രയാഡിമെഫോൺ @ 1 മില്ലി ഒരു ലിറ്ററിൽ സ്പ്രേ ചെയ്യുക",
+      "മൊട്ട് പൊട്ടലിലും പൂക്കലിലും പ്രയോഗിക്കുക",
+      "15 ദിവസത്തെ ഇടവേളകളിൽ ആവർത്തിക്കുക"
+    ],
+    "prevention_en": [
+      "Prune to improve air circulation",
+      "Remove infected plant parts",
+      "Avoid overhead irrigation during flowering",
+      "Plant resistant varieties",
+      "Maintain orchard hygiene"
+    ],
+    "prevention_ml": [
+      "വായുസഞ്ചാരം മെച്ചപ്പെടുത്താൻ വള്ളിമുറിക്കുക",
+      "രോഗബാധിത ചെടി ഭാഗങ്ങൾ നീക്കം ചെയ്യുക",
+      "പൂക്കലിൽ മുകളിൽ നിന്ന് നനയ്ക്കുന്നത് ഒഴിവാക്കുക",
+      "പ്രതിരോധ ഇനങ്ങൾ നടുക",
+      "തോട്ടം ശുചിത്വം നിലനിർത്തുക"
+    ]
+  },
+  "mango_Cutting Weevil": {
+    "common_name_en": "Mango Cutting Weevil",
+    "common_name_ml": "മാങ്ങ കട്ടിംഗ് വീവിൾ",
+    "severity": "Medium",
+    "type": "Pest",
+    "symptoms_en": [
+      "Wilting and drying of young shoots",
+      "Presence of small holes in tender stems",
+      "Adult weevils on new growth",
+      "Twig dieback"
+    ],
+    "symptoms_ml": [
+      "ഇളം ചില്ലകൾ വാടുകയും ഉണങ്ങുകയും ചെയ്യുന്നു",
+      "ഇളം തണ്ടുകളിൽ ചെറിയ ദ്വാരങ്ങളുടെ സാന്നിധ്യം",
+      "പുതിയ വളർച്ചയിൽ മുതിർന്ന വീവിലുകൾ",
+      "ചില്ല ഉണങ്ങൽ"
+    ],
+    "treatment_en": [
+      "Apply Chlorpyriphos @ 2ml per liter",
+      "Use Carbaryl @ 3g per liter",
+      "Spray Quinalphos @ 2ml per liter",
+      "Remove and destroy affected twigs",
+      "Apply during new flush emergence"
+    ],
+    "treatment_ml": [
+      "ക്ലോർപൈറിഫോസ് @ 2 മില്ലി ഒരു ലിറ്ററിൽ പ്രയോഗിക്കുക",
+      "കാർബറിൽ @ 3 ഗ്രാം ഒരു ലിറ്ററിൽ ഉപയോഗിക്കുക",
+      "ക്വിനാൽഫോസ് @ 2 മില്ലി ഒരു ലിറ്ററിൽ സ്പ്രേ ചെയ്യുക",
+      "ബാധിച്ച ചില്ലകൾ നീക്കം ചെയ്ത് നശിപ്പിക്കുക",
+      "പുതിയ ചില്ലകൾ പുറത്തുവരുമ്പോൾ പ്രയോഗിക്കുക"
+    ],
+    "prevention_en": [
+      "Regular monitoring of new growth",
+      "Prune and destroy affected parts",
+      "Maintain tree vigor",
+      "Clean cultivation practices",
+      "Remove alternate host plants"
+    ],
+    "prevention_ml": [
+      "പുതിയ വളർച്ചയുടെ പതിവ് നിരീക്ഷണം",
+      "ബാധിച്ച ഭാഗങ്ങൾ മുറിച്ചു നശിപ്പിക്കുക",
+      "മരത്തിന്റെ കരുത്ത് നിലനിർത്തുക",
+      "ശുദ്ധമായ കൃഷി രീതികൾ",
+      "പകരം ആതിഥേയ ചെടികൾ നീക്കം ചെയ്യുക"
+    ]
+  },
+  "mango_Anthracnose": {
+    "common_name_en": "Mango Anthracnose",
+    "common_name_ml": "മാങ്ങ ആന്ത്രാക്നോസ്",
+    "severity": "High",
+    "type": "Fungal",
+    "symptoms_en": [
+      "Dark brown to black spots on leaves and fruits",
+      "Flower blight during wet weather",
+      "Fruit rot with black lesions",
+      "Post-harvest decay"
+    ],
+    "symptoms_ml": [
+      "ഇലകളിലും കായ്കളിലും കടും തവിട്ട് മുതൽ കറുപ്പ് വരെയുള്ള പാടുകൾ",
+      "നനഞ്ഞ കാലാവസ്ഥയിൽ പൂക്കൾ വാടൽ",
+      "കറുത്ത മുറിവുകളോടെ കായ് ചീയൽ",
+      "വിളവെടുപ്പിനു ശേഷമുള്ള ചീയൽ"
+    ],
+    "treatment_en": [
+      "Apply Mancozeb @ 2.5g per liter",
+      "Use Carbendazim @ 1g per liter",
+      "Spray Copper oxychloride @ 3g per liter",
+      "Apply before flowering and after fruit set",
+      "Post-harvest dip in fungicide solution"
+    ],
+    "treatment_ml": [
+      "മാൻകോസെബ് @ 2.5 ഗ്രാം ഒരു ലിറ്ററിൽ പ്രയോഗിക്കുക",
+      "കാർബെൻഡാസിം @ 1 ഗ്രാം ഒരു ലിറ്ററിൽ ഉപയോഗിക്കുക",
+      "കോപ്പർ ഓക്സിക്ലോറൈഡ് @ 3 ഗ്രാം ഒരു ലിറ്ററിൽ സ്പ്രേ ചെയ്യുക",
+      "പൂക്കുന്നതിന് മുമ്പും കായ് രൂപീകരണത്തിനു ശേഷവും പ്രയോഗിക്കുക",
+      "വിളവെടുപ്പിനു ശേഷം കുമിൾനാശിനി ലായനിയിൽ മുക്കുക"
+    ],
+    "prevention_en": [
+      "Prune for air circulation",
+      "Remove infected plant debris",
+      "Avoid wetting foliage during irrigation",
+      "Harvest at proper maturity",
+      "Proper post-harvest handling"
+    ],
+    "prevention_ml": [
+      "വായുസഞ്ചാരത്തിനായി വള്ളിമുറിക്കുക",
+      "രോഗബാധിത ചെടി അവശിഷ്ടങ്ങൾ നീക്കം ചെയ്യുക",
+      "നനയ്ക്കുമ്പോൾ ഇലകൾ നനയ്ക്കുന്നത് ഒഴിവാക്കുക",
+      "ശരിയായ പക്വതയിൽ വിളവെടുക്കുക",
+      "ശരിയായ വിളവെടുപ്പിനു ശേഷമുള്ള കൈകാര്യം"
+    ]
+  },
+  "mango_Bacterial Canker": {
+    "common_name_en": "Mango Bacterial Canker",
+    "common_name_ml": "മാങ്ങ ബാക്ടീരിയൽ കാൻസർ",
+    "severity": "High",
+"type": "Bacterial",
+"symptoms_en": [
+"Water-soaked spots on leaves and fruits",
+"Angular lesions with yellow halos",
+"Raised cracked lesions on fruits",
+"Twig dieback and gummosis"
+],
+"symptoms_ml": [
+"ഇലകളിലും കായ്കളിലും വെള്ളം കയറിയ പാടുകൾ",
+"മഞ്ഞ വളയങ്ങളോടെ കോണീയ മുറിവുകൾ",
+"കായ്കളിൽ ഉയർന്ന് വിണ്ട മുറിവുകൾ",
+"ചില്ല ഉണങ്ങലും കൊഴുത്ത ദ്രാവക ഒഴുക്കും"
+],
+"treatment_en": [
+"Apply Copper oxychloride @ 3g per liter",
+"Use Bordeaux mixture @ 1% ",
+"Spray Streptomycin @ 0.5g per liter",
+"Prune and destroy infected parts",
+"Disinfect pruning wounds with Bordeaux paste"
+],
+"treatment_ml": [
+"കോപ്പർ ഓക്സിക്ലോറൈഡ് @ 3 ഗ്രാം ഒരു ലിറ്ററിൽ പ്രയോഗിക്കുക",
+"ബോർഡോ മിശ്രിതം @ 1% ഉപയോഗിക്കുക",
+"സ്ട്രെപ്റ്റോമൈസിൻ @ 0.5 ഗ്രാം ഒരു ലിറ്ററിൽ സ്പ്രേ ചെയ്യുക",
+"രോഗബാധിത ഭാഗങ്ങൾ മുറിച്ചുമാറ്റി നശിപ്പിക്കുക",
+"ബോർഡോ പേസ്റ്റ് ഉപയോഗിച്ച് മുറിക്കൽ മുറിവുകൾ അണുവിമുക്തമാക്കുക"
+],
+"prevention_en": [
+"Use certified disease-free planting material",
+"Avoid injury to plants",
+"Maintain orchard hygiene",
+"Prune during dry weather",
+"Remove infected parts promptly"
+],
+"prevention_ml": [
+"സാക്ഷ്യപ്പെടുത്തിയ രോഗമില്ലാത്ത നടീൽ വസ്തു ഉപയോഗിക്കുക",
+"ചെടികൾക്ക് പരിക്ക് ഒഴിവാക്കുക",
+"തോട്ടം ശുചിത്വം നിലനിർത്തുക",
+"വരണ്ട കാലാവസ്ഥയിൽ മുറിക്കുക",
+"രോഗബാധിത ഭാഗങ്ങൾ ഉടൻ നീക്കം ചെയ്യുക"
+]
+},
+"mango_Sooty Mould": {
+"common_name_en": "Mango Sooty Mould",
+"common_name_ml": "മാങ്ങ സൂട്ടി മോൾഡ്",
+"severity": "Low",
+"type": "Fungal",
+"symptoms_en": [
+"Black powdery coating on leaves and fruits",
+"Coating wipes off easily",
+"Presence of aphids or mealybugs below",
+"Reduced photosynthesis"
+],
+"symptoms_ml": [
+"ഇലകളിലും കായ്കളിലും കറുത്ത പൊടി പടലം",
+"പടലം എളുപ്പം തുടച്ചുമാറ്റാം",
+"താഴെ മുഞ്ഞകളോ മെഴ്‌സ്ലി ബഗ്സോ",
+"പ്രകാശസംശ്ലേഷണം കുറയൽ"
+],
+"treatment_en": [
+"Control insects producing honeydew first",
+"Apply Imidacloprid @ 0.5ml per liter",
+"Wash plants with water or soap solution",
+"Apply starch solution to peel off mould",
+"Spray neem oil @ 5ml per liter"
+],
+"treatment_ml": [
+"ആദ്യം തേൻ മഞ്ഞ് ഉൽപ്പാദിപ്പിക്കുന്ന കീടങ്ങളെ നിയന്ത്രിക്കുക",
+"ഇമിഡാക്ലോപ്രിഡ് @ 0.5 മില്ലി ഒരു ലിറ്ററിൽ പ്രയോഗിക്കുക",
+"ചെടികൾ വെള്ളം അല്ലെങ്കിൽ സോപ്പ് ലായനി ഉപയോഗിച്ച് കഴുകുക",
+"പൂപ്പൽ അടർത്തിമാറ്റാൻ അന്നജ ലായനി പ്രയോഗിക്കുക",
+"വേപ്പെണ്ണ @ 5 മില്ലി ഒരു ലിറ്ററിൽ സ്പ്രേ ചെയ്യുക"
+],
+"prevention_en": [
+"Control aphids and mealybugs",
+"Prune for air circulation",
+"Maintain orchard hygiene",
+"Remove ant colonies promoting insects",
+"Regular monitoring"
+],
+"prevention_ml": [
+"മുഞ്ഞകളെയും മെഴ്‌സ്ലി ബഗ്സിനെയും നിയന്ത്രിക്കുക",
+"വായുസഞ്ചാരത്തിനായി വള്ളിമുറിക്കുക",
+"തോട്ടം ശുചിത്വം നിലനിർത്തുക",
+"കീടങ്ങളെ പ്രോത്സാഹിപ്പിക്കുന്ന ഉറുമ്പ് കോളനികൾ നീക്കം ചെയ്യുക",
+"പതിവ് നിരീക്ഷണം"
+]
+},
+"mango_Gall Midge": {
+"common_name_en": "Mango Gall Midge",
+"common_name_ml": "മാങ്ങ ഗോൾ മിഡ്ജ്",
+"severity": "Medium",
+"type": "Pest",
+"symptoms_en": [
+"Gall formation on leaves and shoots",
+"Distorted and stunted leaves",
+"Swelling on petioles and midrib",
+"Premature leaf drop"
+],
+"symptoms_ml": [
+"ഇലകളിലും ചില്ലകളിലും ഗോൾ രൂപീകരണം",
+"ഇലകൾ വികൃതമാകുകയും മുരടിക്കുകയും ചെയ്യുന്നു",
+"ഇലക്കമ്പിലും മധ്യ ഞരമ്പിലും നീർക്കെട്ട്",
+"സമയത്തിന് മുമ്പ് ഇലകൊഴിയൽ"
+],
+"treatment_en": [
+"Apply Chlorpyriphos @ 2ml per liter",
+"Use Dimethoate @ 2ml per liter",
+"Spray Quinalphos @ 2ml per liter",
+"Remove and destroy affected plant parts",
+"Spray during new flush emergence"
+],
+"treatment_ml": [
+"ക്ലോർപൈറിഫോസ് @ 2 മില്ലി ഒരു ലിറ്ററിൽ പ്രയോഗിക്കുക",
+"ഡൈമെതോയേറ്റ് @ 2 മില്ലി ഒരു ലിറ്ററിൽ ഉപയോഗിക്കുക",
+"ക്വിനാൽഫോസ് @ 2 മില്ലി ഒരു ലിറ്ററിൽ സ്പ്രേ ചെയ്യുക",
+"ബാധിച്ച ചെടി ഭാഗങ്ങൾ നീക്കം ചെയ്ത് നശിപ്പിക്കുക",
+"പുതിയ ചില്ലകൾ പുറത്തുവരുമ്പോൾ സ്പ്രേ ചെയ്യുക"
+],
+"prevention_en": [
+"Remove affected galls",
+"Maintain orchard hygiene",
+"Deep plough soil before monsoon",
+"Monitor new growth regularly",
+"Use light traps"
+],
+"prevention_ml": [
+"ബാധിച്ച ഗോൾകൾ നീക്കം ചെയ്യുക",
+"തോട്ടം ശുചിത്വം നിലനിർത്തുക",
+"മൺസൂണിന് മുമ്പ് മണ്ണ് ആഴത്തിൽ ഉഴുക",
+"പുതിയ വളർച്ച പതിവായി നിരീക്ഷിക്കുക",
+"വെളിച്ച കെണികൾ ഉപയോഗിക്കുക"
+]
+},
+"mango_Healthy": {
+"common_name_en": "Healthy Mango",
+"common_name_ml": "ആരോഗ്യമുള്ള മാങ്ങ",
+"severity": "None",
+"type": "Healthy",
+"symptoms_en": [
+"Dark green healthy foliage",
+"No disease or pest symptoms",
+"Good flowering and fruit set",
+"Normal growth and vigor"
+],
+"symptoms_ml": [
+"കടും പച്ച ആരോഗ്യമുള്ള ഇലകൾ",
+"രോഗമോ കീടമോ ഇല്ല",
+"നല്ല പൂക്കലും കായ് രൂപീകരണവും",
+"സാധാരണ വളർച്ചയും കരുത്തും"
+],
+"treatment_en": [
+"No treatment needed",
+"Continue regular care",
+"Monitor plant health"
+],
+"treatment_ml": [
+"ചികിത്സ ആവശ്യമില്ല",
+"പതിവ് പരിചരണം തുടരുക",
+"ചെടിയുടെ ആരോഗ്യം നിരീക്ഷിക്കുക"
+],
+"prevention_en": [
+"Prune for good air circulation",
+"Apply balanced fertilizers",
+"Maintain proper irrigation",
+"Remove fallen leaves and fruits",
+"Monitor for pests and diseases"
+],
+"prevention_ml": [
+"നല്ല വായുസഞ്ചാരത്തിനായി വള്ളിമുറിക്കുക",
+"സമതുലിത രാസവളങ്ങൾ പ്രയോഗിക്കുക",
+"ശരിയായ നനയ്ക്കൽ നിലനിർത്തുക",
+"വീണ ഇലകളും കായ്കളും നീക്കം ചെയ്യുക",
+"കീടങ്ങൾക്കും രോഗങ്ങൾക്കുമായി നിരീക്ഷിക്കുക"
+]
+},
+"mango_Die Back": {
+"common_name_en": "Mango Die Back",
+"common_name_ml": "മാങ്ങ ഡൈ ബാക്ക്",
+"severity": "High",
+"type": "Fungal",
+"symptoms_en": [
+"Drying of shoots from tip backwards",
+"Brown discoloration of bark",
+"Gummosis from bark",
+"Progressive wilting of entire branches"
+],
+"symptoms_ml": [
+"ചില്ലകൾ അറ്റം മുതൽ ഉണങ്ങൽ",
+"പുറന്തൊലിയുടെ തവിട്ട് നിറ വ്യത്യാസം",
+"പുറന്തൊലിയിൽ നിന്ന് കൊഴുത്ത ദ്രാവകം",
+"മുഴുവൻ ചില്ലകളുടെ ക്രമാനുഗതമായ വാടൽ"
+],
+"treatment_en": [
+"Prune 15-20cm below infected tissue",
+"Apply Copper oxychloride paste on cuts",
+"Spray Carbendazim @ 1g per liter",
+"Use Thiophanate methyl @ 2g per liter",
+"Apply Bordeaux mixture @ 1%"
+],
+"treatment_ml": [
+"രോഗബാധിത ടിഷ്യൂവിന് 15-20 സെ.മി. താഴെ മുറിക്കുക",
+"മുറിവുകളിൽ കോപ്പർ ഓക്സിക്ലോറൈഡ് പേസ്റ്റ് പ്രയോഗിക്കുക",
+"കാർബെൻഡാസിം @ 1 ഗ്രാം ഒരു ലിറ്ററിൽ സ്പ്രേ ചെയ്യുക",
+"തയോഫനേറ്റ് മെഥൈൽ @ 2 ഗ്രാം ഒരു ലിറ്ററിൽ ഉപയോഗിക്കുക",
+"ബോർഡോ മിശ്രിതം @ 1% പ്രയോഗിക്കുക"
+],
+"prevention_en": [
+"Avoid mechanical injuries",
+"Prune during dry weather",
+"Disinfect pruning tools",
+"Maintain tree vigor with proper nutrition",
+"Remove and destroy dead wood"
+],
+"prevention_ml": [
+"യന്ത്ര ഉപകരണ പരിക്കുകൾ ഒഴിവാക്കുക",
+"വരണ്ട കാലാവസ്ഥയിൽ മുറിക്കുക",
+"മുറിക്കൽ ഉപകരണങ്ങൾ അണുവിമുക്തമാക്കുക",
+"ശരിയായ പോഷണം ഉപയോഗിച്ച് മരത്തിന്റെ കരുത്ത് നിലനിർത്തുക",
+"ഉണങ്ങിയ മരം നീക്കം ചെയ്ത് നശിപ്പിക്കുക"
+]
+}
+}
+
+ 

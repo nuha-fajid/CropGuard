@@ -1,0 +1,261 @@
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>CropGuard</title>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --bg:         #1b1a1a;
+      --surface:    #f6fff8;
+      --card:       #131f16;
+      --border:     #1c3022;
+      --green:      #3ddc84;
+      --green-dim:  #1a5c35;
+      --green-glow: rgba(61,220,132,0.18);
+      --text:       #e4f0e8;
+      --muted:      #5e7d68;
+      --danger:     #e05252;
+      --warn:       #f5a623;
+    }
+
+    body {
+      font-family: 'DM Sans', sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: flex-start;
+      padding: 20px 16px 80px;
+    }
+
+    body::before, body::after {
+      content: '';
+      position: fixed;
+      border-radius: 50%;
+      filter: blur(80px);
+      pointer-events: none;
+      z-index: 0;
+    }
+    body::before {
+      width: 500px; height: 400px;
+      top: -100px; left: -100px;
+      background: radial-gradient(ellipse, #0b2e18 0%, transparent 70%);
+    }
+    body::after {
+      width: 400px; height: 350px;
+      bottom: -80px; right: -80px;
+      background: radial-gradient(ellipse, #071e10 0%, transparent 70%);
+    }
+
+    .page {
+      position: relative; z-index: 1;
+      width: 100%; max-width: 520px;
+      display: flex; flex-direction: column; gap: 24px;
+      margin: 0 auto;
+    }
+
+    .lang-switcher {
+      display: flex;
+      justify-content: flex-end;
+      gap: 10px;
+      width: 100%;
+      margin-bottom: -10px;
+    }
+
+    .lang-link {
+      text-decoration: none;
+      font-size: 0.8rem;
+      padding: 6px 14px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      transition: 0.3s;
+    }
+
+    header { text-align: center; padding-bottom: 4px; }
+
+    .logo {
+      width: 68px; height: 68px;
+      margin: 0 auto 18px;
+      border-radius: 20px;
+      background: linear-gradient(145deg, var(--green-dim), #0a1e10);
+      border: 1.5px solid var(--green-dim);
+      display: flex; align-items: center; justify-content: center;
+      box-shadow: 0 0 0 6px rgba(61,220,132,0.06), 0 0 32px var(--green-glow);
+      animation: pulse 3s ease-in-out infinite;
+    }
+    @keyframes pulse {
+      0%,100% { box-shadow: 0 0 0 6px rgba(61,220,132,0.06), 0 0 28px var(--green-glow); }
+      50%      { box-shadow: 0 0 0 10px rgba(61,220,132,0.03), 0 0 48px rgba(61,220,132,0.25); }
+    }
+    .logo svg { width: 32px; height: 32px; fill: var(--green); }
+
+    h1 {
+      font-family: 'Syne', sans-serif;
+      font-size: clamp(2rem, 7vw, 2.7rem);
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      line-height: 1.1;
+    }
+    h1 span { color: var(--green); }
+
+    .subtitle {
+      margin-top: 10px;
+      font-size: 0.9rem;
+      color: var(--muted);
+      line-height: 1.65;
+    }
+
+    .pills {
+      display: flex; flex-wrap: wrap; justify-content: center; gap: 8px;
+      margin-top: 18px;
+    }
+    .pill {
+      display: flex; align-items: center; gap: 5px;
+      padding: 5px 13px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      font-size: 0.75rem; color: var(--muted); font-weight: 500;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      overflow: hidden;
+    }
+
+    .upload-zone {
+      position: relative;
+      padding: 44px 24px;
+      text-align: center;
+      cursor: pointer;
+      border: 2px dashed var(--border);
+      border-radius: 16px;
+      transition: border-color .25s, background .25s;
+    }
+    .upload-zone:hover, .upload-zone.drag-over { border-color: var(--green); background: rgba(61,220,132,0.04); }
+
+    /* ── The key fix: name="leaf_image" matches app.py's request.files.get("leaf_image") ── */
+    .upload-zone input[type="file"] {
+      position: absolute; inset: 0; opacity: 0; cursor: pointer; width: 100%; height: 100%;
+    }
+
+    .up-icon {
+      width: 54px; height: 54px; border-radius: 50%;
+      background: var(--green-dim);
+      display: inline-flex; align-items: center; justify-content: center;
+      margin-bottom: 14px;
+      transition: transform .3s;
+    }
+    .upload-zone:hover .up-icon { transform: translateY(-4px); }
+    .up-icon svg { width: 24px; height: 24px; fill: var(--green); }
+
+    .upload-zone h3 { font-family: 'Syne', sans-serif; font-size: 1.05rem; font-weight: 700; margin-bottom: 6px; }
+    .upload-zone p { font-size: 0.82rem; color: var(--muted); }
+
+    .file-info { display: none; align-items: center; gap: 12px; padding: 12px 16px; background: rgba(0,0,0,0.2); border-top: 1px solid var(--border); }
+    .file-info.show { display: flex; }
+    .fi-meta { flex: 1; overflow: hidden; }
+    .fi-name { font-size: 0.82rem; font-weight: 500; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+
+    #preview-wrap { display: none; padding: 14px 16px; border-top: 1px solid var(--border); }
+    #preview-wrap.show { display: block; }
+    #preview { width: 100% !important; max-height: 240px; object-fit: cover; border-radius: 10px; border: 1px solid var(--border); display: block !important; }
+
+    .btn-predict {
+      width: 100%; padding: 17px; border: none; border-radius: 14px;
+      background: linear-gradient(135deg, #28b860, #186e38);
+      color: #fff; font-family: 'Syne', sans-serif; font-size: 1rem; font-weight: 700;
+      cursor: pointer; display: flex; align-items: center; justify-content: center; gap: 9px;
+      position: relative; overflow: hidden; box-shadow: 0 4px 20px rgba(24,110,56,0.45);
+      transition: transform .2s;
+    }
+    .btn-predict:disabled { opacity: .45; cursor: not-allowed; }
+    .btn-predict svg { width: 19px; height: 19px; fill: #fff; }
+
+    .formats { text-align: center; font-size: 0.73rem; color: var(--muted); margin-top: 15px; }
+    .formats span { display: inline-block; margin: 0 3px; padding: 3px 9px; border-radius: 999px; border: 1px solid var(--border); background: var(--card); }
+
+    @media (max-width: 420px) { h1 { font-size: 1.85rem; } }
+  </style>
+</head>
+<body>
+
+<div class="page">
+  <div class="lang-switcher">
+    <a href="/set_language/en" class="lang-link" style="color: {{ '#3ddc84' if lang == 'en' else '#5e7d68' }}; background: {{ 'rgba(61,220,132,0.1)' if lang == 'en' else 'transparent' }}; border-color: {{ '#3ddc84' if lang == 'en' else 'var(--border)' }};">English</a>
+    <a href="/set_language/ml" class="lang-link" style="color: {{ '#3ddc84' if lang == 'ml' else '#5e7d68' }}; background: {{ 'rgba(61,220,132,0.1)' if lang == 'ml' else 'transparent' }}; border-color: {{ '#3ddc84' if lang == 'ml' else 'var(--border)' }};">മലയാളം</a>
+  </div>
+
+  <header>
+    <div class="logo">
+      <svg viewBox="0 0 24 24"><path d="M17 8C8 10 5.9 16.17 3.82 21.34L5.71 22l1-2.3A4.49 4.49 0 008 20C19 20 22 3 22 3c-1 2-8 5-8 5 0-2 2-4 2-4-6.41.65-9 6.97-9 10.17A4 4 0 005.83 18 13.34 13.34 0 018 11c4-5 9-3 9-3z"/></svg>
+    </div>
+    <h1>Crop<span>Guard</span></h1>
+    <p class="subtitle">
+      {% if lang == 'en' %}Upload a leaf image and our AI model will identify potential diseases.{% else %}ഒരു ഇലയുടെ ചിത്രം അപ്‌ലോഡ് ചെയ്യുക, ഞങ്ങളുടെ AI മോഡൽ രോഗങ്ങൾ കണ്ടെത്തും.{% endif %}
+    </p>
+    <div class="pills">
+      <div class="pill">{% if lang == 'en' %}Instant Analysis{% else %}തൽസമയ വിശകലനം{% endif %}</div>
+      <div class="pill">{% if lang == 'en' %}98% Accuracy{% else %}98% കൃത്യത{% endif %}</div>
+      <div class="pill">{% if lang == 'en' %}Confidence Score{% else %}ആത്മവിശ്വാസ നിലവാരം{% endif %}</div>
+    </div>
+  </header>
+
+  <form action="/predict" method="POST" enctype="multipart/form-data" id="leafForm">
+    <input type="hidden" name="plant" value="{{ plant }}">
+    <div class="card">
+      <div class="upload-zone" id="dropZone">
+
+        <!-- 
+          name="leaf_image"  → matches app.py: request.files.get("leaf_image")
+          accept="image/*"   → on mobile this shows "Take Photo / Choose from Library"
+                               just like Claude's attachment button. No extra API needed.
+        -->
+        <input type="file" name="leaf_image" id="fileInput" accept="image/*" required>
+
+        <div class="up-icon">
+          <svg viewBox="0 0 24 24"><path d="M9 16h6v-6h4l-7-7-7 7h4zm-4 2h14v2H5z"/></svg>
+        </div>
+        <h3>{% if lang == 'en' %}Upload or Take a Photo{% else %}ചിത്രം എടുക്കുക അല്ലെങ്കിൽ അപ്‌ലോഡ് ചെയ്യുക{% endif %}</h3>
+        <p>{% if lang == 'en' %}Tap to use camera or pick from gallery{% else %}ക്യാമറ ഉപയോഗിക്കാൻ അല്ലെങ്കിൽ ഗ്യാലറിയിൽ നിന്ന് തിരഞ്ഞെടുക്കാൻ ടാപ്പ് ചെയ്യുക{% endif %}</p>
+      </div>
+      <div class="file-info" id="fileInfo">
+        <div class="fi-meta"><div class="fi-name" id="fileName"></div></div>
+      </div>
+      <div id="preview-wrap">
+        <img id="preview" style="display:none;"/>
+      </div>
+    </div>
+    <br>
+    <button class="btn-predict" type="submit" id="predictBtn" disabled>
+      {% if lang == 'en' %}Predict Disease{% else %}രോഗം കണ്ടെത്തുക{% endif %}
+    </button>
+  </form>
+
+  <div class="formats">
+    Supported formats: <span>JPG</span><span>PNG</span><span>WEBP</span>
+  </div>
+</div>
+
+<script>
+  document.getElementById("fileInput").onchange = function(event) {
+    const file = event.target.files[0];
+    if (!file) return;
+    const preview = document.getElementById("preview");
+    preview.src = URL.createObjectURL(file);
+    preview.style.display = "block";
+    document.getElementById("preview-wrap").classList.add("show");
+    document.getElementById("fileName").textContent = file.name;
+    document.getElementById("fileInfo").classList.add("show");
+    document.getElementById("predictBtn").disabled = false;
+  };
+</script>
+</body>
+</html>

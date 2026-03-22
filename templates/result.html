@@ -1,0 +1,396 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div style="max-width: 1200px; margin: 0 auto; padding: 20px 24px;">
+
+    <style>
+        .result-container {
+            max-width: 600px;
+            margin: 0 auto;
+            padding-bottom: 80px;
+            display: flex;
+            flex-direction: column;
+            gap: 24px;
+        }
+
+        header { text-align: center; margin-top: 20px; }
+        .result-heading { font-family: 'Syne', sans-serif; font-size: 2.2rem; font-weight: 800; color: #fff; }
+        .result-heading span { color: var(--green); }
+        .result-sub { color: var(--muted); font-size: 0.9rem; margin-top: 5px; }
+
+        .r-card {
+            background: var(--card);
+            border: 1px solid var(--border);
+            border-radius: 18px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        }
+
+        .images-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 12px;
+            padding: 16px;
+        }
+        .images-grid.single { grid-template-columns: 1fr; max-width: 300px; margin: 0 auto; }
+        .img-box img {
+            width: 100%;
+            aspect-ratio: 1/1;
+            object-fit: cover;
+            border-radius: 12px;
+            border: 1.5px solid var(--border);
+        }
+        .img-label { font-size: 0.75rem; color: var(--muted); margin-bottom: 8px; text-align: center; font-weight: 600; text-transform: uppercase; letter-spacing: 0.5px; }
+
+        .pred-info { padding: 24px; border-top: 1px solid var(--border); text-align: center; }
+        .pred-name { font-family: 'Syne', sans-serif; font-size: 1.6rem; font-weight: 800; margin-bottom: 12px; }
+        .healthy { color: var(--green); }
+        .disease { color: #e05252; }
+
+        .conf-bar-wrap { margin-top: 15px; text-align: left; }
+        .conf-text { display: flex; justify-content: space-between; font-size: 0.85rem; margin-bottom: 6px; }
+        .conf-bg { height: 8px; background: rgba(255,255,255,0.05); border-radius: 10px; overflow: hidden; }
+        .conf-fill { height: 100%; width: 0; transition: width 1s cubic-bezier(0.17, 0.67, 0.83, 0.67); }
+        .conf-fill.high   { background: var(--green); }
+        .conf-fill.medium { background: #e0a020; }
+        .conf-fill.low    { background: #e05252; }
+
+        .treat-section { padding: 24px; border-top: 1px solid var(--border); background: rgba(255,255,255,0.01); }
+        .treat-title { color: var(--green); font-size: 0.75rem; font-weight: 800; text-transform: uppercase; margin-bottom: 10px; display: block; letter-spacing: 1px; }
+        .treat-text { font-size: 0.95rem; line-height: 1.7; color: #ccc; }
+
+        /* ── Tier 2: Alternative cause banner ── */
+        .alt-cause-banner {
+            margin: 0 24px 20px;
+            padding: 16px 18px;
+            border-radius: 12px;
+            background: rgba(224, 160, 32, 0.08);
+            border: 1px solid rgba(224, 160, 32, 0.35);
+            display: flex;
+            gap: 12px;
+            align-items: flex-start;
+        }
+        .alt-cause-icon { font-size: 1.2rem; flex-shrink: 0; margin-top: 1px; }
+        .alt-cause-title { font-size: 0.72rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.08em; color: #e0a020; margin-bottom: 5px; }
+        .alt-cause-text  { font-size: 0.9rem; line-height: 1.6; color: #ccc; }
+
+        /* ── Tier 3: Low confidence warning ── */
+        .low-conf-banner {
+            padding: 18px 20px;
+            border-radius: 14px;
+            background: rgba(224, 82, 82, 0.07);
+            border: 1px solid rgba(224, 82, 82, 0.3);
+            display: flex;
+            gap: 14px;
+            align-items: flex-start;
+        }
+        .low-conf-icon  { font-size: 1.4rem; flex-shrink: 0; }
+        .low-conf-title { font-size: 0.75rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.08em; color: #e05252; margin-bottom: 6px; }
+        .low-conf-text  { font-size: 0.9rem; line-height: 1.65; color: #ccc; }
+
+        /* ── Tier 3: Nutrient deficiency guide ── */
+        .nutrient-section { display: flex; flex-direction: column; gap: 14px; }
+        .nutrient-heading {
+            font-family: 'Syne', sans-serif;
+            font-size: 1.1rem; font-weight: 800;
+            color: #fff;
+            display: flex; align-items: center; gap: 8px;
+        }
+        .nutrient-card {
+            background: var(--card);
+            border: 1px solid var(--border);
+            border-radius: 14px;
+            overflow: hidden;
+        }
+        .nutrient-card-header {
+            padding: 14px 18px;
+            border-bottom: 1px solid var(--border);
+            display: flex; align-items: center; justify-content: space-between;
+            cursor: pointer;
+            user-select: none;
+        }
+        .nutrient-name { font-weight: 700; font-size: 0.95rem; color: #fff; }
+        .nutrient-toggle { color: var(--muted); font-size: 0.8rem; transition: transform 0.2s; }
+        .nutrient-card.open .nutrient-toggle { transform: rotate(180deg); }
+        .nutrient-body {
+            display: none;
+            padding: 16px 18px;
+            flex-direction: column;
+            gap: 12px;
+        }
+        .nutrient-card.open .nutrient-body { display: flex; }
+        .nutrient-row { display: flex; flex-direction: column; gap: 4px; }
+        .nutrient-label { font-size: 0.7rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: var(--green); }
+        .nutrient-val   { font-size: 0.88rem; line-height: 1.55; color: #ccc; }
+        .nutrient-clue  {
+            padding: 10px 14px;
+            background: rgba(255,255,255,0.03);
+            border-radius: 8px;
+            border-left: 3px solid var(--green);
+            font-size: 0.88rem; line-height: 1.55; color: #ccc;
+        }
+
+        .btn-home {
+            display: flex; align-items: center; justify-content: center; gap: 10px;
+            padding: 18px; border-radius: 14px; background: var(--card); border: 1px solid var(--border);
+            color: #fff; text-decoration: none; font-weight: 700; font-family: 'Syne'; transition: 0.3s;
+        }
+        .btn-home:hover { background: var(--border); transform: translateY(-2px); }
+
+        @media (max-width: 480px) {
+            .images-grid { grid-template-columns: 1fr; }
+            .result-heading { font-size: 1.8rem; }
+        }
+    </style>
+
+    <div class="result-container">
+
+        <!-- ── Header ── -->
+        <header>
+            <h2 class="result-heading">
+                {% if lang == 'en' %}Analysis <span>Result</span>{% else %}വിശകലന <span>ഫലം</span>{% endif %}
+            </h2>
+            <p class="result-sub">
+                {% if lang == 'en' %}AI-powered diagnostics{% else %}AI ഉപയോഗിച്ചുള്ള രോഗനിർണ്ണയം{% endif %}
+            </p>
+        </header>
+
+        <!-- ── TIER 3: Low confidence warning (shown above the card) ── -->
+        {% if show_low_conf_warning %}
+        <div class="low-conf-banner">
+            <div class="low-conf-icon">⚠️</div>
+            <div>
+                <div class="low-conf-title">
+                    {% if lang == 'en' %}Low Confidence Detection{% else %}കുറഞ്ഞ ആത്മവിശ്വാസം{% endif %}
+                </div>
+                <div class="low-conf-text">
+                    {% if lang == 'en' %}
+                        The model is less than 50% confident in this result. The disease shown below is the best guess — please verify in person. Consider that yellowing, browning, or wilting may also be caused by a <strong>nutrient deficiency</strong> rather than a disease. Check the guide below.
+                    {% else %}
+                        മോഡലിന് ഈ ഫലത്തിൽ 50%-ൽ കുറഞ്ഞ ആത്മവിശ്വാസമേ ഉള്ളൂ. താഴെ കാണിക്കുന്ന രോഗം ഒരു ഊഹം മാത്രമാണ് — നേരിട്ട് പരിശോധിക്കുക. ഇളം മഞ്ഞ, തവിട്ട് നിറം, വാടൽ എന്നിവ ഒരു <strong>പോഷക കുറവ്</strong> മൂലവും ഉണ്ടാകാം. താഴത്തെ ഗൈഡ് നോക്കുക.
+                    {% endif %}
+                </div>
+            </div>
+        </div>
+        {% endif %}
+
+        <!-- ── Main result card ── -->
+        <div class="r-card">
+
+            <!-- Images: show both uploaded + gradcam if available, else just uploaded -->
+            {% if gradcam_image %}
+            <div class="images-grid">
+                <div class="img-box">
+                    <div class="img-label">📷 {% if lang == 'en' %}Uploaded{% else %}അപ്‌ലോഡ് ചെയ്തത്{% endif %}</div>
+                    <img src="{{ url_for('static', filename=image) }}">
+                </div>
+                <div class="img-box">
+                    <div class="img-label">🔍 {% if lang == 'en' %}AI Focus{% else %}AI ശ്രദ്ധ കേന്ദ്രീകരിച്ച ഇടം{% endif %}</div>
+                    <img src="{{ url_for('static', filename=gradcam_image) }}" style="border-color: var(--green);">
+                </div>
+            </div>
+            {% else %}
+            <div class="images-grid single">
+                <div class="img-box">
+                    <div class="img-label">📷 {% if lang == 'en' %}Uploaded{% else %}അപ്‌ലോഡ് ചെയ്തത്{% endif %}</div>
+                    <img src="{{ url_for('static', filename=image) }}">
+                </div>
+            </div>
+            {% endif %}
+
+            <!-- Prediction + confidence bar -->
+            <div class="pred-info">
+                <div class="pred-name {% if 'healthy' in prediction|lower %}healthy{% else %}disease{% endif %}">
+                    {{ prediction }}
+                </div>
+
+                <div class="conf-bar-wrap">
+                    <div class="conf-text">
+                        <span>{% if lang == 'en' %}Confidence Score{% else %}കൃത്യത നിലവാരം{% endif %}</span>
+                        <span style="color:
+                            {% if confidence >= 70 %}var(--green)
+                            {% elif confidence >= 50 %}#e0a020
+                            {% else %}#e05252{% endif %};
+                            font-weight: 800;">{{ confidence }}%</span>
+                    </div>
+                    <div class="conf-bg">
+                        <div class="conf-fill
+                            {% if confidence >= 70 %}high
+                            {% elif confidence >= 50 %}medium
+                            {% else %}low{% endif %}"
+                            id="confFill">
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- TIER 2: Alternative cause + conditions comparison -->
+            {% if alternative_cause %}
+            <div style="padding: 0 0 4px;">
+                <div class="alt-cause-banner">
+                    <div class="alt-cause-icon">💡</div>
+                    <div style="width:100%;">
+                        <div class="alt-cause-title">
+                            {% if lang == 'en' %}Possible Alternative Cause{% else %}സാധ്യമായ മറ്റൊരു കാരണം{% endif %}
+                        </div>
+                        <div class="alt-cause-text">{{ alternative_cause }}</div>
+
+                        {% if conditions_info and conditions_info.comparison %}
+                        <div style="margin-top: 14px; border-top: 1px solid rgba(224,160,32,0.2); padding-top: 12px;">
+                            <div style="font-size:0.7rem; font-weight:800; text-transform:uppercase; letter-spacing:0.08em; color:#e0a020; margin-bottom:10px;">
+                                {% if lang == 'en' %}Why we think this — your conditions vs ideal{% else %}ഞങ്ങൾ ഇത് കരുതുന്നത് എന്തുകൊണ്ട്{% endif %}
+                            </div>
+                            <div style="display:flex; flex-direction:column; gap:6px;">
+                                {% for row in conditions_info.comparison %}
+                                <div style="background:rgba(255,255,255,0.04); border-radius:8px; padding:10px 12px;">
+                                    <div style="color:#e0a020; font-weight:700; font-size:0.7rem; text-transform:uppercase; letter-spacing:0.06em; margin-bottom:6px;">
+                                        {% if lang == 'en' %}{{ row.label_en }}{% else %}{{ row.label_ml }}{% endif %}
+                                    </div>
+                                    <div style="display:flex; gap:8px; align-items:flex-start; font-size:0.83rem;">
+                                        <div style="flex:1;">
+                                            <div style="font-size:0.62rem; color:rgba(255,255,255,0.35); margin-bottom:2px;">
+                                                {% if lang == 'en' %}Ideal{% else %}അനുയോജ്യം{% endif %}
+                                            </div>
+                                            <div style="color:#aaa; line-height:1.4;">{% if lang == 'en' %}{{ row.ideal_en }}{% else %}{{ row.ideal_ml }}{% endif %}</div>
+                                        </div>
+                                        <div style="width:1px; background:rgba(255,255,255,0.1); align-self:stretch; flex-shrink:0;"></div>
+                                        <div style="flex:1;">
+                                            <div style="font-size:0.62rem; color:rgba(255,255,255,0.35); margin-bottom:2px;">
+                                                {% if lang == 'en' %}Your plant{% else %}നിങ്ങളുടെ ചെടി{% endif %}
+                                            </div>
+                                            <div style="color:#e05252; font-weight:600; line-height:1.4;">{% if lang == 'en' %}{{ row.actual_en }}{% else %}{{ row.actual_ml }}{% endif %}</div>
+                                        </div>
+                                    </div>
+                                </div>
+                                {% endfor %}
+                            </div>
+
+                            {% if conditions_info.ideal.temperature %}
+                            <div style="margin-top:10px; padding:8px 12px; background:rgba(255,255,255,0.03); border-radius:8px; font-size:0.82rem; color:#aaa;">
+                                🌡️
+                                {% if lang == 'en' %}Ideal temperature for this plant: <strong style="color:#e0a020;">{{ conditions_info.ideal.temperature }}</strong>{% else %}ഈ ചെടിക്ക് അനുയോജ്യമായ താപനില: <strong style="color:#e0a020;">{{ conditions_info.ideal.temperature }}</strong>{% endif %}
+                            </div>
+                            {% endif %}
+                        </div>
+                        {% endif %}
+
+                    </div>
+                </div>
+            </div>
+            {% endif %}
+
+            <!-- Symptoms — shown for all disease tiers -->
+            {% if show_treatment and treatment and treatment.symptoms %}
+            <div class="treat-section">
+                <span class="treat-title">
+                    {% if lang == 'en' %}Symptoms{% else %}ലക്ഷണങ്ങൾ{% endif %}
+                </span>
+                <div class="treat-text">
+                    {% if treatment.symptoms is iterable and treatment.symptoms is not string %}
+                        {% for item in treatment.symptoms %}
+                            <div style="margin-bottom: 5px;">• {{ item }}</div>
+                        {% endfor %}
+                    {% else %}
+                        {{ treatment.symptoms }}
+                    {% endif %}
+                </div>
+            </div>
+            {% endif %}
+
+            <!-- Treatment — shown for all disease tiers (high, medium, low) -->
+            {% if show_treatment and treatment and treatment.treatment %}
+            <div class="treat-section">
+                <span class="treat-title">
+                    {% if lang == 'en' %}
+                        {% if tier == 'low' %}Best-Guess Treatment{% else %}Recommended Action{% endif %}
+                    {% else %}
+                        {% if tier == 'low' %}ഏറ്റവും സാധ്യതയുള്ള ചികിത്സ{% else %}ശുപാർശ ചെയ്യുന്ന നടപടി{% endif %}
+                    {% endif %}
+                </span>
+                {% if tier == 'low' %}
+                <div class="treat-text" style="font-size:0.85rem; color:#e05252; margin-bottom:10px;">
+                    {% if lang == 'en' %}⚠️ Low confidence — verify diagnosis before applying treatment.{% else %}⚠️ കുറഞ്ഞ ആത്മവിശ്വാസം — ചികിത്സ നടപ്പിലാക്കുന്നതിന് മുമ്പ് രോഗനിർണ്ണയം ഉറപ്പുവരുത്തുക.{% endif %}
+                </div>
+                {% endif %}
+                <div class="treat-text">
+                    {% if treatment.treatment is string %}
+                        {{ treatment.treatment }}
+                    {% else %}
+                        {% for step in treatment.treatment %}
+                            <div style="margin-bottom: 8px;">• {{ step }}</div>
+                        {% endfor %}
+                    {% endif %}
+                </div>
+            </div>
+            {% endif %}
+
+            <!-- No treatment data fallback -->
+            {% if show_treatment and (not treatment or (not treatment.symptoms and not treatment.treatment)) %}
+            <div class="treat-section">
+                <span class="treat-title">{% if lang == 'en' %}Treatment{% else %}ചികിത്സ{% endif %}</span>
+                <div class="treat-text" style="color: var(--muted);">
+                    {% if lang == 'en' %}Treatment information not available for this condition. Please consult an agricultural expert.{% else %}ഈ രോഗത്തിനുള്ള ചികിത്സ വിവരങ്ങൾ ലഭ്യമല്ല. കൃഷി വിദഗ്ദ്ധനെ സമീപിക്കുക.{% endif %}
+                </div>
+            </div>
+            {% endif %}
+
+        </div>
+        <!-- end .r-card -->
+
+        <!-- ── TIER 3: Nutrient deficiency guide ── -->
+        {% if show_nutrients and nutrients %}
+        <div class="nutrient-section">
+            <div class="nutrient-heading">
+                🌿 {% if lang == 'en' %}Could it be a nutrient deficiency?{% else %}ഒരു പോഷക കുറവ് ആണോ?{% endif %}
+            </div>
+
+            {% for nutrient in nutrients %}
+            <div class="nutrient-card" id="nc-{{ loop.index }}">
+                <div class="nutrient-card-header" onclick="toggleNutrient('nc-{{ loop.index }}')">
+                    <span class="nutrient-name">
+                        {% if lang == 'en' %}{{ nutrient.name_en }}{% else %}{{ nutrient.name_ml }}{% endif %}
+                    </span>
+                    <span class="nutrient-toggle">▼</span>
+                </div>
+                <div class="nutrient-body">
+                    <div class="nutrient-clue">
+                        {% if lang == 'en' %}{{ nutrient.symptom_clue_en }}{% else %}{{ nutrient.symptom_clue_ml }}{% endif %}
+                    </div>
+                    <div class="nutrient-row">
+                        <span class="nutrient-label">{% if lang == 'en' %}Quick Fix{% else %}പരിഹാരം{% endif %}</span>
+                        <span class="nutrient-val">{% if lang == 'en' %}{{ nutrient.quick_fix_en }}{% else %}{{ nutrient.quick_fix_ml }}{% endif %}</span>
+                    </div>
+                    <div class="nutrient-row">
+                        <span class="nutrient-label">{% if lang == 'en' %}Organic Option{% else %}ജൈവ പരിഹാരം{% endif %}</span>
+                        <span class="nutrient-val">{% if lang == 'en' %}{{ nutrient.organic_en }}{% else %}{{ nutrient.organic_ml }}{% endif %}</span>
+                    </div>
+                </div>
+            </div>
+            {% endfor %}
+        </div>
+        {% endif %}
+
+        <!-- ── Back button ── -->
+        <a href="/" class="btn-home">
+            <svg style="width:18px; fill:var(--green);" viewBox="0 0 24 24"><path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/></svg>
+            {% if lang == 'en' %}Analyze Another Leaf{% else %}മറ്റൊരു ഇല കൂടി പരിശോധിക്കുക{% endif %}
+        </a>
+
+    </div>
+</div>
+
+<script>
+    window.addEventListener('load', () => {
+        const fill = document.getElementById('confFill');
+        if (fill) {
+            setTimeout(() => { fill.style.width = "{{ confidence }}%"; }, 300);
+        }
+    });
+
+    function toggleNutrient(id) {
+        const card = document.getElementById(id);
+        if (card) card.classList.toggle('open');
+    }
+</script>
+
+{% endblock %}

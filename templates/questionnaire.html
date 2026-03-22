@@ -1,0 +1,274 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<style>
+    .questions-page {
+        max-width: 580px;
+        margin: 0 auto;
+        padding: 40px 20px 80px;
+    }
+
+    /* ── Heading ── */
+    .q-heading {
+        font-family: 'Syne', sans-serif;
+        font-size: clamp(1.5rem, 5vw, 2rem);
+        font-weight: 800;
+        letter-spacing: -0.03em;
+        text-align: center;
+        margin-bottom: 8px;
+    }
+    .q-heading span { color: var(--green); }
+
+    .q-sub {
+        text-align: center;
+        font-size: 0.88rem;
+        color: var(--muted);
+        margin-bottom: 36px;
+    }
+
+    /* ── Progress indicator ── */
+    .q-progress {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 6px;
+        margin-bottom: 32px;
+        flex-wrap: wrap;
+    }
+    .q-dot {
+        width: 8px; height: 8px;
+        border-radius: 50%;
+        background: var(--border);
+        transition: background .3s;
+    }
+    .q-dot.active { background: var(--green); }
+
+    /* ── Question card ── */
+    .q-card {
+        background: var(--card);
+        border: 1px solid var(--border);
+        border-radius: 16px;
+        padding: 24px;
+        margin-bottom: 14px;
+        transition: border-color .2s;
+    }
+    .q-card:focus-within {
+        border-color: var(--green-dim);
+    }
+
+    .q-number {
+        font-size: 0.7rem;
+        font-weight: 600;
+        letter-spacing: 0.1em;
+        text-transform: uppercase;
+        color: var(--green);
+        margin-bottom: 10px;
+    }
+
+    .q-text {
+        font-size: 0.98rem;
+        font-weight: 500;
+        color: var(--text);
+        line-height: 1.6;
+        margin-bottom: 18px;
+    }
+
+    /* ── Radio options ── */
+    .options-list {
+        display: flex;
+        flex-direction: column;
+        gap: 9px;
+    }
+
+    .option-label {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        padding: 12px 16px;
+        border-radius: 10px;
+        border: 1px solid var(--border);
+        background: var(--surface);
+        cursor: pointer;
+        transition: border-color .2s, background .2s;
+        font-size: 0.9rem;
+        color: var(--text);
+        position: relative;
+    }
+    .option-label:hover {
+        border-color: var(--green-dim);
+        background: rgba(61,220,132,0.04);
+    }
+
+    /* Hide default radio */
+    .option-label input[type="radio"] {
+        position: absolute;
+        opacity: 0;
+        width: 0; height: 0;
+    }
+
+    /* Custom radio circle */
+    .radio-circle {
+        width: 18px; height: 18px;
+        border-radius: 50%;
+        border: 2px solid var(--border);
+        flex-shrink: 0;
+        display: flex; align-items: center; justify-content: center;
+        transition: border-color .2s, background .2s;
+    }
+    .radio-circle::after {
+        content: '';
+        width: 8px; height: 8px;
+        border-radius: 50%;
+        background: var(--green);
+        opacity: 0;
+        transform: scale(0);
+        transition: opacity .2s, transform .2s;
+    }
+
+    /* Checked state */
+    .option-label input[type="radio"]:checked ~ .radio-circle {
+        border-color: var(--green);
+        background: rgba(61,220,132,0.1);
+    }
+    .option-label input[type="radio"]:checked ~ .radio-circle::after {
+        opacity: 1;
+        transform: scale(1);
+    }
+    .option-label:has(input[type="radio"]:checked) {
+        border-color: var(--green);
+        background: rgba(61,220,132,0.06);
+    }
+
+    /* ── Submit button ── */
+    .btn-submit {
+        width: 100%;
+        margin-top: 24px;
+        padding: 17px;
+        border: none; border-radius: 14px;
+        background: linear-gradient(135deg, #28b860, #186e38);
+        color: #fff;
+        font-family: 'Syne', sans-serif;
+        font-size: 1rem; font-weight: 700; letter-spacing: 0.04em;
+        cursor: pointer;
+        display: flex; align-items: center; justify-content: center; gap: 9px;
+        position: relative; overflow: hidden;
+        box-shadow: 0 4px 20px rgba(24,110,56,0.45);
+        transition: transform .2s, box-shadow .2s;
+    }
+    .btn-submit:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 8px 32px rgba(24,110,56,0.6);
+    }
+    .btn-submit:active { transform: translateY(0); }
+    .btn-submit svg { width: 18px; height: 18px; fill: #fff; }
+    .btn-submit .shine {
+        position: absolute; top: 0; left: -80%; width: 50%; height: 100%;
+        background: linear-gradient(90deg, transparent, rgba(255,255,255,.14), transparent);
+        animation: shine 2.5s ease-in-out infinite;
+    }
+    @keyframes shine {
+        0%   { left: -80%; }
+        55%  { left: 130%; }
+        100% { left: 130%; }
+    }
+
+    @media (max-width: 420px) {
+        .questions-page { padding: 24px 14px 60px; }
+        .q-card { padding: 18px; }
+    }
+</style>
+
+<div class="questions-page">
+
+    <!-- Heading -->
+    <h2 class="q-heading">
+        {% if lang == "en" %}
+            Answer the <span>Questions</span>
+        {% else %}
+            ചോദ്യങ്ങൾക്ക് <span>ഉത്തരം നൽകുക</span>
+        {% endif %}
+    </h2>
+    <p class="q-sub">
+        {% if lang == "en" %}
+            Help us confirm the diagnosis with a few quick questions
+        {% else %}
+            കൂടുതൽ കൃത്യമായ നിർണ്ണയത്തിന് ചില ചോദ്യങ്ങൾക്ക് ഉത്തരം നൽകുക
+        {% endif %}
+    </p>
+
+    <!-- Progress dots -->
+    <div class="q-progress">
+        {% for q in questions %}
+            <div class="q-dot" id="dot-{{ loop.index }}"></div>
+        {% endfor %}
+    </div>
+
+    <!-- Form — all hidden inputs and action preserved exactly -->
+    <form action="/questions" method="POST" id="qForm">
+        <input type="hidden" name="plant"      value="{{ plant }}">
+        <input type="hidden" name="disease"    value="{{ disease }}">
+        <input type="hidden" name="confidence" value="{{ confidence }}">
+
+        {% for q in questions %}
+            {% set q_index = loop.index %}
+            <div class="q-card" id="card-{{ q_index }}">
+                <div class="q-number">Question {{ q_index }}</div>
+                <p class="q-text">
+                    {% if lang == "en" %}
+                        {{ q.en if q.en else q.question_en }}
+                    {% else %}
+                        {{ q.ml if q.ml else q.question_ml }}
+                    {% endif %}
+                </p>
+
+                <div class="options-list">
+                    {% if lang == "en" %}
+                        {% for option in q.options_en %}
+                            <label class="option-label">
+                                <input type="radio"
+                                       name="q{{ q_index }}"
+                                       value="{{ option }}"
+                                       required>
+                                <span class="radio-circle"></span>
+                                {{ option }}
+                            </label>
+                        {% endfor %}
+                    {% else %}
+                        {% for option in q.options_ml %}
+                            <label class="option-label">
+                                <input type="radio"
+                                       name="q{{ q_index }}"
+                                       value="{{ option }}"
+                                       required>
+                                <span class="radio-circle"></span>
+                                {{ option }}
+                            </label>
+                        {% endfor %}
+                    {% endif %}
+                </div>
+            </div>
+        {% endfor %}
+
+        <button class="btn-submit" type="submit">
+            <div class="shine"></div>
+            <svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+            {% if lang == "en" %}Submit{% else %}സമർപ്പിക്കുക{% endif %}
+        </button>
+    </form>
+
+</div>
+
+<script>
+    // Light up progress dots as user answers questions
+    document.querySelectorAll('input[type="radio"]').forEach(radio => {
+        radio.addEventListener('change', () => {
+            const name  = radio.getAttribute('name');       // e.g. "q1"
+            const index = name.replace('q', '');
+            const dot   = document.getElementById('dot-' + index);
+            if (dot) dot.classList.add('active');
+        });
+    });
+</script>
+
+{% endblock %}

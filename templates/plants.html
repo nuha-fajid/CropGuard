@@ -1,0 +1,38 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<style>
+    .select-page {
+        max-width: 560px;
+        margin: 0 auto;
+        padding: 20px 20px 60px; /* Reduced top padding */
+        text-align: center;
+    }
+    .select-heading { font-family: 'Syne', sans-serif; font-size: clamp(1.6rem, 6vw, 2.2rem); font-weight: 800; letter-spacing: -0.03em; margin-bottom: 8px; }
+    .select-heading span { color: var(--green); }
+    .select-sub { font-size: 0.88rem; color: var(--muted); margin-bottom: 36px; }
+    .plant-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; list-style: none; padding: 0; }
+    .plant-grid li a { text-decoration: none; display: block; }
+    .plant-grid li a button { width: 100%; padding: 18px 16px; border: 1px solid var(--border); border-radius: 14px; background: var(--card); color: var(--text); font-family: 'DM Sans', sans-serif; font-size: 0.95rem; font-weight: 500; cursor: pointer; display: flex; align-items: center; justify-content: center; gap: 10px; transition: 0.2s; position: relative; overflow: hidden; }
+    .plant-grid li a button:hover { border-color: var(--green); background: #131f16; transform: translateY(-2px); }
+    .plant-emoji { font-size: 1.3rem; line-height: 1; }
+    @media (max-width: 360px) { .plant-grid { grid-template-columns: 1fr; } }
+</style>
+
+<div class="select-page">
+    <h2 class="select-heading">
+        {% if lang == "en" %}Select the <span>Plant</span>{% else %}വിള <span>തിരഞ്ഞെടുക്കുക</span>{% endif %}
+    </h2>
+    <p class="select-sub">
+        {% if lang == "en" %}Choose a crop to begin disease detection{% else %}രോഗ നിർണ്ണയം ആരംഭിക്കാൻ ഒരു വിള തിരഞ്ഞെടുക്കുക{% endif %}
+    </p>
+
+    <ul class="plant-grid">
+        {% set plants = [('Rice','നെല്ല്','🌾'), ('Wheat','ഗോതമ്പ്','🌿'), ('Corn','ചോളം','🌽'), ('Tomato','തക്കാളി','🍅'), ('Pepper','കാപ്സിക്കം','🫑'), ('Potato','ഉരുളക്കിഴങ്ങ്','🥔'), ('Mango','മാങ്ങ','🥭'), ('Apple','ആപ്പിൾ','🍎'), ('Grape','മുന്തിരി','🍇'), ('Cherry','ചെറി','🍒'), ('Strawberry','സ്ട്രോബെറി','🍓')] %}
+        {% for en_name, ml_name, emoji in plants %}
+            <li><a href="/upload/{{ en_name }}"><button><span class="plant-emoji">{{ emoji }}</span> {{ en_name if lang == 'en' else ml_name }}</button></a></li>
+        {% endfor %}
+    </ul>
+</div>
+{% endblock %}

@@ -1,0 +1,147 @@
+{% extends "base.html" %}
+
+{% block content %}
+<style>
+    .upload-page {
+        max-width: 520px;
+        margin: 0 auto;
+        padding: 40px 20px 80px;
+        display: flex;
+        flex-direction: column;
+        gap: 24px;
+    }
+
+    .up-heading {
+        font-family: 'Syne', sans-serif;
+        font-size: clamp(1.6rem, 6vw, 2.2rem);
+        font-weight: 800;
+        text-align: center;
+        margin-bottom: 6px;
+    }
+    .up-heading span { color: var(--green); }
+    .up-sub { text-align: center; font-size: 0.88rem; color: var(--muted); }
+
+    .pills { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; }
+    .pill {
+        display: flex; align-items: center; gap: 5px;
+        padding: 5px 13px; border-radius: 999px;
+        border: 1px solid var(--border); background: rgba(255,255,255,0.03);
+        font-size: 0.75rem; color: var(--muted); font-weight: 500;
+    }
+
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 18px; overflow: hidden; }
+
+    .drop-zone {
+        position: relative; padding: 44px 24px; text-align: center;
+        cursor: pointer; border: 2px dashed var(--border); border-radius: 16px;
+        transition: 0.25s;
+    }
+    .drop-zone:hover { border-color: var(--green); background: rgba(61,220,132,0.04); }
+    .drop-zone input[type="file"] { position: absolute; inset: 0; opacity: 0; cursor: pointer; }
+
+    .drop-icon {
+        width: 54px; height: 54px; border-radius: 50%; background: var(--green-dim);
+        display: inline-flex; align-items: center; justify-content: center; margin-bottom: 14px;
+    }
+    .drop-icon svg { width: 24px; height: 24px; fill: var(--green); }
+
+    .file-info { display: none; align-items: center; gap: 12px; padding: 12px 16px; background: rgba(0,0,0,0.2); border-top: 1px solid var(--border); }
+    .file-info.show { display: flex; }
+
+    #preview-wrap { display: none; padding: 14px 16px; border-top: 1px solid var(--border); }
+    #preview-wrap.show { display: block; }
+    #previewImage { width: 100% !important; max-height: 240px; object-fit: cover; border-radius: 10px; }
+
+    .btn-predict {
+        width: 100%; padding: 17px; border: none; border-radius: 14px;
+        background: linear-gradient(135deg, #28b860, #186e38);
+        color: #fff; font-family: 'Syne', sans-serif; font-size: 1rem; font-weight: 700;
+        cursor: pointer; box-shadow: 0 4px 20px rgba(24,110,56,0.45);
+        transition: 0.2s;
+    }
+    .btn-predict:disabled { opacity: .6; cursor: not-allowed; }
+
+    .formats { text-align: center; font-size: 0.73rem; color: var(--muted); }
+    .formats span { display: inline-block; margin: 0 3px; padding: 3px 9px; border-radius: 999px; border: 1px solid var(--border); }
+</style>
+
+<div class="upload-page">
+    <div>
+        <h2 class="up-heading">
+            {% if lang == "en" %}Upload <span>Leaf Image</span>{% else %}ഇല <span>ചിത്രം അപ്‌ലോഡ്</span>{% endif %}
+        </h2>
+        <p class="up-sub">
+            {% if lang == "en" %}Upload a clear photo for analysis{% else %}വിശകലനത്തിനായി വ്യക്തമായ ഫോട്ടോ അപ്‌ലോഡ് ചെയ്യുക{% endif %}
+        </p>
+    </div>
+
+    <div class="pills">
+        <div class="pill">{% if lang == "en" %}Instant Analysis{% else %}തൽക്ഷണ വിശകലനം{% endif %}</div>
+        <div class="pill">{% if lang == "en" %}98% Accuracy{% else %}98% കൃത്യത{% endif %}</div>
+        <div class="pill">{% if lang == "en" %}Confidence Score{% else %}ആത്മവിശ്വാസ സ്കോർ{% endif %}</div>
+    </div>
+
+    <form method="post" enctype="multipart/form-data" action="/predict" id="uploadForm">
+        <input type="hidden" name="plant" value="{{ plant }}">
+        
+        <div class="card">
+            <div class="drop-zone" id="dropZone">
+                <input type="file" name="leaf_image" id="imageInput" accept="image/*" required>
+                <div class="drop-icon"><svg viewBox="0 0 24 24"><path d="M9 16h6v-6h4l-7-7-7 7h4zm-4 2h14v2H5z"/></svg></div>
+                <h3>{% if lang == "en" %}Upload Leaf Image{% else %}ഇലയുടെ ചിത്രം അപ്‌ലോഡ് ചെയ്യുക{% endif %}</h3>
+                <p>{% if lang == "en" %}Drag & drop or <strong>click to browse</strong>{% else %}വലിച്ചിടുക അല്ലെങ്കിൽ <strong>ബ്രൗസ് ചെയ്യുക</strong>{% endif %}</p>
+            </div>
+
+            <div class="file-info" id="fileInfo">
+                <div class="fi-meta">
+                    <div class="fi-name" id="fileName"></div>
+                    <div class="fi-size" id="fileSize"></div>
+                </div>
+            </div>
+
+            <div id="preview-wrap">
+                <img id="previewImage">
+            </div>
+        </div>
+
+        <br>
+        <button type="submit" class="btn-predict" id="submitBtn" disabled>
+            <span class="btn-text">{% if lang == "en" %}Predict Disease{% else %}രോഗം പ്രവചിക്കുക{% endif %}</span>
+        </button>
+    </form>
+
+    <div class="formats">
+        {% if lang == "en" %}Supported: {% else %}പിന്തുണയ്ക്കുന്നവ: {% endif %}
+        <span>JPG</span><span>PNG</span><span>WEBP</span>
+    </div>
+</div>
+
+<script>
+    const imageInput = document.getElementById("imageInput");
+    const previewImage = document.getElementById("previewImage");
+    const previewWrap = document.getElementById("preview-wrap");
+    const fileInfo = document.getElementById("fileInfo");
+    const fileName = document.getElementById("fileName");
+    const fileSize = document.getElementById("fileSize");
+    const submitBtn = document.getElementById("submitBtn");
+    const form = document.getElementById("uploadForm");
+
+    imageInput.addEventListener("change", function(e) {
+        const file = e.target.files[0];
+        if (file) {
+            previewImage.src = URL.createObjectURL(file);
+            previewImage.style.display = "block";
+            previewWrap.classList.add("show");
+            fileName.textContent = file.name;
+            fileSize.textContent = (file.size / 1024).toFixed(1) + " KB";
+            fileInfo.classList.add("show");
+            submitBtn.disabled = false;
+        }
+    });
+
+    form.addEventListener("submit", function() {
+        // No need to disable here if you want to ensure the POST goes through instantly
+        submitBtn.querySelector(".btn-text").textContent = "{% if lang == 'en' %}Predicting...{% else %}പ്രവചിക്കുന്നു...{% endif %}";
+    });
+</script>
+{% endblock %}
