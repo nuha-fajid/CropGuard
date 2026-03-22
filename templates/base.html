@@ -10,18 +10,16 @@
         :root {
             --green: #3ddc84;
             --green-dim: rgba(61, 220, 132, 0.15);
-            /* Glassmorphism - slightly more "leaf" toned */
             --card: rgba(24, 36, 28, 0.8); 
             --border: rgba(255, 255, 255, 0.1);
-            --bg: #0f1d14; /* Deep Moss Base */
+            --bg: #0f1d14;
             --text: #ffffff;
-            --muted: #b0c0b8; /* Slightly green-tinted muted text */
+            --muted: #b0c0b8;
             --container-padding: 20px;
         }
 
         body {
             font-family: 'DM Sans', sans-serif;
-            /* New Gradient: Deep Forest to Dark Botanical Green */
             background: linear-gradient(145deg, #132a1c 0%, #0a110d 100%) fixed;
             color: var(--text);
             margin: 0;
@@ -41,7 +39,7 @@
             border-bottom: 1px solid rgba(255,255,255,0.08);
             backdrop-filter: blur(15px);
             -webkit-backdrop-filter: blur(15px);
-            background: rgba(15, 29, 20, 0.5); /* Matches the new theme */
+            background: rgba(15, 29, 20, 0.5);
             z-index: 1000;
         }
 
@@ -71,7 +69,6 @@
             transition: 0.3s;
         }
 
-        /* NUCLEAR KILL SWITCH - REMAINING UNTOUCHED */
         a[href*="set_language"]:not(.lang-switcher a),
         div:has(> a[href*="set_language"]):not(.lang-switcher) {
             display: none !important;
@@ -128,22 +125,23 @@
         {% block content %}{% endblock %}
     </div>
 
-   <div class="footer" style="padding: 40px 24px; border-top: 1px solid rgba(255,255,255,0.03); margin-top: 40px; text-align: center;">
-    
-    <p style="margin: 0 auto 12px; max-width: 800px; font-size: 0.72rem; line-height: 1.6; color: var(--muted); letter-spacing: 0.01em;">
-        AI-powered analysis may contain errors.<br>
-        Always cross-check symptoms and consult a professional for critical plant health decisions.
-    </p>
-    
-    <p style="margin: 0 auto 20px; max-width: 800px; font-size: 0.72rem; line-height: 1.6; color: var(--muted); letter-spacing: 0.01em;">
-        AI അടിസ്ഥാനമാക്കിയുള്ള വിശകലനത്തിൽ തെറ്റുകൾ ഉണ്ടായേക്കാം.<br>
-        രോഗലക്ഷണങ്ങൾ എല്ലായ്പ്പോഴും ഒത്തുനോക്കുക, പ്രധാനപ്പെട്ട തീരുമാനങ്ങൾക്കായി ഒരു വിദഗ്ദ്ധനെ സമീപിക്കുക.
-    </p>
-    
-    <div style="font-size: 0.75rem; opacity: 0.5; border-top: 1px solid rgba(255,255,255,0.05); display: inline-block; padding-top: 10px;">
-        Powered by <b>AI</b> • CropGuard Disease Detection
+    <div class="footer" style="padding: 40px 24px; border-top: 1px solid rgba(255,255,255,0.03); margin-top: 40px; text-align: center;">
+        
+        <p style="margin: 0 auto 20px; max-width: 800px; font-size: 0.72rem; line-height: 1.6; color: var(--muted); letter-spacing: 0.01em;">
+            {% if lang == 'ml' %}
+                AI അടിസ്ഥാനമാക്കിയുള്ള വിശകലനത്തിൽ തെറ്റുകൾ ഉണ്ടായേക്കാം.<br>
+                രോഗലക്ഷണങ്ങൾ എല്ലായ്പ്പോഴും ഒത്തുനോക്കുക, പ്രധാനപ്പെട്ട തീരുമാനങ്ങൾക്കായി ഒരു വിദഗ്ദ്ധനെ സമീപിക്കുക.
+            {% else %}
+                AI-powered analysis may contain errors.<br>
+                Always cross-check symptoms and consult a professional for critical plant health decisions.
+            {% endif %}
+        </p>
+        
+        <div style="font-size: 0.75rem; opacity: 0.5; border-top: 1px solid rgba(255,255,255,0.05); display: inline-block; padding-top: 10px;">
+            Powered by <b>AI</b> • CropGuard Disease Detection
+        </div>
     </div>
-</div>
+
     <script>
         if ('serviceWorker' in navigator) {
             navigator.serviceWorker.register('/sw.js')
