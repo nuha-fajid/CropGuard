@@ -69,6 +69,8 @@
             display: flex;
             gap: 12px;
             align-items: flex-start;
+            overflow: hidden;
+            min-width: 0;
         }
         .alt-cause-icon { font-size: 1.2rem; flex-shrink: 0; margin-top: 1px; }
         .alt-cause-title { font-size: 0.72rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.08em; color: #e0a020; margin-bottom: 5px; }
@@ -229,7 +231,7 @@
             <div style="padding: 0 0 4px;">
                 <div class="alt-cause-banner">
                     <div class="alt-cause-icon">💡</div>
-                    <div style="width:100%;">
+                    <div style="width:100%; min-width:0; overflow:hidden; word-break:break-word;">
                         <div class="alt-cause-title">
                             {% if lang == 'en' %}Possible Alternative Cause{% else %}സാധ്യമായ മറ്റൊരു കാരണം{% endif %}
                         </div>
@@ -242,23 +244,23 @@
                             </div>
                             <div style="display:flex; flex-direction:column; gap:6px;">
                                 {% for row in conditions_info.comparison %}
-                                <div style="background:rgba(255,255,255,0.04); border-radius:8px; padding:10px 12px;">
+                                <div style="background:rgba(255,255,255,0.04); border-radius:8px; padding:10px 12px; overflow:hidden;">
                                     <div style="color:#e0a020; font-weight:700; font-size:0.7rem; text-transform:uppercase; letter-spacing:0.06em; margin-bottom:6px;">
                                         {% if lang == 'en' %}{{ row.label_en }}{% else %}{{ row.label_ml }}{% endif %}
                                     </div>
-                                    <div style="display:flex; gap:8px; align-items:flex-start; font-size:0.83rem;">
-                                        <div style="flex:1;">
+                                    <div style="display:flex; gap:8px; align-items:flex-start; font-size:0.83rem; overflow:hidden;">
+                                        <div style="flex:1; min-width:0; word-break:break-word; overflow-wrap:break-word;">
                                             <div style="font-size:0.62rem; color:rgba(255,255,255,0.35); margin-bottom:2px;">
                                                 {% if lang == 'en' %}Ideal{% else %}അനുയോജ്യം{% endif %}
                                             </div>
-                                            <div style="color:#aaa; line-height:1.4;">{% if lang == 'en' %}{{ row.ideal_en }}{% else %}{{ row.ideal_ml }}{% endif %}</div>
+                                            <div style="color:#aaa; line-height:1.4; word-break:break-word; overflow-wrap:break-word;">{% if lang == 'en' %}{{ row.ideal_en }}{% else %}{{ row.ideal_ml }}{% endif %}</div>
                                         </div>
                                         <div style="width:1px; background:rgba(255,255,255,0.1); align-self:stretch; flex-shrink:0;"></div>
-                                        <div style="flex:1;">
+                                        <div style="flex:1; min-width:0; word-break:break-word; overflow-wrap:break-word;">
                                             <div style="font-size:0.62rem; color:rgba(255,255,255,0.35); margin-bottom:2px;">
                                                 {% if lang == 'en' %}Your plant{% else %}നിങ്ങളുടെ ചെടി{% endif %}
                                             </div>
-                                            <div style="color:#e05252; font-weight:600; line-height:1.4;">{% if lang == 'en' %}{{ row.actual_en }}{% else %}{{ row.actual_ml }}{% endif %}</div>
+                                            <div style="color:#e05252; font-weight:600; line-height:1.4; word-break:break-word; overflow-wrap:break-word;">{% if lang == 'en' %}{{ row.actual_en }}{% else %}{{ row.actual_ml }}{% endif %}</div>
                                         </div>
                                     </div>
                                 </div>
