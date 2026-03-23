@@ -69,8 +69,9 @@
             display: flex;
             gap: 12px;
             align-items: flex-start;
-            overflow: hidden;
             min-width: 0;
+            box-sizing: border-box;
+            width: calc(100% - 48px);
         }
         .alt-cause-icon { font-size: 1.2rem; flex-shrink: 0; margin-top: 1px; }
         .alt-cause-title { font-size: 0.72rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.08em; color: #e0a020; margin-bottom: 5px; }
